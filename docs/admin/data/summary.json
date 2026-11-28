@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:44:08+09:00",
+  "generated_at": "2026-11-29T06:45:52+09:00",
   "windows": {
     "7": {
       "totals": {
@@ -19,52 +19,52 @@
         "avg_engagement_sec": 174.81
       },
       "range": {
-        "from": "2026-11-22",
-        "to": "2026-11-28"
+        "from": "2026-11-23",
+        "to": "2026-11-29"
       }
     },
     "30": {
       "totals": {
-        "visits": 159,
+        "visits": 151,
         "users": 17,
-        "pageviews": 397,
-        "article_clicks": 212,
-        "article_ctr": 0.534005,
-        "avg_engagement_sec": 205.05
+        "pageviews": 387,
+        "article_clicks": 209,
+        "article_ctr": 0.540052,
+        "avg_engagement_sec": 212.71
       },
       "prev": {
-        "visits": 171,
-        "users": 19,
-        "pageviews": 413,
-        "article_clicks": 290,
-        "article_ctr": 0.702179,
-        "avg_engagement_sec": 193.56
+        "visits": 169,
+        "users": 17,
+        "pageviews": 395,
+        "article_clicks": 272,
+        "article_ctr": 0.688608,
+        "avg_engagement_sec": 175.49
       },
       "range": {
-        "from": "2026-10-30",
-        "to": "2026-11-28"
+        "from": "2026-10-31",
+        "to": "2026-11-29"
       }
     },
     "90": {
       "totals": {
-        "visits": 538,
+        "visits": 531,
         "users": 31,
-        "pageviews": 1344,
-        "article_clicks": 887,
-        "article_ctr": 0.65997,
-        "avg_engagement_sec": 201.62
+        "pageviews": 1326,
+        "article_clicks": 877,
+        "article_ctr": 0.661388,
+        "avg_engagement_sec": 201.6
       },
       "prev": {
-        "visits": 727,
+        "visits": 724,
         "users": 43,
-        "pageviews": 1987,
-        "article_clicks": 1169,
-        "article_ctr": 0.588324,
-        "avg_engagement_sec": 202.03
+        "pageviews": 1976,
+        "article_clicks": 1165,
+        "article_ctr": 0.589575,
+        "avg_engagement_sec": 200.03
       },
       "range": {
-        "from": "2026-08-31",
-        "to": "2026-11-28"
+        "from": "2026-09-01",
+        "to": "2026-11-29"
       }
     }
   }
