@@ -1,47 +1,47 @@
 {
-  "report_date": "2026-11-27",
-  "generated_at_kst": "2026-11-27T06:20:07+09:00",
+  "report_date": "2026-11-30",
+  "generated_at_kst": "2026-11-30T06:20:04+09:00",
   "scores": {
     "section_alignment": 97.19,
-    "core_quality": 81.82,
-    "commodity_board_quality": 100.0
+    "core_quality": 67.4,
+    "commodity_board_quality": 94.86
   },
   "metrics": {
-    "section_alignment_low_fit_rate": 0.05,
+    "section_alignment_low_fit_rate": 0.0,
     "section_alignment_cross_gap_rate": 0.05,
     "content_false_positive_rate": 0.0,
     "reader_hard_issue_count": 0,
     "reader_hard_issue_rate": 0.0,
-    "reader_quality_penalty": 1.08,
+    "reader_quality_penalty": 4.41,
     "reader_quality_cap": 100.0,
-    "weak_core_rate": 0.25,
+    "weak_core_rate": 0.375,
     "policy_wrong_section_rate": 0.0,
     "promotional_filler_rate": 0.1,
-    "promotional_core_rate": 0.0,
-    "weak_core_editorial_rate": 0.0,
+    "promotional_core_rate": 0.125,
+    "weak_core_editorial_rate": 0.125,
     "pest_theme_duplicate_rate": 0.0,
-    "dist_weak_ops_rate": 0.05,
-    "editorial_quality_penalty": 0.6,
+    "dist_weak_ops_rate": 0.0,
+    "editorial_quality_penalty": 2.45,
     "commodity_primary_item_focus_rate": 1.0,
     "commodity_primary_issue_signal_rate": 1.0,
     "commodity_primary_weak_rate": 0.0,
     "commodity_primary_title_item_focus_rate": 1.0,
-    "commodity_primary_title_issue_signal_rate": 1.0,
-    "commodity_primary_strict_link_rate": 1.0,
+    "commodity_primary_title_issue_signal_rate": 0.9,
+    "commodity_primary_strict_link_rate": 0.9,
     "commodity_primary_low_rank_rate": 0.0,
-    "commodity_primary_count": 15,
-    "commodity_active_today_total": 19,
-    "commodity_active_today_unlinked_total": 4,
-    "commodity_managed_unlinked_total": 18,
+    "commodity_primary_count": 10,
+    "commodity_active_today_total": 20,
+    "commodity_active_today_unlinked_total": 10,
+    "commodity_managed_unlinked_total": 23,
     "commodity_board_daily_min_primary_count": 6,
     "commodity_board_low_coverage": false,
-    "commodity_board_coverage_rate": 0.4545,
+    "commodity_board_coverage_rate": 0.303,
     "commodity_primary_title_item_missing_rate": 0.0,
     "commodity_primary_body_only_rate": 0.0,
     "commodity_primary_false_link_rate": 0.0,
-    "commodity_pool_count": 5,
+    "commodity_pool_count": 17,
     "commodity_pool_false_link_rate": 0.0,
-    "commodity_primary_dominant_section_rate": 0.4667
+    "commodity_primary_dominant_section_rate": 0.6
   },
   "selection_guardrails": {
     "driver_tags": [
@@ -71,7 +71,7 @@
       "dist": 1.47,
       "pest": 1.12
     },
-    "disable_relaxed_core_fill": false,
+    "disable_relaxed_core_fill": true,
     "final_low_tier_max_per_section": 1,
     "final_low_tier_max_total": 4,
     "commodity_active_min_rank": 1,
@@ -83,22 +83,21 @@
   },
   "editorial_quality_samples": [
     {
-      "title": "청주 현도 농협 , 낡은 양곡창고의 변신…농자재 판매 ‘쑥’",
-      "href": "https://www.nongmin.com/article/20261124500396",
-      "section": "policy",
-      "is_core": false,
+      "title": "봉화 사과 선별· 출하 ·유통 일원화…농협 4곳 통합마케팅",
+      "href": "https://www.newsis.com/view/NISX20261127_0003885554",
+      "section": "dist",
+      "is_core": true,
       "reasons": [
         "promotional_or_event_filler"
       ]
     },
     {
-      "title": "하동 농식품은 태국, 거창 샤인머스캣은 미국행",
-      "href": "https://www.donga.com/news/Society/article/all/20261126/135098394/2",
+      "title": "봉화군조합공동사업법인, 생산 유통 통합조직 조건부 승인",
+      "href": "https://www.kbmaeil.com/article/20261129500045",
       "section": "dist",
       "is_core": false,
       "reasons": [
-        "promotional_or_event_filler",
-        "dist_event_or_development_without_ops"
+        "promotional_or_event_filler"
       ]
     }
   ],
