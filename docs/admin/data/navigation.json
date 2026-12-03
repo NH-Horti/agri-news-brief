@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T21:29:14+09:00",
+  "generated_at": "2026-12-04T01:37:20+09:00",
   "section_jump": [
     {
       "date": "2026-08-19",
@@ -87,12 +87,6 @@
     }
   ],
   "view_switch": [
-    {
-      "date": "2026-08-06",
-      "count": 8,
-      "from_view": "briefing",
-      "to_view": "commodity"
-    },
     {
       "date": "2026-08-19",
       "count": 4,
@@ -188,18 +182,6 @@
       "count": 2,
       "from_view": "briefing",
       "to_view": "commodity"
-    },
-    {
-      "date": "2026-08-05",
-      "count": 1,
-      "from_view": "briefing",
-      "to_view": "commodity"
-    },
-    {
-      "date": "2026-08-05",
-      "count": 1,
-      "from_view": "commodity",
-      "to_view": "briefing"
     },
     {
       "date": "2026-08-10",
@@ -428,67 +410,11 @@
       "to_date": "(not set)"
     },
     {
-      "date": "2026-08-06",
-      "count": 2,
-      "nav_type": "next_date",
-      "from_date": "2026-08-05",
-      "to_date": "2026-08-06"
-    },
-    {
       "date": "2026-10-29",
       "count": 2,
       "nav_type": "prev_date",
       "from_date": "2026-10-29",
       "to_date": "2026-10-28"
-    },
-    {
-      "date": "2026-08-06",
-      "count": 1,
-      "nav_type": "archive_card",
-      "from_date": "2026-08-06",
-      "to_date": "2026-08-03"
-    },
-    {
-      "date": "2026-08-06",
-      "count": 1,
-      "nav_type": "archive_index",
-      "from_date": "2026-08-06",
-      "to_date": "(not set)"
-    },
-    {
-      "date": "2026-08-06",
-      "count": 1,
-      "nav_type": "next_date",
-      "from_date": "2026-08-04",
-      "to_date": "2026-08-05"
-    },
-    {
-      "date": "2026-08-06",
-      "count": 1,
-      "nav_type": "prev_date",
-      "from_date": "2026-07-31",
-      "to_date": "2026-07-30"
-    },
-    {
-      "date": "2026-08-06",
-      "count": 1,
-      "nav_type": "prev_date",
-      "from_date": "2026-08-03",
-      "to_date": "2026-07-31"
-    },
-    {
-      "date": "2026-08-06",
-      "count": 1,
-      "nav_type": "prev_date",
-      "from_date": "2026-08-05",
-      "to_date": "2026-08-04"
-    },
-    {
-      "date": "2026-08-06",
-      "count": 1,
-      "nav_type": "prev_date",
-      "from_date": "2026-08-06",
-      "to_date": "2026-08-05"
     },
     {
       "date": "2026-08-07",
