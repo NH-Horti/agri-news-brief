@@ -1,17 +1,11 @@
 {
-  "generated_at": "2026-12-04T01:37:20+09:00",
+  "generated_at": "2026-12-05T07:01:16+09:00",
   "section_jump": [
     {
       "date": "2026-08-19",
       "count": 3,
       "section": "pest",
       "surface": "briefing_chip"
-    },
-    {
-      "date": "2026-08-07",
-      "count": 2,
-      "section": "fruit_flower",
-      "surface": "commodity_group_chip"
     },
     {
       "date": "2026-09-03",
@@ -96,12 +90,6 @@
     {
       "date": "2026-08-24",
       "count": 4,
-      "from_view": "briefing",
-      "to_view": "commodity"
-    },
-    {
-      "date": "2026-08-07",
-      "count": 3,
       "from_view": "briefing",
       "to_view": "commodity"
     },
@@ -415,13 +403,6 @@
       "nav_type": "prev_date",
       "from_date": "2026-10-29",
       "to_date": "2026-10-28"
-    },
-    {
-      "date": "2026-08-07",
-      "count": 1,
-      "nav_type": "prev_date",
-      "from_date": "2026-08-07",
-      "to_date": "2026-08-06"
     },
     {
       "date": "2026-08-10",
