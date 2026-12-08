@@ -1,33 +1,33 @@
 {
-  "report_date": "2026-12-08",
-  "generated_at_kst": "2026-12-08T06:17:03+09:00",
+  "report_date": "2026-12-09",
+  "generated_at_kst": "2026-12-09T06:19:38+09:00",
   "scores": {
-    "section_alignment": 98.64,
+    "section_alignment": 100.0,
     "core_quality": 100.0,
-    "commodity_board_quality": 95.57
+    "commodity_board_quality": 99.14
   },
   "metrics": {
-    "section_alignment_low_fit_rate": 0.1,
+    "section_alignment_low_fit_rate": 0.0,
     "section_alignment_cross_gap_rate": 0.0,
     "content_false_positive_rate": 0.0,
     "reader_hard_issue_count": 0,
     "reader_hard_issue_rate": 0.0,
-    "reader_quality_penalty": 4.9,
-    "reader_quality_cap": 90.0,
+    "reader_quality_penalty": 0.18,
+    "reader_quality_cap": 100.0,
     "weak_core_rate": 0.0,
     "policy_wrong_section_rate": 0.0,
     "promotional_filler_rate": 0.05,
     "promotional_core_rate": 0.0,
     "weak_core_editorial_rate": 0.0,
-    "pest_theme_duplicate_rate": 0.05,
+    "pest_theme_duplicate_rate": 0.0,
     "dist_weak_ops_rate": 0.0,
-    "editorial_quality_penalty": 0.5,
+    "editorial_quality_penalty": 0.1,
     "commodity_primary_item_focus_rate": 1.0,
     "commodity_primary_issue_signal_rate": 1.0,
     "commodity_primary_weak_rate": 0.0,
     "commodity_primary_title_item_focus_rate": 1.0,
-    "commodity_primary_title_issue_signal_rate": 1.0,
-    "commodity_primary_strict_link_rate": 1.0,
+    "commodity_primary_title_issue_signal_rate": 0.9167,
+    "commodity_primary_strict_link_rate": 0.9167,
     "commodity_primary_low_rank_rate": 0.0,
     "commodity_primary_count": 12,
     "commodity_active_today_total": 14,
@@ -41,7 +41,7 @@
     "commodity_primary_false_link_rate": 0.0,
     "commodity_pool_count": 3,
     "commodity_pool_false_link_rate": 0.0,
-    "commodity_primary_dominant_section_rate": 0.5833
+    "commodity_primary_dominant_section_rate": 0.5
   },
   "selection_guardrails": {
     "driver_tags": [],
@@ -81,21 +81,12 @@
   },
   "editorial_quality_samples": [
     {
-      "title": "'전국 55%' 전남광주 친환경농업직불금 241억…매년 증가",
-      "href": "https://www.newsis.com/view/NISX20261207_0003898278",
-      "section": "policy",
+      "title": "스마트 APC 본격 가동… 유통 혁신 이끈다",
+      "href": "https://www.nongmin.com/article/20261207500657",
+      "section": "dist",
       "is_core": false,
       "reasons": [
         "promotional_or_event_filler"
-      ]
-    },
-    {
-      "title": "토마토바이러스 피해 농가 \"손실보상 사각지대가 방역 사각지대로 이어...",
-      "href": "http://www.newsfarm.co.kr/news/articleView.html?idxno=103192",
-      "section": "pest",
-      "is_core": false,
-      "reasons": [
-        "pest_theme_duplicate:crop_토마토"
       ]
     }
   ],
