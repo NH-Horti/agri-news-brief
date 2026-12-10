@@ -1,38 +1,40 @@
 {
-  "report_date": "2026-12-10",
-  "generated_at_kst": "2026-12-10T06:19:09+09:00",
+  "report_date": "2026-12-11",
+  "generated_at_kst": "2026-12-11T06:21:33+09:00",
   "status": "pass",
-  "overall_score": 95.91,
-  "operational_score": 96.09,
-  "reader_quality_score": 95.91,
+  "overall_score": 90.0,
+  "operational_score": 96.04,
+  "reader_quality_score": 90.0,
   "reader_quality_gate": {
-    "status": "clear",
-    "headline_score": 95.91,
-    "operational_score": 96.09,
-    "penalty": 0.18,
-    "cap": 100.0,
-    "reasons": []
+    "status": "capped",
+    "headline_score": 90.0,
+    "operational_score": 96.04,
+    "penalty": 4.72,
+    "cap": 90.0,
+    "reasons": [
+      "pest_theme_duplicate"
+    ]
   },
   "scores": {
     "completeness": 100.0,
-    "diversity": 96.43,
-    "source_quality": 100.0,
-    "summary_quality": 88.0,
+    "diversity": 96.0,
+    "source_quality": 80.0,
+    "summary_quality": 92.5,
     "freshness": 100.0,
-    "retrieval_support": 89.38,
+    "retrieval_support": 92.5,
     "section_alignment": 100.0,
-    "core_quality": 100.0,
-    "commodity_board_quality": 92.0,
-    "reader_quality": 95.91
+    "core_quality": 86.46,
+    "commodity_board_quality": 98.09,
+    "reader_quality": 90.0
   },
   "counts": {
     "briefing_total": 20,
-    "commodity_total": 48,
-    "commodity_primary_total": 12,
-    "commodity_pool_total": 9,
+    "commodity_total": 35,
+    "commodity_primary_total": 11,
+    "commodity_pool_total": 8,
     "commodity_active_today_total": 17,
-    "commodity_active_today_unlinked_total": 5,
-    "commodity_managed_unlinked_total": 21,
+    "commodity_active_today_unlinked_total": 6,
+    "commodity_managed_unlinked_total": 22,
     "briefing_by_section": {
       "supply": 5,
       "policy": 5,
@@ -46,16 +48,16 @@
       "pest": 1
     },
     "commodity_by_section": {
-      "supply": 34,
-      "policy": 2,
-      "dist": 3,
-      "pest": 9
+      "supply": 16,
+      "policy": 5,
+      "dist": 10,
+      "pest": 4
     },
     "raw_by_section": {
-      "supply": 350,
-      "policy": 135,
-      "dist": 100,
-      "pest": 147
+      "supply": 330,
+      "policy": 194,
+      "dist": 82,
+      "pest": 40
     },
     "expected_briefing_by_section": {
       "supply": 5,
@@ -81,48 +83,48 @@
       "dist": 0,
       "pest": 0
     },
-    "low_tier_source_total": 1,
+    "low_tier_source_total": 4,
     "low_tier_source_by_section": {
-      "supply": 0,
-      "policy": 1,
-      "dist": 0,
-      "pest": 0
+      "supply": 1,
+      "policy": 0,
+      "dist": 1,
+      "pest": 2
     },
     "achievable_briefing_by_section": {
-      "supply": 327,
-      "policy": 122,
-      "dist": 57,
-      "pest": 117
+      "supply": 296,
+      "policy": 182,
+      "dist": 65,
+      "pest": 34
     }
   },
   "metrics": {
     "briefing_title_unique_rate": 1.0,
-    "briefing_domain_diversity_rate": 0.65,
-    "low_tier_source_rate": 0.05,
+    "briefing_domain_diversity_rate": 0.85,
+    "low_tier_source_rate": 0.2,
     "low_tier_source_excess_count": 0,
     "source_quality_penalty": 0.0,
-    "surface_reuse_penalty": 0.0147,
+    "surface_reuse_penalty": 0.0,
     "summary_presence_rate": 1.0,
-    "summary_length_ok_rate": 0.6,
-    "summary_numeric_rate": 0.7,
-    "summary_opening_diversity": 0.95,
+    "summary_length_ok_rate": 0.75,
+    "summary_numeric_rate": 0.75,
+    "summary_opening_diversity": 1.0,
     "matched_article_rate": 1.0,
     "within_48h_rate": 1.0,
     "within_72h_rate": 1.0,
     "stale_over_96h_rate": 0.0,
     "freshness_window_mode": "regular",
     "freshness_gap_offset_hours": 0.0,
-    "seed_coverage_score": 0.6458,
-    "section_alignment_fit_avg": 4.072,
-    "section_alignment_low_fit_rate": 0.0,
+    "seed_coverage_score": 0.75,
+    "section_alignment_fit_avg": 3.615,
+    "section_alignment_low_fit_rate": 0.05,
     "section_alignment_cross_gap_rate": 0.0,
     "section_alignment_weak_stage_rate": 0.0,
     "content_false_positive_rate": 0.0,
     "reader_hard_issue_count": 0,
     "reader_hard_issue_rate": 0.0,
     "reader_hard_core_issue_count": 0,
-    "reader_quality_penalty": 0.18,
-    "reader_quality_cap": 100.0,
+    "reader_quality_penalty": 4.72,
+    "reader_quality_cap": 90.0,
     "preferred_slot_reader_penalty_weight": 1.5,
     "off_scope_foreign_rate": 0.0,
     "story_duplicate_rate": 0.0,
@@ -131,44 +133,44 @@
     "semantic_false_positive_penalty": 0.0,
     "story_duplicate_penalty": 0.0,
     "policy_wrong_section_rate": 0.0,
-    "promotional_filler_rate": 0.05,
+    "promotional_filler_rate": 0.0,
     "promotional_core_rate": 0.0,
     "weak_core_editorial_rate": 0.0,
-    "pest_theme_duplicate_rate": 0.0,
+    "pest_theme_duplicate_rate": 0.05,
     "policy_theme_duplicate_rate": 0.0,
     "policy_theme_duplicate_count": 0,
     "dist_weak_ops_rate": 0.0,
-    "editorial_quality_penalty": 0.1,
+    "editorial_quality_penalty": 0.4,
     "preferred_slot_gap_rate": 0.0,
     "preferred_slot_gap_total": 0,
     "preferred_slot_penalty": 0.0,
-    "core_fit_avg": 4.4914,
-    "core_rank_percentile_avg": 0.9455,
+    "core_fit_avg": 3.5657,
+    "core_rank_percentile_avg": 0.7754,
     "core_stage_core_rate": 1.0,
-    "weak_core_rate": 0.0,
+    "weak_core_rate": 0.1429,
     "commodity_primary_item_focus_rate": 1.0,
     "commodity_primary_issue_signal_rate": 1.0,
     "commodity_primary_weak_rate": 0.0,
-    "commodity_primary_fit_avg": 3.045,
-    "commodity_primary_rank_avg": 3.5833,
+    "commodity_primary_fit_avg": 3.2845,
+    "commodity_primary_rank_avg": 3.1818,
     "commodity_primary_title_item_focus_rate": 1.0,
-    "commodity_primary_title_issue_signal_rate": 1.0,
-    "commodity_primary_strict_link_rate": 1.0,
+    "commodity_primary_title_issue_signal_rate": 0.8182,
+    "commodity_primary_strict_link_rate": 0.8182,
     "commodity_primary_low_rank_rate": 0.0,
-    "commodity_primary_count": 12,
+    "commodity_primary_count": 11,
     "commodity_active_today_total": 17,
-    "commodity_active_today_unlinked_total": 5,
-    "commodity_managed_unlinked_total": 21,
+    "commodity_active_today_unlinked_total": 6,
+    "commodity_managed_unlinked_total": 22,
     "commodity_board_daily_min_primary_count": 6,
     "commodity_board_low_coverage": false,
-    "commodity_board_coverage_rate": 0.3636,
+    "commodity_board_coverage_rate": 0.3333,
     "commodity_primary_title_item_missing_rate": 0.0,
     "commodity_primary_body_only_rate": 0.0,
     "commodity_primary_false_link_rate": 0.0,
-    "commodity_pool_count": 9,
+    "commodity_pool_count": 8,
     "commodity_pool_false_link_rate": 0.0,
-    "commodity_primary_dominant_section_rate": 0.6667,
-    "commodity_primary_section_balance_score": 0.3333
+    "commodity_primary_dominant_section_rate": 0.4545,
+    "commodity_primary_section_balance_score": 1.0
   },
   "section_scores": {
     "briefing_fill": {
@@ -190,85 +192,106 @@
       "pest": 1.0
     },
     "seed_coverage": {
-      "supply": 0.6667,
-      "policy": 0.5,
-      "dist": 0.6667,
-      "pest": 0.75
+      "supply": 0.75,
+      "policy": 0.9167,
+      "dist": 0.75,
+      "pest": 0.5833
     },
     "section_alignment": {
       "supply": 1.0,
-      "policy": 1.0,
+      "policy": 0.8364,
       "dist": 1.0,
       "pest": 1.0
     },
     "core_quality": {
-      "supply": 1.0,
+      "supply": 0.9708,
       "policy": 1.0,
-      "dist": 1.0,
-      "pest": 1.0
+      "dist": 0.55,
+      "pest": 0.9821
     }
   },
   "freshness_samples": [
     {
-      "title": "귤·딸기· 사과 풍작에 가격 하락…잦은 비는 변수",
-      "section": "supply",
-      "age_hours": 22.9
-    },
-    {
-      "title": "군산 원예농산물 통합마케팅 '결실'…취급액 26억 2배 쑥",
-      "section": "dist",
-      "age_hours": 20.0
-    },
-    {
-      "title": "고창군, 2026년 기본형 공익직불금 380억원 지급…1만2757농가 혜택",
-      "section": "policy",
-      "age_hours": 19.7
-    },
-    {
-      "title": "과수 해충 국산 방제제 … 원료비 10% 낮추고 생산 확대",
+      "title": "“뿌리가 없어요”…겨울 비에 습해 피해 ‘막막’",
       "section": "pest",
-      "age_hours": 19.2
+      "age_hours": 22.4
     },
     {
-      "title": "농협, 제주 우박 피해 농가에 영농자재·무이자 자금 긴급 지원",
-      "section": "policy",
-      "age_hours": 19.0
+      "title": "귤·딸기값 떨어져 웃는 소비자, 농가는 울상... 겨울 과일시장 '엇갈린...",
+      "section": "supply",
+      "age_hours": 20.8
     },
     {
-      "title": "샤인머스켓 편중 벗어나나…국산 포도 '코코볼' 수출 청신호",
+      "title": "겨울철 궤양 제거가 관건..당진시, 과수화상병 사전예방 중점기간 운영",
+      "section": "pest",
+      "age_hours": 20.5
+    },
+    {
+      "title": "강호동 농협중앙회장, 제주 우박 피해현장 찾아 복구대책 마련",
+      "section": "pest",
+      "age_hours": 20.4
+    },
+    {
+      "title": "태안농협, 마늘·양파 전량 수매로 안정 생산 기반 구축 ‘호평’",
+      "section": "dist",
+      "age_hours": 19.1
+    },
+    {
+      "title": "인구 유입부터 선별·미곡 가공까지 한 번에…장성군, 2027년 농업 기반...",
       "section": "dist",
       "age_hours": 19.0
     },
     {
-      "title": "농림위성부터 화상병 방제 까지…농업과학기술 혁신 한자리에",
+      "title": "난데없는 '우박 세례'에 쑥대밭…\"75년 사는 동안 처음 느껴\"",
       "section": "pest",
-      "age_hours": 19.0
+      "age_hours": 17.4
     },
     {
-      "title": "원예인 新農直說 - 농산물 가격 안정, 농협 간 상생과 협력 절실",
-      "section": "supply",
-      "age_hours": 18.8
+      "title": "1억달러 수출 '포도'처럼…농식품부 \"2030년 신선농산물 30억달러 수출\"",
+      "section": "policy",
+      "age_hours": 16.4
     }
   ],
   "content_false_positive_samples": [],
   "reader_hard_issue_samples": [],
   "story_duplicate_samples": [],
-  "commodity_primary_linkage_samples": [],
+  "commodity_primary_linkage_samples": [
+    {
+      "title": "토마토 바이러스, 치료제도 원인도 '깜깜'",
+      "item_label": "토마토",
+      "section": "pest",
+      "surface": "commodity_primary",
+      "representative_rank": 2,
+      "reasons": [
+        "title_issue_missing"
+      ]
+    },
+    {
+      "title": "귤·딸기값 떨어져 웃는 소비자, 농가는 울상... 겨울 과일시장 '엇갈린...",
+      "item_label": "딸기",
+      "section": "supply",
+      "surface": "commodity_primary",
+      "representative_rank": 4,
+      "reasons": [
+        "title_issue_missing"
+      ]
+    }
+  ],
   "commodity_pool_linkage_samples": [],
   "editorial_quality_samples": [
     {
-      "title": "고창군, 2026년 기본형 공익직불금 380억원 지급…1만2757농가 혜택",
-      "href": "https://www.eroun.net/news/articleView.html?idxno=98228",
-      "section": "policy",
+      "title": "난데없는 '우박 세례'에 쑥대밭…\"75년 사는 동안 처음 느껴\"",
+      "href": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008886700&plink=ORI&cooper=NAVER",
+      "section": "pest",
       "is_core": false,
       "reasons": [
-        "promotional_or_event_filler"
+        "pest_theme_duplicate:weather_storm"
       ]
     }
   ],
   "improvement_hints": [
     "요약 문장 품질 편차가 큽니다. 품목·지역·수치·대응을 앞 문장에 명시하도록 프롬프트 피드백을 자동 반영하세요.",
-    "편집 품질상 약한 기사 선택이 감지되었습니다 (promotional_filler=5%). 운영 자동 피드백에는 바로 반영하지 말고, 코어 기사 demotion과 섹션별 soft penalty로 미세 조정하세요."
+    "편집 품질상 약한 기사 선택이 감지되었습니다 (pest_theme_duplicate=5%). 운영 자동 피드백에는 바로 반영하지 말고, 코어 기사 demotion과 섹션별 soft penalty로 미세 조정하세요."
   ],
   "selection_guardrails": {
     "driver_tags": [],
@@ -324,10 +347,10 @@
     "publishable": true,
     "publication_mode": "normal",
     "achievable_briefing_by_section": {
-      "supply": 327,
-      "policy": 122,
-      "dist": 57,
-      "pest": 117
+      "supply": 296,
+      "policy": 182,
+      "dist": 65,
+      "pest": 34
     },
     "thin_pool_sections": {},
     "repair_count": 0,
@@ -341,7 +364,7 @@
         "label": "initial",
         "rank": [
           0,
-          -95.91
+          -90.0
         ]
       }
     ],
