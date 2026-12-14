@@ -1,10 +1,10 @@
 {
-  "report_date": "2026-12-14",
-  "generated_at_kst": "2026-12-14T06:21:51+09:00",
+  "report_date": "2026-12-15",
+  "generated_at_kst": "2026-12-15T06:16:38+09:00",
   "scores": {
     "section_alignment": 100.0,
     "core_quality": 89.66,
-    "commodity_board_quality": 91.11
+    "commodity_board_quality": 97.19
   },
   "metrics": {
     "section_alignment_low_fit_rate": 0.0,
@@ -12,9 +12,9 @@
     "content_false_positive_rate": 0.0,
     "reader_hard_issue_count": 0,
     "reader_hard_issue_rate": 0.0,
-    "reader_quality_penalty": 0.18,
+    "reader_quality_penalty": 1.68,
     "reader_quality_cap": 100.0,
-    "weak_core_rate": 0.1667,
+    "weak_core_rate": 0.1429,
     "policy_wrong_section_rate": 0.0,
     "promotional_filler_rate": 0.05,
     "promotional_core_rate": 0.0,
@@ -23,29 +23,29 @@
     "dist_weak_ops_rate": 0.0,
     "editorial_quality_penalty": 0.1,
     "commodity_primary_item_focus_rate": 1.0,
-    "commodity_primary_issue_signal_rate": 0.875,
+    "commodity_primary_issue_signal_rate": 1.0,
     "commodity_primary_weak_rate": 0.0,
     "commodity_primary_title_item_focus_rate": 1.0,
-    "commodity_primary_title_issue_signal_rate": 0.875,
-    "commodity_primary_strict_link_rate": 0.875,
+    "commodity_primary_title_issue_signal_rate": 0.9091,
+    "commodity_primary_strict_link_rate": 0.9091,
     "commodity_primary_low_rank_rate": 0.0,
-    "commodity_primary_count": 16,
-    "commodity_active_today_total": 20,
-    "commodity_active_today_unlinked_total": 4,
-    "commodity_managed_unlinked_total": 17,
+    "commodity_primary_count": 11,
+    "commodity_active_today_total": 19,
+    "commodity_active_today_unlinked_total": 8,
+    "commodity_managed_unlinked_total": 22,
     "commodity_board_daily_min_primary_count": 6,
     "commodity_board_low_coverage": false,
-    "commodity_board_coverage_rate": 0.4848,
+    "commodity_board_coverage_rate": 0.3333,
     "commodity_primary_title_item_missing_rate": 0.0,
     "commodity_primary_body_only_rate": 0.0,
     "commodity_primary_false_link_rate": 0.0,
-    "commodity_pool_count": 5,
+    "commodity_pool_count": 14,
     "commodity_pool_false_link_rate": 0.0,
-    "commodity_primary_dominant_section_rate": 0.6875
+    "commodity_primary_dominant_section_rate": 0.5455
   },
   "selection_guardrails": {
     "driver_tags": [
-      "commodity_board"
+      "low_tier_source_concentration"
     ],
     "section_card_min_fit": {
       "default": 0.8,
@@ -74,8 +74,8 @@
     "disable_relaxed_core_fill": false,
     "final_low_tier_max_per_section": 1,
     "final_low_tier_max_total": 4,
-    "commodity_active_min_rank": 2,
-    "commodity_program_core_min_rank": 3,
+    "commodity_active_min_rank": 1,
+    "commodity_program_core_min_rank": 1,
     "commodity_require_issue_signal": false,
     "commodity_require_direct_item_focus": false,
     "commodity_strict_primary_only": true,
@@ -83,8 +83,8 @@
   },
   "editorial_quality_samples": [
     {
-      "title": "농산물마케팅대상서 ‘대상’ 영예",
-      "href": "https://www.nongmin.com/article/20261211500708",
+      "title": "스마트 농산물 산지유통센터 준공… 평창 감자산업 새도약",
+      "href": "https://www.kwnews.co.kr/article/20261214500808",
       "section": "dist",
       "is_core": false,
       "reasons": [
