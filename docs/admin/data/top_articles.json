@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:06:31+09:00",
+  "generated_at": "2026-12-15T20:29:57+09:00",
   "rows": [
     {
       "date": "2026-09-22",
@@ -41,17 +41,17 @@
       "source_url": "https://www.thisisgame.com/articles/430417"
     },
     {
-      "date": "2026-08-17",
-      "article_id": "",
-      "title": "폭염에 화상 입고 가뭄에 못 크고… 추석 과일값 예고된 폭등",
-      "report_date": "2026-08-14",
-      "section": "supply",
-      "surface": "briefing_card",
-      "target_domain": "www.busan.com",
+      "date": "2026-12-15",
+      "article_id": "641aaa23f7cc",
+      "title": "비 잦고 포근한 겨울 날씨에 시금치값 1년새 71% 급등",
+      "report_date": "2026-12-15",
+      "section": "policy",
+      "surface": "briefing_open",
+      "target_domain": "www.knnews.co.kr",
       "clicks": 6,
       "users": 1,
-      "archive_url": "",
-      "source_url": ""
+      "archive_url": "/agri-news-brief/archive/2026-12-15.html#sec-policy",
+      "source_url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557462"
     },
     {
       "date": "2026-08-24",
@@ -2912,19 +2912,6 @@
       "users": 2,
       "archive_url": "/agri-news-brief/archive/2026-12-14.html#sec-pest",
       "source_url": "http://www.gndomin.com/news/articleView.html?idxno=500798"
-    },
-    {
-      "date": "2026-08-17",
-      "article_id": "",
-      "title": "폭염에 화상 입고 가뭄에 못 크고… 추석 과일값 예고된 폭등",
-      "report_date": "2026-08-14",
-      "section": "supply",
-      "surface": "briefing_open",
-      "target_domain": "www.busan.com",
-      "clicks": 1,
-      "users": 1,
-      "archive_url": "",
-      "source_url": ""
     },
     {
       "date": "2026-08-18",
@@ -10400,6 +10387,84 @@
       "users": 1,
       "archive_url": "",
       "source_url": ""
+    },
+    {
+      "date": "2026-12-15",
+      "article_id": "641aaa23f7cc",
+      "title": "비 잦고 포근한 겨울 날씨에 시금치값 1년새 71% 급등",
+      "report_date": "2026-12-15",
+      "section": "policy",
+      "surface": "briefing_card",
+      "target_domain": "www.knnews.co.kr",
+      "clicks": 1,
+      "users": 1,
+      "archive_url": "/agri-news-brief/archive/2026-12-15.html#sec-policy",
+      "source_url": "https://www.knnews.co.kr/news/articleView.php?idxno=1557462"
+    },
+    {
+      "date": "2026-12-15",
+      "article_id": "7b3b15dd5dea",
+      "title": "농림축산식품부, 2027년 공동 영농 확산지원 사업대상자 공모",
+      "report_date": "2026-12-15",
+      "section": "policy",
+      "surface": "briefing_card",
+      "target_domain": "www.newsam.co.kr",
+      "clicks": 1,
+      "users": 1,
+      "archive_url": "/agri-news-brief/archive/2026-12-15.html#sec-policy",
+      "source_url": "https://www.newsam.co.kr/news/article.html?no=44710"
+    },
+    {
+      "date": "2026-12-15",
+      "article_id": "7b3b15dd5dea",
+      "title": "농림축산식품부, 2027년 공동 영농 확산지원 사업대상자 공모",
+      "report_date": "2026-12-15",
+      "section": "policy",
+      "surface": "briefing_open",
+      "target_domain": "www.newsam.co.kr",
+      "clicks": 1,
+      "users": 1,
+      "archive_url": "/agri-news-brief/archive/2026-12-15.html#sec-policy",
+      "source_url": "https://www.newsam.co.kr/news/article.html?no=44710"
+    },
+    {
+      "date": "2026-12-15",
+      "article_id": "7ce42f2121cd",
+      "title": "\"토마토 바이러스 인체 무해\"…농가, 루머로 소비 위축 우려",
+      "report_date": "2026-12-15",
+      "section": "pest",
+      "surface": "briefing_card",
+      "target_domain": "www.amnews.co.kr",
+      "clicks": 1,
+      "users": 1,
+      "archive_url": "/agri-news-brief/archive/2026-12-15.html#sec-pest",
+      "source_url": "http://www.amnews.co.kr/news/articleView.html?idxno=76172"
+    },
+    {
+      "date": "2026-12-15",
+      "article_id": "edb370cd2b66",
+      "title": "잦은 비·고온에 월동채소 병해 우려…배수·초기 방제 당부",
+      "report_date": "2026-12-15",
+      "section": "pest",
+      "surface": "briefing_open",
+      "target_domain": "www.nongup.net",
+      "clicks": 1,
+      "users": 1,
+      "archive_url": "/agri-news-brief/archive/2026-12-15.html#sec-pest",
+      "source_url": "https://www.nongup.net/news/articleView.html?idxno=34184"
+    },
+    {
+      "date": "2026-12-15",
+      "article_id": "f501845fb187",
+      "title": "\"농축산 가격 안정 이 물가 잡았다\"…물가상승률 3개월 연속 둔화",
+      "report_date": "2026-12-15",
+      "section": "policy",
+      "surface": "briefing_open",
+      "target_domain": "www.kbsm.net",
+      "clicks": 1,
+      "users": 1,
+      "archive_url": "/agri-news-brief/archive/2026-12-15.html#sec-policy",
+      "source_url": "https://www.kbsm.net/news/view.php?idx=545684"
     }
   ]
 }

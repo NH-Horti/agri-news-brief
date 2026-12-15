@@ -1,15 +1,6 @@
 {
-  "generated_at": "2026-12-14T14:06:31+09:00",
+  "generated_at": "2026-12-15T20:29:57+09:00",
   "daily": [
-    {
-      "date": "2026-08-17",
-      "visits": 1,
-      "users": 1,
-      "pageviews": 2,
-      "avg_engagement_sec": 195.49,
-      "page_view_home": 1,
-      "page_view_archive": 1
-    },
     {
       "date": "2026-08-18",
       "visits": 17,
@@ -769,11 +760,20 @@
     {
       "date": "2026-12-14",
       "visits": 7,
-      "users": 6,
+      "users": 4,
       "pageviews": 21,
-      "avg_engagement_sec": 259.64,
+      "avg_engagement_sec": 344.21,
       "page_view_home": 0,
       "page_view_archive": 16
+    },
+    {
+      "date": "2026-12-15",
+      "visits": 6,
+      "users": 4,
+      "pageviews": 9,
+      "avg_engagement_sec": 175.22,
+      "page_view_home": 0,
+      "page_view_archive": 9
     }
   ]
 }
