@@ -1,41 +1,11 @@
 {
-  "generated_at": "2026-12-16T15:59:19+09:00",
+  "generated_at": "2026-12-17T07:13:45+09:00",
   "section_jump": [
-    {
-      "date": "2026-08-19",
-      "count": 3,
-      "section": "pest",
-      "surface": "briefing_chip"
-    },
     {
       "date": "2026-09-03",
       "count": 2,
       "section": "supply",
       "surface": "briefing_chip"
-    },
-    {
-      "date": "2026-08-19",
-      "count": 1,
-      "section": "policy",
-      "surface": "briefing_chip"
-    },
-    {
-      "date": "2026-08-19",
-      "count": 1,
-      "section": "supply",
-      "surface": "briefing_chip"
-    },
-    {
-      "date": "2026-08-19",
-      "count": 1,
-      "section": "배추",
-      "surface": "topic_badge"
-    },
-    {
-      "date": "2026-08-19",
-      "count": 1,
-      "section": "토마토",
-      "surface": "topic_badge"
     },
     {
       "date": "2026-08-24",
@@ -75,12 +45,6 @@
     }
   ],
   "view_switch": [
-    {
-      "date": "2026-08-19",
-      "count": 4,
-      "from_view": "briefing",
-      "to_view": "commodity"
-    },
     {
       "date": "2026-08-24",
       "count": 4,
@@ -140,12 +104,6 @@
       "count": 2,
       "from_view": "briefing",
       "to_view": "commodity"
-    },
-    {
-      "date": "2026-08-19",
-      "count": 1,
-      "from_view": "commodity",
-      "to_view": "briefing"
     },
     {
       "date": "2026-08-20",
