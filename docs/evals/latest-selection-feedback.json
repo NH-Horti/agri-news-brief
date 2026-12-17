@@ -1,10 +1,10 @@
 {
-  "report_date": "2026-12-17",
-  "generated_at_kst": "2026-12-17T06:18:39+09:00",
+  "report_date": "2026-12-18",
+  "generated_at_kst": "2026-12-18T06:20:51+09:00",
   "scores": {
     "section_alignment": 100.0,
-    "core_quality": 100.0,
-    "commodity_board_quality": 97.19
+    "core_quality": 95.49,
+    "commodity_board_quality": 91.39
   },
   "metrics": {
     "section_alignment_low_fit_rate": 0.05,
@@ -14,7 +14,7 @@
     "reader_hard_issue_rate": 0.0,
     "reader_quality_penalty": 0.0,
     "reader_quality_cap": 100.0,
-    "weak_core_rate": 0.0,
+    "weak_core_rate": 0.125,
     "policy_wrong_section_rate": 0.0,
     "promotional_filler_rate": 0.0,
     "promotional_core_rate": 0.0,
@@ -26,12 +26,12 @@
     "commodity_primary_issue_signal_rate": 1.0,
     "commodity_primary_weak_rate": 0.0,
     "commodity_primary_title_item_focus_rate": 1.0,
-    "commodity_primary_title_issue_signal_rate": 0.9091,
-    "commodity_primary_strict_link_rate": 0.9091,
+    "commodity_primary_title_issue_signal_rate": 0.8182,
+    "commodity_primary_strict_link_rate": 0.8182,
     "commodity_primary_low_rank_rate": 0.0,
     "commodity_primary_count": 11,
-    "commodity_active_today_total": 19,
-    "commodity_active_today_unlinked_total": 8,
+    "commodity_active_today_total": 14,
+    "commodity_active_today_unlinked_total": 3,
     "commodity_managed_unlinked_total": 22,
     "commodity_board_daily_min_primary_count": 6,
     "commodity_board_low_coverage": false,
@@ -39,9 +39,9 @@
     "commodity_primary_title_item_missing_rate": 0.0,
     "commodity_primary_body_only_rate": 0.0,
     "commodity_primary_false_link_rate": 0.0,
-    "commodity_pool_count": 12,
+    "commodity_pool_count": 6,
     "commodity_pool_false_link_rate": 0.0,
-    "commodity_primary_dominant_section_rate": 0.5455
+    "commodity_primary_dominant_section_rate": 0.6364
   },
   "selection_guardrails": {
     "driver_tags": [],
