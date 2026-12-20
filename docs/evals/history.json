@@ -2,10 +2,10 @@
   "reports": [
     {
       "report_date": "2026-12-21",
-      "generated_at_kst": "2026-12-21T06:17:16+09:00",
-      "overall_score": 95.3,
-      "operational_score": 95.3,
-      "reader_quality_score": 95.3,
+      "generated_at_kst": "2026-12-21T06:36:03+09:00",
+      "overall_score": 94.48,
+      "operational_score": 94.66,
+      "reader_quality_score": 94.48,
       "reader_quality_gate_status": "clear",
       "reader_quality_gate_reasons": [],
       "editorial_score": null,
@@ -17,11 +17,11 @@
       "quality_gate_status": null,
       "quality_gate_reason": null,
       "status": "pass",
-      "section_alignment": 100.0,
-      "core_quality": 100.0,
-      "commodity_board_quality": 94.2,
+      "section_alignment": 97.19,
+      "core_quality": 92.7,
+      "commodity_board_quality": 88.0,
       "briefing_total": 20,
-      "commodity_total": 62,
+      "commodity_total": 66,
       "commodity_active_today_total": 17,
       "commodity_active_today_unlinked_total": 4,
       "commodity_managed_unlinked_total": 20,
@@ -32,15 +32,17 @@
       "low_tier_source_excess_count": 0,
       "content_false_positive_rate": 0.0,
       "reader_hard_issue_count": 0,
-      "reader_quality_penalty": 0.0,
-      "editorial_quality_penalty": 0.0,
+      "reader_quality_penalty": 0.18,
+      "editorial_quality_penalty": 0.1,
       "commodity_primary_false_link_rate": 0.0,
       "commodity_pool_false_link_rate": 0.0,
       "policy_wrong_section_rate": 0.0,
-      "promotional_filler_rate": 0.0,
+      "promotional_filler_rate": 0.05,
       "promotional_core_rate": 0.0,
       "pest_theme_duplicate_rate": 0.0,
-      "guardrail_driver_tags": []
+      "guardrail_driver_tags": [
+        "commodity_board"
+      ]
     },
     {
       "report_date": "2026-12-18",
@@ -6601,5 +6603,5 @@
       "briefing_title_unique_rate": 1.0
     }
   ],
-  "updated_at_kst": "2026-12-21T06:17:16+09:00"
+  "updated_at_kst": "2026-12-21T06:36:03+09:00"
 }
