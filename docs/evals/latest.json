@@ -1,14 +1,14 @@
 {
-  "report_date": "2026-12-18",
-  "generated_at_kst": "2026-12-18T06:20:51+09:00",
+  "report_date": "2026-12-21",
+  "generated_at_kst": "2026-12-21T06:17:16+09:00",
   "status": "pass",
-  "overall_score": 95.81,
-  "operational_score": 95.81,
-  "reader_quality_score": 95.81,
+  "overall_score": 95.3,
+  "operational_score": 95.3,
+  "reader_quality_score": 95.3,
   "reader_quality_gate": {
     "status": "clear",
-    "headline_score": 95.81,
-    "operational_score": 95.81,
+    "headline_score": 95.3,
+    "operational_score": 95.3,
     "penalty": 0.0,
     "cap": 100.0,
     "reasons": []
@@ -17,22 +17,22 @@
     "completeness": 100.0,
     "diversity": 96.0,
     "source_quality": 80.0,
-    "summary_quality": 88.0,
-    "freshness": 100.0,
-    "retrieval_support": 90.0,
+    "summary_quality": 91.0,
+    "freshness": 90.0,
+    "retrieval_support": 89.38,
     "section_alignment": 100.0,
-    "core_quality": 95.49,
-    "commodity_board_quality": 91.39,
-    "reader_quality": 95.81
+    "core_quality": 100.0,
+    "commodity_board_quality": 94.2,
+    "reader_quality": 95.3
   },
   "counts": {
     "briefing_total": 20,
-    "commodity_total": 46,
-    "commodity_primary_total": 11,
-    "commodity_pool_total": 6,
-    "commodity_active_today_total": 14,
-    "commodity_active_today_unlinked_total": 3,
-    "commodity_managed_unlinked_total": 22,
+    "commodity_total": 62,
+    "commodity_primary_total": 13,
+    "commodity_pool_total": 4,
+    "commodity_active_today_total": 17,
+    "commodity_active_today_unlinked_total": 4,
+    "commodity_managed_unlinked_total": 20,
     "briefing_by_section": {
       "supply": 5,
       "policy": 5,
@@ -46,16 +46,16 @@
       "pest": 2
     },
     "commodity_by_section": {
-      "supply": 36,
-      "policy": 1,
-      "dist": 3,
-      "pest": 6
+      "supply": 37,
+      "policy": 13,
+      "dist": 7,
+      "pest": 5
     },
     "raw_by_section": {
-      "supply": 297,
-      "policy": 99,
-      "dist": 99,
-      "pest": 54
+      "supply": 397,
+      "policy": 148,
+      "dist": 126,
+      "pest": 49
     },
     "expected_briefing_by_section": {
       "supply": 5,
@@ -89,32 +89,32 @@
       "pest": 1
     },
     "achievable_briefing_by_section": {
-      "supply": 262,
-      "policy": 90,
-      "dist": 57,
-      "pest": 38
+      "supply": 359,
+      "policy": 136,
+      "dist": 105,
+      "pest": 37
     }
   },
   "metrics": {
     "briefing_title_unique_rate": 1.0,
-    "briefing_domain_diversity_rate": 0.85,
+    "briefing_domain_diversity_rate": 0.8,
     "low_tier_source_rate": 0.2,
     "low_tier_source_excess_count": 0,
     "source_quality_penalty": 0.0,
-    "surface_reuse_penalty": 0.0152,
+    "surface_reuse_penalty": 0.0,
     "summary_presence_rate": 1.0,
-    "summary_length_ok_rate": 0.6,
-    "summary_numeric_rate": 0.7,
+    "summary_length_ok_rate": 0.7,
+    "summary_numeric_rate": 0.85,
     "summary_opening_diversity": 1.0,
     "matched_article_rate": 1.0,
-    "within_48h_rate": 1.0,
+    "within_48h_rate": 0.5,
     "within_72h_rate": 1.0,
     "stale_over_96h_rate": 0.0,
-    "freshness_window_mode": "regular",
+    "freshness_window_mode": "weekend_span",
     "freshness_gap_offset_hours": 0.0,
-    "seed_coverage_score": 0.6667,
-    "section_alignment_fit_avg": 3.489,
-    "section_alignment_low_fit_rate": 0.05,
+    "seed_coverage_score": 0.6458,
+    "section_alignment_fit_avg": 4.696,
+    "section_alignment_low_fit_rate": 0.0,
     "section_alignment_cross_gap_rate": 0.0,
     "section_alignment_weak_stage_rate": 0.0,
     "content_false_positive_rate": 0.0,
@@ -142,33 +142,33 @@
     "preferred_slot_gap_rate": 0.0,
     "preferred_slot_gap_total": 0,
     "preferred_slot_penalty": 0.0,
-    "core_fit_avg": 3.6912,
-    "core_rank_percentile_avg": 0.8893,
+    "core_fit_avg": 4.6425,
+    "core_rank_percentile_avg": 0.9293,
     "core_stage_core_rate": 1.0,
-    "weak_core_rate": 0.125,
+    "weak_core_rate": 0.0,
     "commodity_primary_item_focus_rate": 1.0,
     "commodity_primary_issue_signal_rate": 1.0,
     "commodity_primary_weak_rate": 0.0,
-    "commodity_primary_fit_avg": 3.1318,
-    "commodity_primary_rank_avg": 3.6364,
+    "commodity_primary_fit_avg": 3.0454,
+    "commodity_primary_rank_avg": 3.7692,
     "commodity_primary_title_item_focus_rate": 1.0,
-    "commodity_primary_title_issue_signal_rate": 0.8182,
-    "commodity_primary_strict_link_rate": 0.8182,
+    "commodity_primary_title_issue_signal_rate": 0.9231,
+    "commodity_primary_strict_link_rate": 0.9231,
     "commodity_primary_low_rank_rate": 0.0,
-    "commodity_primary_count": 11,
-    "commodity_active_today_total": 14,
-    "commodity_active_today_unlinked_total": 3,
-    "commodity_managed_unlinked_total": 22,
+    "commodity_primary_count": 13,
+    "commodity_active_today_total": 17,
+    "commodity_active_today_unlinked_total": 4,
+    "commodity_managed_unlinked_total": 20,
     "commodity_board_daily_min_primary_count": 6,
     "commodity_board_low_coverage": false,
-    "commodity_board_coverage_rate": 0.3333,
+    "commodity_board_coverage_rate": 0.3939,
     "commodity_primary_title_item_missing_rate": 0.0,
     "commodity_primary_body_only_rate": 0.0,
     "commodity_primary_false_link_rate": 0.0,
-    "commodity_pool_count": 6,
+    "commodity_pool_count": 4,
     "commodity_pool_false_link_rate": 0.0,
-    "commodity_primary_dominant_section_rate": 0.6364,
-    "commodity_primary_section_balance_score": 0.4416
+    "commodity_primary_dominant_section_rate": 0.6154,
+    "commodity_primary_section_balance_score": 0.5165
   },
   "section_scores": {
     "briefing_fill": {
@@ -191,63 +191,63 @@
     },
     "seed_coverage": {
       "supply": 0.6667,
-      "policy": 0.6667,
-      "dist": 0.6667,
-      "pest": 0.6667
+      "policy": 0.5833,
+      "dist": 0.8333,
+      "pest": 0.5
     },
     "section_alignment": {
       "supply": 1.0,
-      "policy": 0.8364,
+      "policy": 1.0,
       "dist": 1.0,
       "pest": 1.0
     },
     "core_quality": {
       "supply": 1.0,
-      "policy": 0.738,
+      "policy": 1.0,
       "dist": 1.0,
-      "pest": 0.8995
+      "pest": 0.8965
     }
   },
   "freshness_samples": [
     {
-      "title": "울산 오이·애 호박 가격 두 달 새 두 배 이상 올라",
+      "title": "내년 2월 무는 모자라고 양배추는 몰릴 듯… 제주도, 출하 시기 조절",
       "section": "supply",
-      "age_hours": 21.4
+      "age_hours": 70.4
     },
     {
-      "title": "김치의 고장 ‘해남 배추’ 프랑스 식탁 오른다…유럽 수출 길 첫 개척",
-      "section": "dist",
-      "age_hours": 20.8
-    },
-    {
-      "title": "아산 원예농협 , 수출·수급안정·신품종 보급 ‘삼박자’ 성장",
-      "section": "dist",
-      "age_hours": 19.4
-    },
-    {
-      "title": "농협미래전략연구소, '2027년 농업·농촌 10대 이슈' 선정",
+      "title": "한국산 포도 페루 수출 한발 더 가까워져…검역 절차 진전 합의",
       "section": "policy",
-      "age_hours": 19.3
+      "age_hours": 67.0
     },
     {
-      "title": "잦은 비에 제주 감귤 품질 관리 비상…부패 우려 속 수확· 출하 주의보",
-      "section": "supply",
-      "age_hours": 18.8
+      "title": "농민에겐 국산 콩 심으라더니…국회 직영식당 김치 49% 수입산",
+      "section": "policy",
+      "age_hours": 66.6
     },
     {
-      "title": "보은군, 과수화상병 확산 차단 총력… 사과·배 농업인 420명 예방교육",
-      "section": "pest",
-      "age_hours": 18.7
+      "title": "겨울철 고온·우박에 농가 피해… 농식품부 , 이상기상 대응 TF 가동",
+      "section": "policy",
+      "age_hours": 63.1
     },
     {
-      "title": "배추값 40% 하락…농산물 양극화",
-      "section": "supply",
-      "age_hours": 17.0
-    },
-    {
-      "title": "제주시, 남원시 농협에 감귤 공급...농산물 직거래 확대 추진",
+      "title": "성심당 뚫고 캐나다까지 영천 농산물 경북 산지유통 최우수",
       "section": "dist",
-      "age_hours": 15.0
+      "age_hours": 62.6
+    },
+    {
+      "title": "청주 오창농협, 제주 감귤 공동구매로 우박 피해 농가 지원",
+      "section": "pest",
+      "age_hours": 61.0
+    },
+    {
+      "title": "보은군, 과수화상병 예방 총력",
+      "section": "pest",
+      "age_hours": 60.1
+    },
+    {
+      "title": "겨울장마에 참외 생육 부진…최대 주산지 성주 ‘비상’",
+      "section": "supply",
+      "age_hours": 59.8
     }
   ],
   "content_false_positive_samples": [],
@@ -255,21 +255,11 @@
   "story_duplicate_samples": [],
   "commodity_primary_linkage_samples": [
     {
-      "title": "일조량 부족에 멜론 생육 부진 심각…농가 “농업재해 인정을”",
-      "item_label": "멜론",
-      "section": "supply",
+      "title": "우박 덮친 제주 감귤 밭… 농가는 일손 부족, 농협은 보관난",
+      "item_label": "감귤(만감류)",
+      "section": "policy",
       "surface": "commodity_primary",
-      "representative_rank": 3,
-      "reasons": [
-        "title_issue_missing"
-      ]
-    },
-    {
-      "title": "성주군, 일조량 부족 참외농가 에 영양제 긴급 지원",
-      "item_label": "참외",
-      "section": "supply",
-      "surface": "commodity_primary",
-      "representative_rank": 3,
+      "representative_rank": 4,
       "reasons": [
         "title_issue_missing"
       ]
@@ -334,10 +324,10 @@
     "publishable": true,
     "publication_mode": "normal",
     "achievable_briefing_by_section": {
-      "supply": 262,
-      "policy": 90,
-      "dist": 57,
-      "pest": 38
+      "supply": 359,
+      "policy": 136,
+      "dist": 105,
+      "pest": 37
     },
     "thin_pool_sections": {},
     "repair_count": 0,
@@ -351,7 +341,7 @@
         "label": "initial",
         "rank": [
           0,
-          -95.81
+          -95.3
         ]
       }
     ],
