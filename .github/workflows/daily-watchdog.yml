@@ -136,6 +136,8 @@ jobs:
             echo "Delivery receipt was missing; standard-briefing SLA recovery was dispatched."
           elif [[ "$result" == 'non-business-day' ]]; then
             echo "${report_date} is not a KR business day; no briefing is scheduled."
+          elif [[ "$result" == 'before-delivery-window' ]]; then
+            echo "${report_date} briefing is not due before 05:35 KST; no recovery dispatched."
           elif [[ "$result" == 'daily-run-active' ]]; then
             echo "Delivery receipt is pending while the daily run is active: ${run_url}"
           elif [[ "$result" == 'delivery-confirmed-on-time' ]]; then

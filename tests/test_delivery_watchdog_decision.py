@@ -75,6 +75,38 @@ class DeliveryWatchdogDecisionTests(unittest.TestCase):
         self.assertEqual(decision["action"], "dispatch")
         self.assertEqual(decision["result"], "delivery-missing")
 
+    def test_delayed_schedule_after_midnight_does_not_recover_early(self):
+        # 2026-12-16 00:04 KST: GitHub delivered the previous day's 05:35
+        # schedule event ~19 hours late; its skipped run woke the watchdog.
+        decision = decide_delivery_action(
+            {},
+            {
+                "workflow_runs": [
+                    self._run(
+                        10,
+                        "2026-12-15T15:04:05Z",
+                        conclusion="success",
+                        title="daily trigger=github recovery=false",
+                    )
+                ]
+            },
+            now=datetime(2026, 12, 15, 15, 4, 50, tzinfo=timezone.utc),
+            report_date="2026-12-16",
+        )
+
+        self.assertEqual(decision["action"], "none")
+        self.assertEqual(decision["result"], "before-delivery-window")
+
+    def test_recovery_opens_at_primary_schedule_time(self):
+        decision = decide_delivery_action(
+            {},
+            {"workflow_runs": []},
+            now=datetime(2026, 12, 15, 20, 35, tzinfo=timezone.utc),
+            report_date="2026-12-16",
+        )
+
+        self.assertEqual(decision["action"], "dispatch")
+
     def test_early_active_run_is_allowed_to_finish(self):
         decision = decide_delivery_action(
             {},

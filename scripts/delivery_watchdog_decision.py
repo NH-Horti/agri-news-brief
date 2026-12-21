@@ -12,6 +12,12 @@ from zoneinfo import ZoneInfo
 
 KST = ZoneInfo("Asia/Seoul")
 DELIVERY_DEADLINE = time(7, 0)
+# The primary run is scheduled for 05:35 KST. GitHub delivers that schedule
+# event hours late, and when it lands just after midnight KST the completed
+# (skipped) run wakes this watchdog for a day whose briefing is not due yet.
+# Recovering then sent the 12/3 and 12/16 briefings around 00:20-01:40 KST,
+# built without the overnight articles.
+EARLIEST_RECOVERY = time(5, 35)
 STALE_RECOVERY_CUTOFF = time(6, 30)
 HARD_RECOVERY_CUTOFF = time(6, 40)
 
@@ -127,6 +133,22 @@ def decide_delivery_action(
     if not business_day:
         return {
             "result": "non-business-day",
+            "action": "none",
+            "report_date": report_date,
+            "receipt_status": receipt_status or "missing",
+            "receipt_timestamp": "",
+            "delivery_on_time": None,
+            "run_id": "",
+            "run_url": "",
+            "run_status": "not_checked",
+            "run_conclusion": "not_checked",
+            "run_age_minutes": 0,
+            "recovery_run_count": 0,
+        }
+
+    if now_kst < datetime.combine(report_day, EARLIEST_RECOVERY, tzinfo=KST):
+        return {
+            "result": "before-delivery-window",
             "action": "none",
             "report_date": report_date,
             "receipt_status": receipt_status or "missing",
