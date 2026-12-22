@@ -65,7 +65,10 @@ def _same_report_date(created_at: object, report_date: str) -> bool:
 
 
 def _receipt_timestamp(receipt: dict[str, Any]) -> datetime | None:
-    return _parse_timestamp(receipt.get("sent_at_kst") or receipt.get("confirmed_at_kst"))
+    # A same-day operator resend rewrites sent_at_kst; the SLA is judged on the day's first delivery.
+    return _parse_timestamp(
+        receipt.get("first_sent_at_kst") or receipt.get("sent_at_kst") or receipt.get("confirmed_at_kst")
+    )
 
 
 def _is_recovery_run(run: dict[str, Any]) -> bool:

@@ -51336,6 +51336,24 @@ def _daily_delivery_already_succeeded(repo: str, token: str, report_date: str) -
     return True
 
 
+def _first_delivery_timestamp(raw_receipt: str | None, report_date: str) -> str:
+    """같은 날짜의 이전 영수증에 남은 최초 발송 시각.
+
+    운영자가 당일 재발송을 하면 영수증이 새로 쓰이면서 sent_at_kst 가 오후 시각으로 바뀐다.
+    2026-12-22 에는 06:21 정상 발송 뒤 13:26 재발송 영수증을 본 워치독이 07:00 SLA 위반으로
+    실패했다. SLA 는 그날 처음 나간 발송으로 판정해야 하므로 최초 시각을 따로 보존한다.
+    """
+    try:
+        previous = json.loads(raw_receipt or "{}")
+    except Exception:
+        return ""
+    if not isinstance(previous, dict) or str(previous.get("report_date") or "") != report_date:
+        return ""
+    if str(previous.get("channel") or "").strip().lower() != "kakao":
+        return ""
+    return str(previous.get("first_sent_at_kst") or previous.get("sent_at_kst") or "").strip()
+
+
 def _write_delivery_receipt(
     repo: str,
     token: str,
@@ -51362,11 +51380,14 @@ def _write_delivery_receipt(
             section: len(by_section.get(section, []) or []) for section in _section_keys()
         },
     }
-    raw_new = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
     last_exc: Exception | None = None
     for attempt in range(3):
         try:
-            _raw_old, sha = github_get_file(repo, path, token, ref="main")
+            raw_old, sha = github_get_file(repo, path, token, ref="main")
+            first_sent = _first_delivery_timestamp(raw_old, report_date)
+            if first_sent:
+                payload["first_sent_at_kst"] = first_sent
+            raw_new = json.dumps(payload, ensure_ascii=False, indent=2) + "\n"
             github_put_file(
                 repo,
                 path,

@@ -1,3 +1,4 @@
+import json
 import sys
 import tempfile
 import unittest
@@ -252,6 +253,40 @@ class TestKakaoRuntimeBehavior(unittest.TestCase):
 
         self.assertEqual(status, "sent_receipt_failed")
         write_status.assert_called_once_with("sent_receipt_failed")
+
+
+class DeliveryReceiptResendTests(unittest.TestCase):
+    def _write(self, previous):
+        written = {}
+
+        def fake_put(repo, path, raw, token, message, sha=None, branch=None):
+            written["raw"] = raw
+
+        with (
+            patch.object(main, "github_get_file", return_value=(json.dumps(previous), "sha1")),
+            patch.object(main, "github_put_file", side_effect=fake_put),
+        ):
+            main._write_delivery_receipt(
+                "o/r", "t", "2026-12-22", "https://example.com/archive/2026-12-22.html", "text", {},
+                publication_mode="normal",
+            )
+        return json.loads(written["raw"])
+
+    def test_resend_keeps_the_first_delivery_time(self):
+        receipt = self._write(
+            {"report_date": "2026-12-22", "status": "superseded", "channel": "kakao",
+             "sent_at_kst": "2026-12-22T06:21:17+09:00"}
+        )
+        self.assertEqual(receipt["first_sent_at_kst"], "2026-12-22T06:21:17+09:00")
+        self.assertEqual(receipt["status"], "success")
+
+    def test_first_delivery_has_no_carried_time(self):
+        self.assertNotIn("first_sent_at_kst", self._write({}))
+        self.assertNotIn(
+            "first_sent_at_kst",
+            self._write({"report_date": "2026-12-21", "channel": "kakao", "sent_at_kst": "2026-12-21T06:20:00+09:00"}),
+        )
+
 
 
 if __name__ == "__main__":

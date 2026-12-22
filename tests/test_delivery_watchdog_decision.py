@@ -53,6 +53,23 @@ class DeliveryWatchdogDecisionTests(unittest.TestCase):
         self.assertTrue(decision["delivery_on_time"])
         self.assertEqual(decision["action"], "none")
 
+    def test_same_day_resend_is_judged_on_the_first_delivery(self):
+        # 2026-12-22: 06:21 발송 뒤 운영자 재발송(13:26) 영수증을 워치독이 SLA 위반으로 판정했다.
+        decision = decide_delivery_action(
+            {
+                "status": "success",
+                "sent_at_kst": "2026-12-22T13:26:42+09:00",
+                "first_sent_at_kst": "2026-12-22T06:21:17+09:00",
+            },
+            {"workflow_runs": []},
+            now=datetime(2026, 12, 22, 6, 36, tzinfo=timezone.utc),
+            report_date="2026-12-22",
+        )
+
+        self.assertEqual(decision["result"], "delivery-confirmed-on-time")
+        self.assertTrue(decision["delivery_on_time"])
+        self.assertEqual(decision["action"], "none")
+
     def test_late_receipt_is_visible_as_sla_failure(self):
         decision = decide_delivery_action(
             {"status": "success", "sent_at_kst": "2026-08-03T07:01:00+09:00"},
