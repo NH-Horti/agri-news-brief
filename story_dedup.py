@@ -229,3 +229,48 @@ def duplicate_event_reason(
         "named_policy_program": "same_named_policy_program",
         "agency_advisory": "same_agency_advisory",
     }.get(left[0], "same_canonical_event")
+
+
+# --- Loose same-story test for candidate lists shown to the editorial model ---
+#
+# canonical_event_fingerprint is deliberately conservative because it removes cards from
+# the published page. The list of replacement candidates has the opposite problem: it is
+# cut to the top N by score, and on 2026-12-22 four of supply's ten rows were the same
+# Chungbuk 62억 budget story and five of policy's ten were the Jeju hail package, so the
+# model saw "18 distinct events for 20 slots" and put duplicates back on the page.
+# Hiding a row here only narrows that prompt list, so a looser test is safe.
+
+_CANDIDATE_MONEY_FLOOR = 100_000_000
+_CANDIDATE_TITLE_JACCARD = 0.45
+
+CandidateStorySignature = tuple[EventFingerprint, str, frozenset[int], frozenset[str]]
+
+
+def candidate_story_signature(title: str, description: str = "") -> CandidateStorySignature:
+    title_n = _normalize(title)
+    lead_n = _normalize(description)
+    compact_title = _compact(title_n)
+    money = frozenset(
+        amount
+        for amount in _money_amounts(f"{title_n} {lead_n[:400]}")
+        if amount >= _CANDIDATE_MONEY_FLOOR
+    )
+    bigrams = frozenset(compact_title[i : i + 2] for i in range(len(compact_title) - 1))
+    return (
+        canonical_event_fingerprint(title, description),
+        _region_anchor(title_n, lead_n),
+        money,
+        bigrams,
+    )
+
+
+def same_candidate_story(left: CandidateStorySignature, right: CandidateStorySignature) -> str:
+    """Return why two candidate rows read as one story, or "" when they do not."""
+    if left[0] and left[0] == right[0]:
+        return "same_event_fingerprint"
+    if left[1] and left[1] == right[1] and left[2] & right[2]:
+        return "same_region_and_amount"
+    union = left[3] | right[3]
+    if union and len(left[3] & right[3]) / len(union) >= _CANDIDATE_TITLE_JACCARD:
+        return "similar_title"
+    return ""

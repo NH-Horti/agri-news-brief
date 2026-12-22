@@ -148,6 +148,35 @@ class EditorialEvalTests(unittest.TestCase):
         self.assertGreater(payload["section_count_targets"]["score"], 0.0)
         self.assertLessEqual(payload["section_count_targets"]["score"], 100.0)
 
+    def test_raw_candidates_show_each_story_once(self):
+        # 2026-12-22: 같은 보도자료의 매체판이 후보 상위 10건을 채워 교체안이 중복을 되들였다.
+        def row(title, score, tier=2, description=""):
+            return {
+                "title": title,
+                "description": description,
+                "link": f"https://example.com/{abs(hash(title))}",
+                "score": score,
+                "press_tier": tier,
+            }
+
+        rows = [
+            row("기후변화 인한 농산물 가격 널뛰기 막자…충북도, 62억원 투입해 대응", 44.3, tier=1),
+            row("충북도, 내년 농산물 수급관리 62억 투입…채소·과수 지원 4.6배", 43.6, tier=3),
+            row("충북도, 농산물값 널뛰기 막는다…수급관리에 62억원 투입", 39.9),
+            row("비규격 세척무 유통 지도·단속반 운영", 39.5),
+            row("제주시, 비규격 세척무 유통 지도·단속 추진", 39.2),
+            row("정부, 겨울철 배추·무·마늘 수급 안정 나서", 39.0),
+            row("전북도, 농산물 수급 관리 품목 6개로 확대", 38.0, description="전북도는 94억원을 투입한다."),
+        ]
+        candidates = editorial_eval._raw_candidates({"raw_by_section": {"supply": rows}}, 3)["supply"]
+
+        titles = [candidate["title"] for candidate in candidates]
+        self.assertEqual(len(titles), 3)
+        # 같은 사건은 한 건만, 더 높은 매체 등급 판이 자리를 이어받는다.
+        self.assertEqual(titles[0], "충북도, 내년 농산물 수급관리 62억 투입…채소·과수 지원 4.6배")
+        self.assertEqual(titles[1], "비규격 세척무 유통 지도·단속반 운영")
+        self.assertEqual(titles[2], "정부, 겨울철 배추·무·마늘 수급 안정 나서")
+
     def test_evaluate_editorial_quality_normalizes_llm_response(self):
         session = _FakeSession()
         result = editorial_eval.evaluate_editorial_quality(

@@ -10,6 +10,7 @@ from typing import Any
 import requests
 
 import llm_claude
+from story_dedup import candidate_story_signature, same_candidate_story
 
 from report_eval import (
     BRIEFING_SURFACE,
@@ -751,6 +752,34 @@ def _apply_editorial_acceptance_gate(
     return result
 
 
+def _distinct_story_rows(rows: list[dict[str, Any]], limit: int) -> list[dict[str, Any]]:
+    """Take the top rows by score, showing each story once.
+
+    Rewrites of one press release used to fill most of the visible list, which left the
+    model too few distinct stories to fill a section without duplicates. A later rewrite
+    from a better source tier takes over the slot of the row it duplicates.
+    """
+    kept: list[dict[str, Any]] = []
+    signatures: list[Any] = []
+    for row in rows:
+        signature = candidate_story_signature(
+            str(row.get("title") or ""),
+            str(row.get("description") or row.get("summary") or ""),
+        )
+        duplicate_of = next(
+            (index for index, seen in enumerate(signatures) if same_candidate_story(signature, seen)),
+            None,
+        )
+        if duplicate_of is None:
+            if len(kept) < limit:
+                kept.append(row)
+                signatures.append(signature)
+            continue
+        if _as_float(row.get("press_tier"), 0.0) > _as_float(kept[duplicate_of].get("press_tier"), 0.0):
+            kept[duplicate_of] = row
+    return kept
+
+
 def _raw_candidates(
     snapshot_payload: dict[str, Any],
     max_raw_per_section: int,
@@ -782,15 +811,18 @@ def _raw_candidates(
             for link in (excluded_links_by_section or {}).get(section, set())
             if str(link or "").strip()
         }
-        sorted_rows = sorted(
-            (
-                row
-                for row in rows
-                if isinstance(row, dict) and _row_link(row) not in excluded_links
+        sorted_rows = _distinct_story_rows(
+            sorted(
+                (
+                    row
+                    for row in rows
+                    if isinstance(row, dict) and _row_link(row) not in excluded_links
+                ),
+                key=lambda row: _as_float(row.get("score"), 0.0),
+                reverse=True,
             ),
-            key=lambda row: _as_float(row.get("score"), 0.0),
-            reverse=True,
-        )[:max(1, max_raw_per_section)]
+            max(1, max_raw_per_section),
+        )
         visible_links = {_row_link(row) for row in sorted_rows}
         raw_links = {_row_link(row) for row in rows if isinstance(row, dict)}
         for row in (extra_candidates_by_section or {}).get(section, []) or []:
