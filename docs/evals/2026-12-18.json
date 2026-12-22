@@ -1,6 +1,6 @@
 {
   "report_date": "2026-12-18",
-  "generated_at_kst": "2026-12-22T11:35:43+09:00",
+  "generated_at_kst": "2026-12-22T17:26:53+09:00",
   "status": "warn",
   "overall_score": 97.73,
   "operational_score": 98.41,
@@ -113,7 +113,7 @@
     "freshness_window_mode": "regular",
     "freshness_gap_offset_hours": 0.0,
     "seed_coverage_score": 0.6667,
-    "section_alignment_fit_avg": 3.6255,
+    "section_alignment_fit_avg": 3.481,
     "section_alignment_low_fit_rate": 0.05,
     "section_alignment_cross_gap_rate": 0.0,
     "section_alignment_weak_stage_rate": 0.0,
@@ -333,16 +333,16 @@
   ],
   "adaptive_evaluation": {
     "full_editorial_eval": true,
-    "reason": "hard_issue_excision_2",
+    "reason": "hard_issue_excision_1",
     "stable_days_required": 20
   },
   "editorial": {
     "status": "success",
     "rubric_version": 3,
     "model": "claude-opus-5-5",
-    "generated_at_kst": "2026-12-22T11:35:57+09:00",
-    "score": 81.15,
-    "model_reported_score": 81.5,
+    "generated_at_kst": "2026-12-22T17:27:07+09:00",
+    "score": 80.45,
+    "model_reported_score": 81.0,
     "score_method": "weighted_components_v1",
     "component_weights": {
       "article_selection": 0.25,
@@ -359,93 +359,93 @@
     "target_status": "needs_iteration",
     "scores": {
       "article_selection": 80.0,
-      "section_fit": 82.0,
+      "section_fit": 80.0,
       "core_pick_quality": 78.0,
       "summary_usefulness": 85.0,
       "missed_opportunity": 78.0,
-      "noise_control": 88.0
+      "noise_control": 84.0
     },
-    "summary": "All sections are filled to 5 cards and most picks are relevant. However, several core picks are weak while stronger candidates went unused. The supply core is a franchise-angle tomato story. The policy core is a 전농 cafeteria complaint, chosen over the national winter-disaster response story (newsis). The dist core is an Asan coop profile, while the strong Seoul Shinmun/Edaily online wholesale stories were unused. The pest section includes a product promo (도프) and a local fire-blight education event. The ToBRFV compensation standard, a national response story, sits only as a tail.",
+    "summary": "Counts met, but the selection has several weaknesses. The Jeju hail/winter-rain story is spread across supply, policy and pest. The supply core is a franchise-angle tomato piece. Dist leans on cooperative-performance and local direct-trade items, while stronger candidates such as the Seoul online-wholesale piece and the contract-trading forum were passed over. Pest includes a product promotion and lacks a stronger national core: the ToBRFV compensation standard sits in a tail slot.",
     "issues": [
+      {
+        "type": "duplicate_theme",
+        "severity": "moderate",
+        "section": "policy",
+        "title": "제주도, 겨울 우박·장마 피해 농가 지원 대책 논의 착수",
+        "reason": "This duplicates the supply core '재해 인정 제주 월동채소 수급 안정' (same TF meeting).",
+        "suggested_action": "Replace with the newsis national winter disaster-response story or the 꽃시장 개방 editorial."
+      },
       {
         "type": "weak_core",
         "severity": "moderate",
         "section": "supply",
         "title": "토마토 값 위협하는 바이러스···가격 급락에도 프랜차이즈업계 '노란...",
-        "reason": "Franchise-angle story with vague substance; the price-polarization story (배추값 40% 하락) is stronger.",
-        "suggested_action": "Demote from core and promote '배추값 40% 하락…농산물 양극화' to core."
-      },
-      {
-        "type": "weak_core",
-        "severity": "moderate",
-        "section": "policy",
-        "title": "국회 구내식당 배추김치 절반이 ‘외국산’…전농 “공공급식부터 우리...",
-        "reason": "Low-fit (0.76) advocacy piece made core through a repair stage.",
-        "suggested_action": "Demote from core; use the newsis winter-disaster policy response story as core instead."
-      },
-      {
-        "type": "missed_candidate",
-        "severity": "moderate",
-        "section": "policy",
-        "title": "눈·한파 걱정하던 겨울 농사, 비·우박에 몸살…재해 대응도 바뀐다",
-        "reason": "National policy shift on winter-disaster response with high fit (5.32) was left unselected.",
-        "suggested_action": "Select it, replacing the 화천군의회 local council item."
+        "reason": "The franchise-industry angle is speculative; the naeil price-polarization piece has stronger data.",
+        "suggested_action": "Demote from core; promote '배추값 40% 하락' to core."
       },
       {
         "type": "weak_core",
         "severity": "moderate",
         "section": "dist",
         "title": "아산원예농협, 수출· 수급 안정·신품종 보급 ‘삼박자’ 성장",
-        "reason": "Single-coop performance profile is weak as a dist core.",
-        "suggested_action": "Demote from core; promote a national dist story (online wholesale or 계약거래 수급관리) instead."
-      },
-      {
-        "type": "missed_candidate",
-        "severity": "moderate",
-        "section": "dist",
-        "title": "겨울채소 수급관리, 계약재배·계약거래에 달렸다",
-        "reason": "Tier-1 market-operation story with fit 5.33 was skipped in favor of the Jeju-Namwon 직거래 filler.",
-        "suggested_action": "Replace the 제주시-남원 감귤 직거래 card with this story."
+        "reason": "This is a cooperative performance profile, not a timely operational story.",
+        "suggested_action": "Demote from core; use the online-wholesale market story or the Seoul direct-delivery piece as core."
       },
       {
         "type": "promotional_filler",
         "severity": "moderate",
         "section": "pest",
         "title": "도프의 '아미65·씨에스타52' 겨울철 냉해방지제로 주목",
-        "reason": "Commercial product promotion.",
-        "suggested_action": "Replace with the Yonhap Jeju 겨울장마 피해 TF story or the KBS cucumber damage story."
+        "reason": "This is a product promotion.",
+        "suggested_action": "Replace with a substantive pest or weather-damage story."
       },
       {
         "type": "weak_core",
+        "severity": "moderate",
+        "section": "pest",
+        "title": "토마토 갈색주름과실바이러스 보상 기준 마련…4개 유형 표준보상 적용",
+        "reason": "A national ToBRFV control-compensation standard is stronger than the regional advisory core.",
+        "suggested_action": "Promote to core; demote the 경남농기원 advisory."
+      },
+      {
+        "type": "missed_candidate",
+        "severity": "moderate",
+        "section": "dist",
+        "title": "\"겨울채소 수급관리, 계약재배·계약거래에 달렸다\"",
+        "reason": "This tier-1 market-operation story was skipped in favor of local direct-trade filler.",
+        "suggested_action": "Replace '제주시, 남원시 농협에 감귤 공급'."
+      },
+      {
+        "type": "bad_summary",
         "severity": "minor",
         "section": "pest",
         "title": "토마토 갈색주름과실바이러스 보상 기준 마련…4개 유형 표준보상 적용",
-        "reason": "National RDA response on a named pest is stronger than the generic 경남 월동 관리 notice.",
-        "suggested_action": "Promote to core; demote the 경남농기원 notice. Also fix the repeated sentence in its summary."
+        "reason": "The second sentence repeats the first.",
+        "suggested_action": "State the 4 compensation types instead."
       },
       {
-        "type": "duplicate_theme",
+        "type": "noise",
         "severity": "minor",
-        "section": "supply",
-        "title": "잦은 비에 제주 감귤 품질 관리 비상…부패 우려 속 수확· 출하 주의보",
-        "reason": "Jeju rain/hail theme repeats across supply, dist, and pest.",
-        "suggested_action": "Swap in a different-region supply story, such as the KBS 오이·수박 하우스 피해 story."
+        "section": "policy",
+        "title": "[화천군의회 중계석] \"농가 생산비 부담 줄이고 귀농귀촌 정착 지원해야...",
+        "reason": "This is a local council speech with low national relevance.",
+        "suggested_action": "Swap for the ikpnews piece on national disaster compensation."
       }
     ],
     "section_notes": {
-      "supply": "Filled to 5, but the core is weak and Jeju items are over-represented; the price-polarization story should lead.",
-      "policy": "The 가격안정제 core is good. The 전농 core and the 화천 council item are weak, and the national disaster-response story was missed.",
-      "dist": "Online wholesale and the Haenam export to France are good picks. The Asan core and the local 직거래 card are weak, and the 계약거래 story was missed.",
-      "pest": "The ToBRFV compensation story is underused as a tail. The 도프 promo is filler, and the 보은 fire-blight education item is only a generic local notice."
+      "supply": "The price-polarization and Ulsan cucumber stories are solid. The tomato-franchise core is weak. The yonhapnewstv story on 836ha of Jeju damage was available and was missed.",
+      "policy": "The 가격안정제 core is good. The Jeju TF item duplicates supply, and the Hwacheon council item is noise. The flower-market opening editorial and the national disaster-compensation stories were missed.",
+      "dist": "The online wholesale market and Haenam cabbage export picks are good. The Asan cooperative core and the Jeju direct-trade item are weak. The contract-trading and Seoul direct-delivery stories were missed.",
+      "pest": "The fire-blight education and ToBRFV stories are relevant. The product promo is filler. Core choice should favor the ToBRFV national measure."
     },
     "improvement_suggestions": [
-      "Prefer national policy or response stories over single-organization profiles for core slots.",
-      "Filter commercial product promotions out of the pest section.",
-      "Limit cards on the same regional theme (Jeju weather) across sections.",
-      "Promote national pest-response measures (ToBRFV compensation) to core.",
-      "Deduplicate repeated sentences within summaries."
+      "Deduplicate the Jeju disaster TF story across sections.",
+      "Prioritize national tier-1 market-operation stories over cooperative profiles for dist core.",
+      "Block product-promotion pieces from pest.",
+      "Promote national pest measures to core over regional advisories.",
+      "Check summaries for repeated sentences."
     ],
-    "raw_response_excerpt": "{\"score\":81.5,\"scores\":{\"article_selection\":80,\"section_fit\":82,\"core_pick_quality\":78,\"summary_usefulness\":85,\"missed_opportunity\":78,\"noise_control\":88},\"summary\":\"All sections are filled to 5 cards and most picks are relevant. However, several core picks are weak while stronger candidates went unused. The supply core is a franchise-angle tomato story. The policy core is a 전농 cafeteria complaint, chosen over the national winter-disaster response story (newsis). The dist core is an Asan coop profile, while the strong Seoul Shinmun/Edaily online wholesale stories were unused. The pest section includes a product promo (도프) and a local fire-blight education event. The ToBRFV compensation standard, a national response story, sits only as a tail.\",\"issues\":[{\"type\":\"weak_core\",\"severity\":\"moderate\",\"section\":\"supply\",\"title\":\"토마토 값 위협하는 바이러스···가격 급락에도 프랜차이즈업계 '노란...\",\"reason\":\"Franchise-angle story with vague substance; the price-polarization story (배추값 40% 하락) is stronger.\",\"suggested_action\":\"Demote from core and promote '배추값 40% 하락…농산물 양극화' to core.\"},{\"type\":\"weak_core\",\"severity\":\"moderate\",\"section\":\"policy\",\"title\":\"국회 구내식당 배추김치 절반이 ‘외국산’…전농 “공공급식부터 우리...\",\"reason\":\"Low-fit (0....",
+    "raw_response_excerpt": "{\"score\":81,\"scores\":{\"article_selection\":80,\"section_fit\":80,\"core_pick_quality\":78,\"summary_usefulness\":85,\"missed_opportunity\":78,\"noise_control\":84},\"summary\":\"Counts met, but the selection has several weaknesses. The Jeju hail/winter-rain story is spread across supply, policy and pest. The supply core is a franchise-angle tomato piece. Dist leans on cooperative-performance and local direct-trade items, while stronger candidates such as the Seoul online-wholesale piece and the contract-trading forum were passed over. Pest includes a product promotion and lacks a stronger national core: the ToBRFV compensation standard sits in a tail slot.\",\"issues\":[{\"type\":\"duplicate_theme\",\"severity\":\"moderate\",\"section\":\"policy\",\"title\":\"제주도, 겨울 우박·장마 피해 농가 지원 대책 논의 착수\",\"reason\":\"This duplicates the supply core '재해 인정 제주 월동채소 수급 안정' (same TF meeting).\",\"suggested_action\":\"Replace with the newsis national winter disaster-response story or the 꽃시장 개방 editorial.\"},{\"type\":\"weak_core\",\"severity\":\"moderate\",\"section\":\"supply\",\"title\":\"토마토 값 위협하는 바이러스···가격 급락에도 프랜차이즈업계 '노란...\",\"reason\":\"The franchise-industry angle is speculative; the naeil price-polarization piece has stronger data.\",\"suggested_...",
     "section_count_score": 100.0,
     "section_count_status": "target_met",
     "section_count_context": {
@@ -539,22 +539,22 @@
     },
     "model_snapshot": "claude-opus-5-5",
     "usage": {
-      "input_tokens": 30140,
+      "input_tokens": 30173,
       "cached_input_tokens": 0,
       "cache_write_input_tokens": 0,
-      "output_tokens": 1696,
-      "total_tokens": 31836,
-      "estimated_cost_usd": 0.15448,
+      "output_tokens": 1615,
+      "total_tokens": 31788,
+      "estimated_cost_usd": 0.152992,
       "pricing_basis": "claude-list-price-2026-11"
     }
   },
-  "editorial_score": 81.15,
+  "editorial_score": 80.45,
   "editorial_improvement_plan": {
     "mode": "shadow_replay_loop",
     "proposal_only": true,
     "target_score": 82.0,
-    "current_editorial_score": 81.15,
-    "model_reported_score": 81.5,
+    "current_editorial_score": 80.45,
+    "model_reported_score": 81.0,
     "quality_tier": "needs_iteration",
     "target_status": "needs_iteration",
     "iteration_budget": 3,
@@ -636,7 +636,8 @@
       "core_quality",
       "missed_opportunity",
       "article_selection",
-      "noise_control"
+      "noise_control",
+      "summary_usefulness"
     ],
     "recommended_actions": [
       {
@@ -662,6 +663,12 @@
         "target": "semantic_false_positive_gate",
         "direction": "tighten",
         "reason": "Selected cards included low editorial-value noise."
+      },
+      {
+        "kind": "summary_prompt",
+        "target": "latest-feedback.txt",
+        "direction": "add_editorial_feedback",
+        "reason": "Summaries should explain impact and decision value, not just restate titles."
       }
     ],
     "current_selection_guardrails": {
@@ -707,7 +714,7 @@
     "target_score": 82.0,
     "operational_score": 98.41,
     "reader_quality_score": 98.23,
-    "editorial_score": 81.15,
+    "editorial_score": 80.45,
     "headline_score": 97.73,
     "reason": "editorial_acceptance_gate_failed",
     "bounded_penalty": 0.5,
@@ -739,14 +746,14 @@
       {
         "attempt": 1,
         "status": "success",
-        "reason": "Supply now leads with the national price-polarization story and the KBS cucumber/watermelon greenhouse damage story. The weak franchise tomato piece is dropped. Jeju coverage is reduced to a single quantified damage story. Policy adds the required newsis national disaster-response story as core alongside the 가격안정제 rollout. The 전농 piece is demoted to non-core and the 화천 council item is dropped. Dist adds the required 계약거래 story as core and makes the Haenam export to France core. Asan stays as a non-core tail. The 직거래 filler is replaced with the Jeju citrus wholesale price story. The newsasia online-wholesale card is dropped to respect the one-tier-1-per-section limit. Pest makes ToBRFV compensation the required core and removes the 도프 promotion. The fire-blight item uses the tier-2 source....",
+        "reason": "Supply: I dropped the speculative tomato-franchise core and made the naeil price-polarization piece core. I also added the missed yonhapnewstv story on 836ha of Jeju damage and the KBS greenhouse cucumber damage report as cores. Policy: I removed the excluded Jeju TF item and the Hwacheon council speech. In their place I added the flower-market opening editorial and the newsis national winter disaster-response story. Dist: I added the required ikpnews contract-trading story as core and kept the Haenam export story as core. The Asan cooperative profile stays as a non-core tail. The Jeju direct-trade item is replaced by the Jeju citrus wholesale-price story. Pest: the ToBRFV compensation standard is now core. The excluded product promotion is replaced by the JIBS hail and citrus damage repo...",
         "usage": {
-          "input_tokens": 32741,
+          "input_tokens": 32629,
           "cached_input_tokens": 0,
           "cache_write_input_tokens": 0,
-          "output_tokens": 1914,
-          "total_tokens": 34655,
-          "estimated_cost_usd": 0.169244,
+          "output_tokens": 1754,
+          "total_tokens": 34383,
+          "estimated_cost_usd": 0.165596,
           "pricing_basis": "claude-list-price-2026-11"
         },
         "model_verification_funded": true,
@@ -756,17 +763,39 @@
           "dist": 5,
           "pest": 5
         },
-        "invalidated_summary_cache_entries": 0,
+        "partially_applied_sections": [
+          "dist",
+          "pest",
+          "policy"
+        ],
+        "retained_sections": [
+          "supply"
+        ],
+        "local_validation_errors": [
+          {
+            "section": "supply",
+            "reason": "editorial_issue_excised",
+            "link": "https://edaily.co.kr/News/Read?newsId=04188566645679504&mediaCodeNo=257",
+            "title": "가락시장 직행한 강원도 사과…온라인도매시장 거래액 40% 늘어"
+          }
+        ],
+        "invalidated_summary_cache_entries": 1,
         "applied_repair": 1,
         "outcome": {
-          "overall_score": 95.44,
-          "editorial_score": 83.3,
+          "overall_score": 94.54,
+          "editorial_score": 80.15,
           "hard_issues": [
+            {
+              "type": "duplicate_theme",
+              "severity": "major",
+              "section": "pest",
+              "title": "우박에 겨울장마까지 직격탄...농작물 관리·수급 '비상'"
+            },
             {
               "type": "missed_candidate",
               "severity": "major",
               "section": "dist",
-              "title": "농산물 온라인도매시장, 거래액 1조 5천억 원 조기 달성…유통 혁신 이끈다"
+              "title": "농산물 온라인도매시장, 거래액 1조 5천억 원 조기 달성"
             }
           ],
           "cards_outside_proposal": []
@@ -775,14 +804,14 @@
       {
         "attempt": 2,
         "status": "success",
-        "reason": "The major issue is fixed: the national online wholesale market story (1.5조원 target reached early) is now dist core, alongside the required 아산원예농협 core. The 감귤 promotion card is replaced by a quantified 감귤 direct-trade card. The 해남 배추 export is demoted to non-core, and the required contract-farming story stays in dist only. Dist therefore carries two source_tier 1 cards, which breaks the one-per-section limit; this is unavoidable because both are required links. The briefing has 3 tier-1 cards in total. In policy, the excluded 전농 catering item is replaced by 삼척 245억 농정시책. I did not use the suggested 농정신문 재해보상 article because it is tier 1 and policy already holds the tier-1 가격안정제 card. In pest, the excluded JIBS Jeju card is removed and ToBRFV compensation is core along with 보은 fire blight...",
+        "reason": "Capped the Jeju hail/rain disaster theme at two cards (supply Yonhap TV, policy Newsis) and removed the excluded JIBS and promo cards. Added the online wholesale market milestone as dist core, along with the required 아산 core and the 계약거래 card. The required national disaster-compensation piece replaces the 국회 김치 story in policy. The 배추 price data now anchors supply core, and the speculative tomato franchise story was dropped. In pest, ToBRFV compensation and 화상병 are core, and 경북 weather damage is non-core. There are three tier-1 cards in total. Policy dropped newsam to keep one tier-1 card there. Dist holds two tier-1 cards only because both are required by the repair constraints.",
         "usage": {
-          "input_tokens": 31613,
+          "input_tokens": 31919,
           "cached_input_tokens": 0,
           "cache_write_input_tokens": 0,
-          "output_tokens": 2264,
-          "total_tokens": 33877,
-          "estimated_cost_usd": 0.171732,
+          "output_tokens": 1918,
+          "total_tokens": 33837,
+          "estimated_cost_usd": 0.166036,
           "pricing_basis": "claude-list-price-2026-11"
         },
         "model_verification_funded": true,
@@ -804,21 +833,27 @@
           {
             "section": "dist",
             "reason": "low_tier_source_section_cap",
-            "link": "https://newsasia.kr/news/article.html?no=468074",
-            "title": "농산물 온라인도매시장, 거래액 1조 5천억 원 조기 달성…유통 혁신 이끈다"
+            "link": "https://ikpnews.net/news/articleView.html?idxno=72286",
+            "title": "\"겨울채소 수급관리, 계약재배·계약거래에 달렸다\""
           }
         ],
-        "invalidated_summary_cache_entries": 0,
+        "invalidated_summary_cache_entries": 1,
         "applied_repair": 2,
         "outcome": {
-          "overall_score": 95.16,
-          "editorial_score": 80.2,
+          "overall_score": 78.85,
+          "editorial_score": 78.85,
           "hard_issues": [
             {
               "type": "missed_candidate",
               "severity": "major",
               "section": "dist",
-              "title": "농산물 온라인도매시장, 거래액 1조 5천억 원 조기 달성…유통 혁신 이끈다"
+              "title": "농산물 온라인도매시장, 거래액 1조 5천억 원 조기 달성"
+            },
+            {
+              "type": "off_topic",
+              "severity": "blocking",
+              "section": "pest",
+              "title": "농진청, 농촌 현안 9건 해결 기여한 직원 18명 특별 포상"
             }
           ],
           "cards_outside_proposal": []
@@ -830,38 +865,12 @@
         "attempt": 1,
         "targets": [
           {
-            "section": "policy",
-            "title": "제주도, 겨울 우박·장마 피해 농가 지원 대책 논의 착수",
-            "link": "https://headlinejeju.co.kr/news/articleView.html?idxno=604052",
-            "issue_type": "duplicate_story",
-            "severity": "major",
-            "reason": "Same Jeju TF story also appears in supply (#2) and pest (#20)."
-          },
-          {
             "section": "pest",
             "title": "제주 우박·겨울장마 피해 확산에 재해 대응 전담팀 가동",
             "link": "https://yna.co.kr/view/AKR20261217126300056?input=1195m",
             "issue_type": "duplicate_story",
-            "severity": "moderate",
-            "reason": "Third repeat of the Jeju TF story."
-          }
-        ],
-        "summary_fixes": [],
-        "status": "applied",
-        "verification": "model_reevaluated",
-        "overall_after": 77.7,
-        "editorial_after": 77.7
-      },
-      {
-        "attempt": 2,
-        "targets": [
-          {
-            "section": "policy",
-            "title": "한국청과, 농산물 제값 받기 교육",
-            "link": "https://farmnmarket.com/news/article.html?no=29105",
-            "issue_type": "false_positive",
-            "severity": "blocking",
-            "reason": "A local training event, not policy."
+            "severity": "major",
+            "reason": "The same Jeju TF launch also appears in policy (headlinejeju) and supply (jejudomin)."
           },
           {
             "section": "dist",
@@ -869,14 +878,32 @@
             "link": "https://edaily.co.kr/News/Read?newsId=04188566645679504&mediaCodeNo=257",
             "issue_type": "duplicate_story",
             "severity": "moderate",
-            "reason": "Same online wholesale market 40% growth story as position 11; both are core."
+            "reason": "This repeats the same aT showcase event and 40% growth figure as the newsasia online wholesale core."
           }
         ],
         "summary_fixes": [],
         "status": "applied",
         "verification": "model_reevaluated",
         "overall_after": 97.73,
-        "editorial_after": 81.15
+        "editorial_after": 80.45
+      },
+      {
+        "attempt": 2,
+        "targets": [
+          {
+            "section": "pest",
+            "title": "농진청, 농촌 현안 9건 해결 기여한 직원 18명 특별 포상",
+            "link": "https://nongup.net/news/articleView.html?idxno=34216",
+            "issue_type": "off_topic",
+            "severity": "blocking",
+            "reason": "An internal staff award about liquid-fertilizer standards is not a pest or growth-risk story."
+          }
+        ],
+        "summary_fixes": [],
+        "status": "applied",
+        "verification": "model_reevaluated",
+        "overall_after": 78.85,
+        "editorial_after": 78.85
       }
     ],
     "hard_issue_excision_limit": 2,
@@ -891,13 +918,6 @@
       {
         "label": "excision_1",
         "rank": [
-          2,
-          -77.7
-        ]
-      },
-      {
-        "label": "excision_2",
-        "rank": [
           1,
           -97.73
         ]
@@ -906,18 +926,25 @@
         "label": "repair_1",
         "rank": [
           1,
-          -95.44
+          -94.54
         ]
       },
       {
         "label": "repair_2",
         "rank": [
-          1,
-          -95.16
+          2,
+          -78.85
+        ]
+      },
+      {
+        "label": "excision_2",
+        "rank": [
+          2,
+          -78.85
         ]
       }
     ],
-    "restored_best_state": "excision_2",
+    "restored_best_state": "excision_1",
     "guaranteed_delivery": {},
     "deadline_kst": "06:50",
     "deadline_reached": true,
@@ -937,97 +964,119 @@
       {
         "stage": "editorial_eval",
         "model": "claude-opus-5-5",
-        "input_tokens": 30205,
+        "input_tokens": 30221,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 1499,
-        "total_tokens": 31704,
-        "estimated_cost_usd": 0.1508,
+        "output_tokens": 1679,
+        "total_tokens": 31900,
+        "estimated_cost_usd": 0.154464,
         "pricing_basis": "claude-list-price-2026-11"
       },
       {
         "stage": "editorial_eval",
         "model": "claude-opus-5-5",
-        "input_tokens": 30156,
+        "input_tokens": 30173,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 1461,
-        "total_tokens": 31617,
-        "estimated_cost_usd": 0.149844,
-        "pricing_basis": "claude-list-price-2026-11"
-      },
-      {
-        "stage": "editorial_eval",
-        "model": "claude-opus-5-5",
-        "input_tokens": 30140,
-        "cached_input_tokens": 0,
-        "cache_write_input_tokens": 0,
-        "output_tokens": 1696,
-        "total_tokens": 31836,
-        "estimated_cost_usd": 0.15448,
+        "output_tokens": 1615,
+        "total_tokens": 31788,
+        "estimated_cost_usd": 0.152992,
         "pricing_basis": "claude-list-price-2026-11"
       },
       {
         "stage": "editorial_repair",
         "model": "claude-opus-5-5",
-        "input_tokens": 32741,
+        "input_tokens": 32629,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 1914,
-        "total_tokens": 34655,
-        "estimated_cost_usd": 0.169244,
+        "output_tokens": 1754,
+        "total_tokens": 34383,
+        "estimated_cost_usd": 0.165596,
         "pricing_basis": "claude-list-price-2026-11"
       },
       {
         "stage": "summary",
         "model": "claude-opus-5-5",
-        "input_tokens": 1592,
+        "input_tokens": 1333,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 321,
-        "total_tokens": 1913,
-        "estimated_cost_usd": 0.012788,
+        "output_tokens": 195,
+        "total_tokens": 1528,
+        "estimated_cost_usd": 0.009232,
         "pricing_basis": "claude-list-price-2026-11"
       },
       {
         "stage": "editorial_eval",
         "model": "claude-opus-5-5",
-        "input_tokens": 30034,
+        "input_tokens": 30117,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 1445,
-        "total_tokens": 31479,
-        "estimated_cost_usd": 0.149036,
+        "output_tokens": 1516,
+        "total_tokens": 31633,
+        "estimated_cost_usd": 0.150788,
         "pricing_basis": "claude-list-price-2026-11"
       },
       {
         "stage": "editorial_repair",
         "model": "claude-opus-5-5",
-        "input_tokens": 31613,
+        "input_tokens": 31919,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 2264,
-        "total_tokens": 33877,
-        "estimated_cost_usd": 0.171732,
+        "output_tokens": 1918,
+        "total_tokens": 33837,
+        "estimated_cost_usd": 0.166036,
+        "pricing_basis": "claude-list-price-2026-11"
+      },
+      {
+        "stage": "summary",
+        "model": "claude-opus-5-5",
+        "input_tokens": 2117,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 485,
+        "total_tokens": 2602,
+        "estimated_cost_usd": 0.018168,
         "pricing_basis": "claude-list-price-2026-11"
       },
       {
         "stage": "editorial_eval",
         "model": "claude-opus-5-5",
-        "input_tokens": 30032,
+        "input_tokens": 30012,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 1382,
-        "total_tokens": 31414,
-        "estimated_cost_usd": 0.147768,
+        "output_tokens": 1409,
+        "total_tokens": 31421,
+        "estimated_cost_usd": 0.148228,
+        "pricing_basis": "claude-list-price-2026-11"
+      },
+      {
+        "stage": "summary",
+        "model": "claude-opus-5-5",
+        "input_tokens": 1333,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 198,
+        "total_tokens": 1531,
+        "estimated_cost_usd": 0.009292,
+        "pricing_basis": "claude-list-price-2026-11"
+      },
+      {
+        "stage": "editorial_eval",
+        "model": "claude-opus-5-5",
+        "input_tokens": 30027,
+        "cached_input_tokens": 0,
+        "cache_write_input_tokens": 0,
+        "output_tokens": 1427,
+        "total_tokens": 31454,
+        "estimated_cost_usd": 0.148648,
         "pricing_basis": "claude-list-price-2026-11"
       }
     ],
     "editorial_usage_calls": 7,
-    "editorial_usage_tokens": 226582,
+    "editorial_usage_tokens": 226416,
     "editorial_max_calls": 8,
     "editorial_token_budget": 250000,
     "editorial_budget_available": false,
-    "estimated_cost_usd": 1.105692
+    "estimated_cost_usd": 1.123444
   }
 }
