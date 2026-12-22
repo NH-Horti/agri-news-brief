@@ -1,27 +1,27 @@
 ## Daily Eval (2026-12-22)
-- Overall: **94.16** (warn)
-- Operational: **96.52**
-- Reader quality: **96.16** (clear; penalty=0.4, cap=100.0, reasons=clear)
-- Quality gate: **94.16** (needs_iteration, editorial_major_issue; editorial=80.4, operational=96.5)
-- Scores: completeness=100.0, diversity=100.0, source=100.0, summary=100.0, freshness=100.0, retrieval=85.0, section_fit=98.6, core=81.2, commodity=88.0
+- Overall: **94.62** (warn)
+- Operational: **97.41**
+- Reader quality: **97.05** (clear; penalty=0.4, cap=100.0, reasons=clear)
+- Quality gate: **94.62** (needs_major_iteration, editorial_major_issue; editorial=77.3, operational=97.4)
+- Scores: completeness=100.0, diversity=100.0, source=100.0, summary=100.0, freshness=100.0, retrieval=85.0, section_fit=100.0, core=90.6, commodity=89.4
 - Briefing cards: 20 / Commodity cards: 31
 - Sections: supply:5/5 raw=280, policy:5/5 raw=116, dist:5/5 raw=84, pest:5/5 raw=38
-- Metrics: title_unique=1.00, domain_diversity=0.70, low_tier=0.10, summary_presence=1.00, summary_numeric=0.95, fresh_72h=1.00, fit_avg=3.81, false_positive=0.00, hard_reader_issues=0, weak_core=0.10, editorial_penalty=0.2, commodity_weak=0.00, commodity_items=11, commodity_active_today=14, commodity_active_today_unlinked=3, commodity_coverage=0.33, commodity_strict_link=1.00, commodity_false_link=0.00, commodity_pool_false_link=0.00, commodity_dominant_section=0.82, semantic_penalty=0.0
+- Metrics: title_unique=1.00, domain_diversity=0.85, low_tier=0.10, summary_presence=1.00, summary_numeric=0.95, fresh_72h=1.00, fit_avg=4.03, false_positive=0.00, hard_reader_issues=0, weak_core=0.12, editorial_penalty=0.2, commodity_weak=0.00, commodity_items=11, commodity_active_today=14, commodity_active_today_unlinked=3, commodity_coverage=0.33, commodity_strict_link=1.00, commodity_false_link=0.00, commodity_pool_false_link=0.00, commodity_dominant_section=0.73, semantic_penalty=0.0
 
 
 ### Editorial Shadow Eval
-- Editorial: **80.40** (daily target 82, tier=needs_iteration, needs_iteration)
+- Editorial: **77.30** (daily target 82, tier=needs_major_iteration, needs_major_iteration)
 - Model: claude-opus-5-5 (resolved claude-opus-5-5)
-- Model-reported score: 80.50; authoritative method=weighted_components_v1
-- Acceptance: needs_iteration (blocking=0, major=1, reasons=editorial_score_min, no_major_issues, critical_components_min, commodity_board_score_min)
+- Model-reported score: 78.50; authoritative method=weighted_components_v1
+- Acceptance: needs_iteration (blocking=0, major=1, reasons=editorial_score_min, no_major_issues, critical_components_min, all_components_min, commodity_board_score_min)
 - Section count gate: 100.0 (target_met)
-- Components: article_selection=80.0, section_fit=80.0, core=76.0, summary=86.0, missed=82.0, noise=80.0
-- Summary: All four sections are full, but the Jeju hail story is spread across three cards in policy and pest. Supply leads with a local Jeju enforcement item while the national 수급조절위원회 package sits third. Supply and dist carry weak tails: a provincial award and an NH support grant.
-- [moderate] weak_core: 월동무 제값받기 안간힘…제주시, 비규격·톤백 출하 집중단속 - This is local enforcement. The national 배추·무·마늘 수급대책 should lead the section.
-- [major] duplicate_theme: 서귀포 우박 피해 5740㏊…제주도, 긴급 지원 가동 - It repeats the 63억/875억 Jeju hail support package already carried by the pest core card.
-- [moderate] duplicate_theme: 농식품부 이상기상 대응 TF 첫 조치, 제주 우박 피해 감귤농가 지원 - This is the third Jeju hail card. The TF itself is policy-natured.
-- [moderate] promotional_filler: 포항시, 7개 농협 손잡고 농산물 판로 넓혔다…경북도 시책평가 우수상 - A local award with no supply signal. It also sits in the wrong section, since it is distribution content.
-- [minor] promotional_filler: 인제농협, 공선출하회 육성자금 3000만원 지원 - A small local grant of weak value as a dist tail.
+- Components: article_selection=76.0, section_fit=80.0, core=78.0, summary=80.0, missed=70.0, noise=82.0
+- Summary: All four sections are filled to 5 cards, but the brief misses the day's key national supply story: the 7th 수급조절위원회 decided on extra cabbage stockpiling, winter radish reserves, and early garlic imports. Several tails are weak. Policy carries a council-member speech and a mismatched editorial summary, supply includes a local minimum-price notice as core and a North Korea output item, and the Jeju hail story is split across policy and pest.
+- [major] missed_candidate: 정부, 겨울철 배추·무·마늘 수급안정 나서 - This national 수급조절위원회 decision covers cabbage stockpiling, radish reserves, and early garlic imports, and it appears in the raw pools but was not selected.
+- [moderate] weak_core: 농산물 가격 하락에도 농가 소득 지킨다…양구군 최저가격 확정 - A county-level minimum-price program is too local to carry a core slot.
+- [moderate] bad_summary: [사설]국산 콩·잡곡 판로 대책 시급하다 - The summary talks about cabbage and persimmon emergency supply measures, which does not match the headline's beans and grains topic. The piece is also a low-tier editorial.
+- [moderate] noise: 하원호·이영자 밀양시의원 '농정 혁신, 피해 대책' 촉구 - A local council member's speech has low policy value for national readers.
+- [minor] duplicate_theme: 제주도, 우박 피해 농가 경영안정 특별 지원대책 추진 - The Jeju hail support story overlaps with the policy TF card that also covers hail support for citrus farmers.
 
 ### Improvement Hints
 - 품목 보드 대표기사가 품목 핵심 이슈를 충분히 대변하지 못합니다. 제목에서 품목명과 수급·가격·병해충 신호가 함께 보이는 기사, representative rank 상위 후보, 비수급 섹션의 직접 이슈 후보를 우선하세요.
