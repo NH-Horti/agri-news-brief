@@ -1,30 +1,31 @@
-## Daily Eval (2026-12-18)
-- Overall: **97.73** (warn)
-- Operational: **98.41**
-- Reader quality: **98.23** (clear; penalty=0.2, cap=100.0, reasons=clear)
-- Quality gate: **97.73** (needs_iteration, editorial_acceptance_gate_failed; editorial=80.5, operational=98.4)
-- Scores: completeness=100.0, diversity=100.0, source=100.0, summary=100.0, freshness=100.0, retrieval=90.0, section_fit=100.0, core=96.2, commodity=91.4
-- Briefing cards: 20 / Commodity cards: 45
-- Sections: supply:5/5 raw=297, policy:5/5 raw=99, dist:5/5 raw=99, pest:5/5 raw=54
-- Metrics: title_unique=1.00, domain_diversity=0.80, low_tier=0.15, summary_presence=1.00, summary_numeric=0.85, fresh_72h=1.00, fit_avg=3.48, false_positive=0.00, hard_reader_issues=0, weak_core=0.12, editorial_penalty=0.1, commodity_weak=0.00, commodity_items=11, commodity_active_today=14, commodity_active_today_unlinked=3, commodity_coverage=0.33, commodity_strict_link=0.82, commodity_false_link=0.00, commodity_pool_false_link=0.00, commodity_dominant_section=0.64, semantic_penalty=0.0
+## Daily Eval (2026-12-23)
+- Overall: **91.32** (warn)
+- Operational: **95.32**
+- Reader quality: **93.82** (clear; penalty=1.5, cap=100.0, reasons=clear)
+- Quality gate: **91.32** (needs_major_iteration, editorial_major_issue; editorial=77.0, operational=95.3)
+- Scores: completeness=100.0, diversity=92.0, source=60.0, summary=100.0, freshness=100.0, retrieval=90.6, section_fit=97.2, core=99.2, commodity=88.0
+- Briefing cards: 20 / Commodity cards: 30
+- Sections: supply:5/5 raw=296, policy:5/5 raw=109, dist:5/5 raw=79, pest:5/5 raw=37
+- Metrics: title_unique=1.00, domain_diversity=0.95, low_tier=0.25, summary_presence=1.00, summary_numeric=1.00, fresh_72h=1.00, fit_avg=3.89, false_positive=0.00, hard_reader_issues=0, weak_core=0.00, editorial_penalty=0.0, commodity_weak=0.00, commodity_items=10, commodity_active_today=16, commodity_active_today_unlinked=6, commodity_coverage=0.30, commodity_strict_link=0.90, commodity_false_link=0.00, commodity_pool_false_link=0.00, commodity_dominant_section=0.80, semantic_penalty=0.0
 
 
 ### Editorial Shadow Eval
-- Editorial: **80.45** (daily target 82, tier=needs_iteration, needs_iteration)
+- Editorial: **77.00** (daily target 82, tier=needs_major_iteration, needs_major_iteration)
 - Model: claude-opus-5-5 (resolved claude-opus-5-5)
-- Model-reported score: 81.00; authoritative method=weighted_components_v1
-- Acceptance: needs_iteration (blocking=0, major=0, reasons=editorial_score_min, critical_components_min)
+- Model-reported score: 78.00; authoritative method=weighted_components_v1
+- Acceptance: needs_iteration (blocking=0, major=1, reasons=editorial_score_min, no_major_issues, critical_components_min, all_components_min, commodity_board_score_min)
 - Section count gate: 100.0 (target_met)
-- Components: article_selection=80.0, section_fit=80.0, core=78.0, summary=85.0, missed=78.0, noise=84.0
-- Summary: Counts met, but the selection has several weaknesses. The Jeju hail/winter-rain story is spread across supply, policy and pest. The supply core is a franchise-angle tomato piece. Dist leans on cooperative-performance and local direct-trade items, while stronger candidates such as the Seoul online-wholesale piece and the contract-trading forum were passed over. Pest includes a product promotion and lacks a stronger national core: the ToBRFV compensation standard sits in a tail slot.
-- [moderate] duplicate_theme: 제주도, 겨울 우박·장마 피해 농가 지원 대책 논의 착수 - This duplicates the supply core '재해 인정 제주 월동채소 수급 안정' (same TF meeting).
-- [moderate] weak_core: 토마토 값 위협하는 바이러스···가격 급락에도 프랜차이즈업계 '노란... - The franchise-industry angle is speculative; the naeil price-polarization piece has stronger data.
-- [moderate] weak_core: 아산원예농협, 수출· 수급 안정·신품종 보급 ‘삼박자’ 성장 - This is a cooperative performance profile, not a timely operational story.
-- [moderate] promotional_filler: 도프의 '아미65·씨에스타52' 겨울철 냉해방지제로 주목 - This is a product promotion.
-- [moderate] weak_core: 토마토 갈색주름과실바이러스 보상 기준 마련…4개 유형 표준보상 적용 - A national ToBRFV control-compensation standard is stronger than the regional advisory core.
+- Components: article_selection=76.0, section_fit=78.0, core=72.0, summary=84.0, missed=74.0, noise=82.0
+- Summary: Counts met, but the Jeju hail story is spread across policy, dist and pest, and several cores are weak. These include a producer-price story with a thin summary, a Daejeon wholesaler award in policy, and an R&D award as a pest core. Stronger candidates were missed: the Nongmin winter-market slump story, the Garak 20억 support story, and the hail-damaged citrus market-isolation story.
+- [major] duplicate_theme: 제주 우박피해 농가 전방위 지원 - Duplicates the pest core on Jeju hail support (63.6억); the hail theme appears across three sections.
+- [moderate] weak_core: 농진청, AI 방제 ·돼지 임신진단 등 국가 연구개발 우수성과 100선에 4건... - An R&D award story, not a pest risk; it should not be a core.
+- [moderate] weak_core: 생산자물가 0.4% 하락… 애 호박 가격 은 껑충 - The summary is generic and the article itself is thin.
+- [moderate] missed_candidate: 이상기상에 울고 값 하락에 울고…겨울농산물시장 '한파' - A national Garak price and volume story covering several winter crops was omitted.
+- [moderate] wrong_section: 대전중앙 청과 , 전국 도매시장법인 평가 '1위'…통산 20번째 우수법인 선... - A promotional wholesaler award; it belongs in dist at best.
 
 ### Improvement Hints
-- 편집 품질상 약한 기사 선택이 감지되었습니다 (promotional_filler=5%). 운영 자동 피드백에는 바로 반영하지 말고, 코어 기사 demotion과 섹션별 soft penalty로 미세 조정하세요.
+- 최하위 매체 비중이 높습니다. 섹션당 tier-1 1건, 전체 20% 이하를 목표로 하고 같은 이슈의 tier-2+ 원문으로 교체하세요.
+- 품목 보드 대표기사가 품목 핵심 이슈를 충분히 대변하지 못합니다. 제목에서 품목명과 수급·가격·병해충 신호가 함께 보이는 기사, representative rank 상위 후보, 비수급 섹션의 직접 이슈 후보를 우선하세요.
 
 ### Next Summary Feedback
 - 각 기사 요약은 2문장으로 유지하고 첫 문장에 품목·지역·핵심 이슈를 바로 적는다.
