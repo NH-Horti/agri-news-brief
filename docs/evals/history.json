@@ -2,24 +2,24 @@
   "reports": [
     {
       "report_date": "2026-12-22",
-      "generated_at_kst": "2026-12-22T09:47:47+09:00",
-      "overall_score": 94.16,
-      "operational_score": 96.52,
-      "reader_quality_score": 96.16,
+      "generated_at_kst": "2026-12-22T09:59:38+09:00",
+      "overall_score": 94.62,
+      "operational_score": 97.41,
+      "reader_quality_score": 97.05,
       "reader_quality_gate_status": "clear",
       "reader_quality_gate_reasons": [],
-      "editorial_score": 80.4,
-      "editorial_model_reported_score": 80.5,
+      "editorial_score": 77.3,
+      "editorial_model_reported_score": 78.5,
       "editorial_score_method": "weighted_components_v1",
-      "editorial_quality_tier": "needs_iteration",
+      "editorial_quality_tier": "needs_major_iteration",
       "editorial_acceptance_passed": false,
-      "editorial_status": "needs_iteration",
-      "quality_gate_status": "needs_iteration",
+      "editorial_status": "needs_major_iteration",
+      "quality_gate_status": "needs_major_iteration",
       "quality_gate_reason": "editorial_major_issue",
       "status": "warn",
-      "section_alignment": 98.64,
-      "core_quality": 81.15,
-      "commodity_board_quality": 88.0,
+      "section_alignment": 100.0,
+      "core_quality": 90.58,
+      "commodity_board_quality": 89.4,
       "briefing_total": 20,
       "commodity_total": 31,
       "commodity_active_today_total": 14,
@@ -6647,5 +6647,5 @@
       "briefing_title_unique_rate": 1.0
     }
   ],
-  "updated_at_kst": "2026-12-22T09:47:47+09:00"
+  "updated_at_kst": "2026-12-22T09:59:38+09:00"
 }
