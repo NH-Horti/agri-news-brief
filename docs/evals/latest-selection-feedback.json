@@ -1,20 +1,20 @@
 {
-  "report_date": "2026-12-22",
-  "generated_at_kst": "2026-12-22T11:10:59+09:00",
+  "report_date": "2026-12-21",
+  "generated_at_kst": "2026-12-22T11:31:42+09:00",
   "scores": {
-    "section_alignment": 100.0,
-    "core_quality": 77.06,
-    "commodity_board_quality": 93.3
+    "section_alignment": 91.14,
+    "core_quality": 85.0,
+    "commodity_board_quality": 88.0
   },
   "metrics": {
-    "section_alignment_low_fit_rate": 0.05,
-    "section_alignment_cross_gap_rate": 0.0,
+    "section_alignment_low_fit_rate": 0.1,
+    "section_alignment_cross_gap_rate": 0.1,
     "content_false_positive_rate": 0.0,
     "reader_hard_issue_count": 0,
     "reader_hard_issue_rate": 0.0,
     "reader_quality_penalty": 0.18,
     "reader_quality_cap": 100.0,
-    "weak_core_rate": 0.1,
+    "weak_core_rate": 0.0,
     "policy_wrong_section_rate": 0.0,
     "promotional_filler_rate": 0.05,
     "promotional_core_rate": 0.0,
@@ -29,23 +29,23 @@
     "commodity_primary_title_issue_signal_rate": 1.0,
     "commodity_primary_strict_link_rate": 1.0,
     "commodity_primary_low_rank_rate": 0.0,
-    "commodity_primary_count": 11,
-    "commodity_active_today_total": 14,
-    "commodity_active_today_unlinked_total": 3,
-    "commodity_managed_unlinked_total": 22,
+    "commodity_primary_count": 13,
+    "commodity_active_today_total": 17,
+    "commodity_active_today_unlinked_total": 4,
+    "commodity_managed_unlinked_total": 20,
     "commodity_board_daily_min_primary_count": 6,
     "commodity_board_low_coverage": false,
-    "commodity_board_coverage_rate": 0.3333,
+    "commodity_board_coverage_rate": 0.3939,
     "commodity_primary_title_item_missing_rate": 0.0,
     "commodity_primary_body_only_rate": 0.0,
     "commodity_primary_false_link_rate": 0.0,
-    "commodity_pool_count": 3,
+    "commodity_pool_count": 9,
     "commodity_pool_false_link_rate": 0.0,
-    "commodity_primary_dominant_section_rate": 0.6364
+    "commodity_primary_dominant_section_rate": 0.8462
   },
   "selection_guardrails": {
     "driver_tags": [
-      "core_quality"
+      "commodity_board"
     ],
     "section_card_min_fit": {
       "default": 0.8,
@@ -58,24 +58,24 @@
     "high_score_low_fit_rescue_margin": 3.0,
     "tail_score_floor_delta": 0.0,
     "core_fit_min": {
-      "default": 1.28,
-      "supply": 1.48,
-      "policy": 1.48,
-      "dist": 1.68,
-      "pest": 1.28
+      "default": 1.2,
+      "supply": 1.4,
+      "policy": 1.4,
+      "dist": 1.6,
+      "pest": 1.2
     },
     "core_relaxed_min_fit": {
-      "default": 1.12,
-      "supply": 1.3,
-      "policy": 1.27,
-      "dist": 1.47,
-      "pest": 1.12
+      "default": 1.0,
+      "supply": 1.18,
+      "policy": 1.15,
+      "dist": 1.35,
+      "pest": 1.0
     },
     "disable_relaxed_core_fill": false,
     "final_low_tier_max_per_section": 1,
     "final_low_tier_max_total": 4,
-    "commodity_active_min_rank": 1,
-    "commodity_program_core_min_rank": 1,
+    "commodity_active_min_rank": 2,
+    "commodity_program_core_min_rank": 3,
     "commodity_require_issue_signal": false,
     "commodity_require_direct_item_focus": false,
     "commodity_strict_primary_only": true,
@@ -83,9 +83,9 @@
   },
   "editorial_quality_samples": [
     {
-      "title": "20년 뒤 농가인구 100만명 줄어든다…농정 패러다임 대전환 시급",
-      "href": "https://www.mt.co.kr/economy/2026/12/22/2026122106015412286",
-      "section": "policy",
+      "title": "위기를 기회로…제주 만감류 매취사업 ‘자율 수급안정’ 새 길 열다",
+      "href": "https://www.nongmin.com/article/20261214500685",
+      "section": "supply",
       "is_core": false,
       "reasons": [
         "promotional_or_event_filler"
@@ -94,10 +94,10 @@
   ],
   "reader_hard_issue_samples": [],
   "editorial": {
-    "score": 81.1,
-    "model_reported_score": 81.6,
+    "score": 83.8,
+    "model_reported_score": 83.6,
     "score_method": "weighted_components_v1",
-    "quality_tier": "needs_iteration",
+    "quality_tier": "daily_pass",
     "target_score": 82.0,
     "target_status": "needs_iteration",
     "acceptance_gate": {
@@ -111,126 +111,124 @@
       "critical_component_min": 80.0,
       "all_component_min": 75.0,
       "checks": {
-        "editorial_score_min": false,
+        "editorial_score_min": true,
         "no_blocking_issues": true,
         "no_major_issues": true,
-        "critical_components_min": false,
+        "critical_components_min": true,
         "all_components_min": true,
         "operational_score_min": true,
         "section_count_score_min": true,
         "no_section_underfill": true,
-        "commodity_board_score_min": true
+        "commodity_board_score_min": false
       },
       "failure_reasons": [
-        "editorial_score_min",
-        "critical_components_min"
+        "commodity_board_score_min"
       ]
     },
     "section_count_score": 100.0,
     "section_count_status": "target_met",
     "scores": {
-      "article_selection": 80.0,
-      "section_fit": 76.0,
-      "core_pick_quality": 78.0,
+      "article_selection": 84.0,
+      "section_fit": 80.0,
+      "core_pick_quality": 86.0,
       "summary_usefulness": 88.0,
-      "missed_opportunity": 82.0,
-      "noise_control": 86.0
+      "missed_opportunity": 80.0,
+      "noise_control": 84.0
     },
     "issues": [
       {
-        "type": "weak_core",
+        "type": "missed_candidate",
         "severity": "moderate",
-        "section": "supply",
-        "title": "양구군, 농산물 10개 품목 최저가격 결정…농가당 최대 500만원 지원",
-        "reason": "A small-county support scheme is a weak supply core.",
-        "suggested_action": "Demote from core. Promote 전북 6개 품목 수급관리 확대 to core."
-      },
-      {
-        "type": "promotional_filler",
-        "severity": "moderate",
-        "section": "supply",
-        "title": "포항시, 7개 농협 손잡고 농산물 판로 넓혔다…경북도 시책평가 우수상",
-        "reason": "This is a local award story placed in the wrong section, with negative fit.",
-        "suggested_action": "Drop it, or move it to dist as a tail. Fill supply with 반도막 난 배춧값 (MTN)."
+        "section": "pest",
+        "title": "곰팡내 진동하는 우박 피해 감귤 농장…무너지는 농심",
+        "reason": "Concrete hail damage data (1,600ha, 95% drop, 210원/kg compensation dispute) stronger than the generic RNA pesticide overseas feature.",
+        "suggested_action": "Replace the RNA pesticide feature with the Yonhap hail-damage story."
       },
       {
         "type": "wrong_section",
         "severity": "moderate",
         "section": "dist",
-        "title": "충북도, 농산물 값 널뛰기 막는다…수급관리에 62억원 투입",
-        "reason": "It is a supply-management budget story, not distribution, and it duplicates the 전북 수급관리 theme.",
-        "suggested_action": "Merge it with the 전북 item in supply. Use a 옥천 로컬푸드 or 영천 산지유통 story in dist."
+        "title": "전북도, 농산물 수급 조절 사업 5배 확대…농가 소득안정 강화",
+        "reason": "Provincial supply-control program is policy/supply, not distribution operations.",
+        "suggested_action": "Move to policy or swap for 가락시장 온라인 주문 (CJ 식봄) channel story."
+      },
+      {
+        "type": "noise",
+        "severity": "minor",
+        "section": "dist",
+        "title": "“채소는 이달 30일 과일은 31일 올 마지막 경매”…구리 도매시장 신정...",
+        "reason": "Single-market holiday schedule notice; low reader value.",
+        "suggested_action": "Replace with 가락시장 경매채소 온라인 주문 story."
+      },
+      {
+        "type": "noise",
+        "severity": "moderate",
+        "section": "supply",
+        "title": "진천군, 잦은 겨울비 대비 월동작물 관리 당부",
+        "reason": "Generic county advisory with no market or volume signal; overlaps pest-section rain theme.",
+        "suggested_action": "Replace with the MT 유통비 478원 story or drop for a priced supply item."
       },
       {
         "type": "duplicate_theme",
         "severity": "minor",
         "section": "pest",
-        "title": "우박 후폭풍에 가을장마 피해 까지…제주 농산물 피해 ‘일파만파’",
-        "reason": "It overlaps with the 제주 hail-support card in policy and the 감귤 재해인정 card in supply.",
-        "suggested_action": "Keep it, but differentiate it by emphasizing the disease and secondary-damage angle."
-      },
-      {
-        "type": "missed_candidate",
-        "severity": "moderate",
-        "section": "supply",
-        "title": "반도막 난 배춧값…겨울 채소 농가 '울상'",
-        "reason": "It is a concrete price-drop story with wholesale price data, which the supply section lacks.",
-        "suggested_action": "Add it to supply in place of the 포항 card."
+        "title": "잦은 비에 감귤 상품성 관리 비상",
+        "reason": "Overlaps supply card on 감귤 부피과 from rain; citrus-rain theme repeated.",
+        "suggested_action": "Keep one citrus rain card; use the other slot for a distinct pest risk."
       },
       {
         "type": "weak_core",
         "severity": "minor",
-        "section": "dist",
-        "title": "대전중앙청과, 전국 도매시장법인 평가 1위",
-        "reason": "A company award is a weaker core than the national 유통비용률 story.",
-        "suggested_action": "Demote from core. Keep 유통비용률 as the lead core."
+        "section": "pest",
+        "title": "[리포트]겨울비 잦더니 이제 한파 비상...농가 '이중고'",
+        "reason": "Regional TV report lacking specifics; tomato virus nationwide spread is stronger.",
+        "suggested_action": "Demote from core; promote the 토마토갈색주름과실바이러스 card to core."
       },
       {
-        "type": "noise",
+        "type": "other",
         "severity": "minor",
-        "section": "pest",
-        "title": "농사 돕는 벌과 천적…비용 절감에 해충 방제까지",
-        "reason": "It is a research-result item with low urgency.",
-        "suggested_action": "Acceptable as a tail. Consider the 거창 딸기 잿빛곰팡이 item instead."
+        "section": "policy",
+        "title": "콩수매 현장, 무너지는 농심",
+        "reason": "Opinion-style local piece, weak policy signal.",
+        "suggested_action": "Consider 유통실태조사 MT story as a policy tail instead."
       }
     ]
   },
   "editorial_suggested_guardrails": {
     "driver_tags": [
-      "core_quality",
+      "commodity_board",
       "editorial_section_fit",
-      "editorial_noise_filter",
       "editorial_core_pick"
     ],
     "section_card_min_fit": {
-      "default": 0.9,
-      "supply": 0.95,
-      "policy": 0.95,
-      "dist": 1.1,
-      "pest": 0.89
+      "default": 0.85,
+      "supply": 0.9,
+      "policy": 0.9,
+      "dist": 1.05,
+      "pest": 0.84
     },
-    "section_low_fit_rescue_min": 0.35,
+    "section_low_fit_rescue_min": 0.15,
     "high_score_low_fit_rescue_margin": 4.2,
-    "tail_score_floor_delta": 0.4,
+    "tail_score_floor_delta": 0.0,
     "core_fit_min": {
-      "default": 1.38,
-      "supply": 1.58,
-      "policy": 1.58,
-      "dist": 1.75,
-      "pest": 1.38
+      "default": 1.3,
+      "supply": 1.5,
+      "policy": 1.5,
+      "dist": 1.7,
+      "pest": 1.3
     },
     "core_relaxed_min_fit": {
-      "default": 1.12,
-      "supply": 1.3,
-      "policy": 1.27,
-      "dist": 1.47,
-      "pest": 1.12
+      "default": 1.0,
+      "supply": 1.18,
+      "policy": 1.15,
+      "dist": 1.35,
+      "pest": 1.0
     },
     "disable_relaxed_core_fill": true,
     "final_low_tier_max_per_section": 1,
     "final_low_tier_max_total": 4,
-    "commodity_active_min_rank": 1,
-    "commodity_program_core_min_rank": 1,
+    "commodity_active_min_rank": 2,
+    "commodity_program_core_min_rank": 3,
     "commodity_require_issue_signal": false,
     "commodity_require_direct_item_focus": false,
     "commodity_strict_primary_only": true,
@@ -241,9 +239,9 @@
     "mode": "shadow_replay_loop",
     "proposal_only": true,
     "target_score": 82.0,
-    "current_editorial_score": 81.1,
-    "model_reported_score": 81.6,
-    "quality_tier": "needs_iteration",
+    "current_editorial_score": 83.8,
+    "model_reported_score": 83.6,
+    "quality_tier": "daily_pass",
     "target_status": "needs_iteration",
     "iteration_budget": 3,
     "promotion_gates": {
@@ -264,7 +262,7 @@
         "supply": {
           "actual": 5,
           "expected": 5,
-          "raw_candidates": 280,
+          "raw_candidates": 392,
           "preferred_count": 5,
           "soft_fallback_count": 4,
           "minimum_fallback_count": 3,
@@ -276,7 +274,19 @@
         "policy": {
           "actual": 5,
           "expected": 5,
-          "raw_candidates": 116,
+          "raw_candidates": 141,
+          "preferred_count": 5,
+          "soft_fallback_count": 4,
+          "minimum_fallback_count": 3,
+          "count_floor": 3,
+          "core_count": 3,
+          "fill_ratio": 1.0,
+          "score": 100.0
+        },
+        "dist": {
+          "actual": 5,
+          "expected": 5,
+          "raw_candidates": 117,
           "preferred_count": 5,
           "soft_fallback_count": 4,
           "minimum_fallback_count": 3,
@@ -285,27 +295,15 @@
           "fill_ratio": 1.0,
           "score": 100.0
         },
-        "dist": {
-          "actual": 5,
-          "expected": 5,
-          "raw_candidates": 84,
-          "preferred_count": 5,
-          "soft_fallback_count": 4,
-          "minimum_fallback_count": 3,
-          "count_floor": 3,
-          "core_count": 3,
-          "fill_ratio": 1.0,
-          "score": 100.0
-        },
         "pest": {
           "actual": 5,
           "expected": 5,
-          "raw_candidates": 38,
+          "raw_candidates": 40,
           "preferred_count": 5,
           "soft_fallback_count": 4,
           "minimum_fallback_count": 3,
           "count_floor": 3,
-          "core_count": 3,
+          "core_count": 2,
           "fill_ratio": 1.0,
           "score": 100.0
         }
@@ -361,7 +359,7 @@
     ],
     "current_selection_guardrails": {
       "driver_tags": [
-        "core_quality"
+        "commodity_board"
       ],
       "section_card_min_fit": {
         "default": 0.8,
@@ -374,24 +372,24 @@
       "high_score_low_fit_rescue_margin": 3.0,
       "tail_score_floor_delta": 0.0,
       "core_fit_min": {
-        "default": 1.28,
-        "supply": 1.48,
-        "policy": 1.48,
-        "dist": 1.68,
-        "pest": 1.28
+        "default": 1.2,
+        "supply": 1.4,
+        "policy": 1.4,
+        "dist": 1.6,
+        "pest": 1.2
       },
       "core_relaxed_min_fit": {
-        "default": 1.12,
-        "supply": 1.3,
-        "policy": 1.27,
-        "dist": 1.47,
-        "pest": 1.12
+        "default": 1.0,
+        "supply": 1.18,
+        "policy": 1.15,
+        "dist": 1.35,
+        "pest": 1.0
       },
       "disable_relaxed_core_fill": false,
       "final_low_tier_max_per_section": 1,
       "final_low_tier_max_total": 4,
-      "commodity_active_min_rank": 1,
-      "commodity_program_core_min_rank": 1,
+      "commodity_active_min_rank": 2,
+      "commodity_program_core_min_rank": 3,
       "commodity_require_issue_signal": false,
       "commodity_require_direct_item_focus": false,
       "commodity_strict_primary_only": true,
