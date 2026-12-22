@@ -287,7 +287,7 @@ class TestRegressions(unittest.TestCase):
             "PREPUBLISH_QUALITY_MAX_PROPOSALS: ${{ inputs.quality_recovery && '10' || '3' }}",
             self.daily_text,
         )
-        self.assertIn("PREPUBLISH_EDITORIAL_MAX_CALLS: '6'", self.daily_text)
+        self.assertIn("PREPUBLISH_EDITORIAL_MAX_CALLS: '8'", self.daily_text)
         self.assertIn("PREPUBLISH_GUARANTEED_DELIVERY: 'true'", self.daily_text)
         self.assertIn("BODY_CRAWL_MAX_ARTICLES: '120'", self.daily_text)
         self.assertIn("BODY_CRAWL_RETRY_TOTAL: '0'", self.daily_text)

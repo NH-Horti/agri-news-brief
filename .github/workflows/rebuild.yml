@@ -236,7 +236,7 @@ jobs:
           # its verification call still fits under the call cap).
           PREPUBLISH_QUALITY_MAX_REPAIRS: '2'
           PREPUBLISH_QUALITY_MAX_PROPOSALS: '3'
-          PREPUBLISH_EDITORIAL_MAX_CALLS: '6'
+          PREPUBLISH_EDITORIAL_MAX_CALLS: '8'
           PREPUBLISH_EDITORIAL_TOKEN_BUDGET: '250000'
 
           FORCE_RUN_ANYDAY: 'false'
