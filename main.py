@@ -89,7 +89,13 @@ from io_github import (
     github_put_file as _io_github_put_file,
 )
 from observability import metric_inc
-from editorial_rules import export_ceremony_filler, policy_issue_key, remote_weather_crop_story, remote_weather_feature
+from editorial_rules import (
+    PEST_ACTIVE_RISK_TITLE_TERMS,
+    export_ceremony_filler,
+    policy_issue_key,
+    remote_weather_crop_story,
+    remote_weather_feature,
+)
 from orchestrator import OrchestratorContext, OrchestratorHandlers, execute_orchestration
 from ranking import sort_key_major_first as _ranking_sort_key_major_first
 from retry_utils import exponential_backoff, retry_after_or_backoff
@@ -4293,10 +4299,7 @@ def _soft_news_core_demote_reason(article: "Article") -> str:
     return ""
 
 
-_PEST_ACTIVE_RISK_TITLE_TERMS = (
-    "방제", "발생", "확산", "피해", "예찰", "비상", "주의", "경보", "감염", "고사",
-    "매몰", "확진", "냉해", "우박", "일소", "침수", "차단", "열과", "낙과",
-)
+_PEST_ACTIVE_RISK_TITLE_TERMS = PEST_ACTIVE_RISK_TITLE_TERMS
 # 용어 해설·상식 코너 표식. 2026-09-22 발행분에서 sisunnews '일소현상 [지식용어]' 해설 기사가
 # pest 코어를 차지해 편집 평가가 weak_core(major)로 지목했다. 카드 자체는 tail 로 남을 수 있다.
 _PEST_GLOSSARY_EXPLAINER_TAG_RX = re.compile(

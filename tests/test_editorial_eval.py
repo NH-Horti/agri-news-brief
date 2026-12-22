@@ -177,6 +177,33 @@ class EditorialEvalTests(unittest.TestCase):
         self.assertEqual(titles[1], "비규격 세척무 유통 지도·단속반 운영")
         self.assertEqual(titles[2], "정부, 겨울철 배추·무·마늘 수급 안정 나서")
 
+    def test_pest_candidates_show_risk_stories_before_awards(self):
+        # 2026-12-18: pest 점수 상위는 직원 포상·시상식이었고 한파·병해 기사는 10위 밖이었다.
+        def row(title, score):
+            return {"title": title, "link": f"https://example.com/{abs(hash(title))}", "score": score}
+
+        rows = [
+            row("농진청, 농촌 현안 9건 해결 기여한 직원 18명 특별 포상", 41.9),
+            row("연구성과 뒤엔 숨은 주역들…국립농업과학원의 특별한 시상식", 40.1),
+            row("경남농기원, 마늘·양파 월동기 생육 관리 당부 한파·서릿발 피해 주의", 31.3),
+            row("높은 습도·햇빛 부족 대응, 시설 오이 생육·병해충 점검", 27.0),
+            row("따뜻한 겨울에 자두농사 비상…경북농기원, 동계전정·병해충 방제 당부", 15.4),
+            row("우박 피해 감귤 사진", 5.0),
+        ]
+        snapshot = {"raw_by_section": {"pest": rows, "supply": rows}}
+        candidates = editorial_eval._raw_candidates(snapshot, 3)
+
+        self.assertEqual(
+            [c["title"] for c in candidates["pest"]],
+            [
+                "경남농기원, 마늘·양파 월동기 생육 관리 당부 한파·서릿발 피해 주의",
+                "따뜻한 겨울에 자두농사 비상…경북농기원, 동계전정·병해충 방제 당부",
+                "높은 습도·햇빛 부족 대응, 시설 오이 생육·병해충 점검",
+            ],
+        )
+        # 다른 섹션은 점수 순 그대로다.
+        self.assertEqual(candidates["supply"][0]["title"], "농진청, 농촌 현안 9건 해결 기여한 직원 18명 특별 포상")
+
     def test_evaluate_editorial_quality_normalizes_llm_response(self):
         session = _FakeSession()
         result = editorial_eval.evaluate_editorial_quality(

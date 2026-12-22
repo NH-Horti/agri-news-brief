@@ -10,6 +10,7 @@ from typing import Any
 import requests
 
 import llm_claude
+from editorial_rules import pest_candidate_priority
 from story_dedup import candidate_story_signature, same_candidate_story
 
 from report_eval import (
@@ -752,6 +753,11 @@ def _apply_editorial_acceptance_gate(
     return result
 
 
+# 병해충 후보를 보여 줄 순서를 정할 때 위험 신호 기사에 더하고 행사·실적 기사에서 빼는 점수.
+# 2026-12-18~22 pest raw 에서 포상·시상 기사(40점대)와 위험 신호 기사(15~30점대)의 차이에 맞췄다.
+PEST_CANDIDATE_PRIORITY_SHIFT = 15.0
+
+
 def _distinct_story_rows(rows: list[dict[str, Any]], limit: int) -> list[dict[str, Any]]:
     """Take the top rows by score, showing each story once.
 
@@ -811,18 +817,25 @@ def _raw_candidates(
             for link in (excluded_links_by_section or {}).get(section, set())
             if str(link or "").strip()
         }
-        sorted_rows = _distinct_story_rows(
-            sorted(
-                (
-                    row
-                    for row in rows
-                    if isinstance(row, dict) and _row_link(row) not in excluded_links
-                ),
-                key=lambda row: _as_float(row.get("score"), 0.0),
-                reverse=True,
+        ranked_rows = sorted(
+            (
+                row
+                for row in rows
+                if isinstance(row, dict) and _row_link(row) not in excluded_links
             ),
-            max(1, max_raw_per_section),
+            key=lambda row: _as_float(row.get("score"), 0.0),
+            reverse=True,
         )
+        if section == "pest":
+            # 점수는 병해충 키워드 적중을 반영할 뿐이라 포상·교육·기부 기사가 상위를 차지한다.
+            # 위험 신호가 본론인 기사는 올리고 행사·실적 기사는 내린다. 등급만으로 줄 세우면 점수 5점대
+            # 사진 캡션이 20점대 생육 점검 기사를 밀어내므로 점수에 가감한다.
+            ranked_rows.sort(
+                key=lambda row: _as_float(row.get("score"), 0.0)
+                + PEST_CANDIDATE_PRIORITY_SHIFT * (pest_candidate_priority(str(row.get("title") or "")) - 1),
+                reverse=True,
+            )
+        sorted_rows = _distinct_story_rows(ranked_rows, max(1, max_raw_per_section))
         visible_links = {_row_link(row) for row in sorted_rows}
         raw_links = {_row_link(row) for row in rows if isinstance(row, dict)}
         for row in (extra_candidates_by_section or {}).get(section, []) or []:
