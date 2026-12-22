@@ -1,15 +1,15 @@
 {
   "report_date": "2026-12-22",
-  "generated_at_kst": "2026-12-22T06:20:00+09:00",
-  "status": "pass",
-  "overall_score": 94.54,
-  "operational_score": 96.16,
-  "reader_quality_score": 94.54,
+  "generated_at_kst": "2026-12-22T09:41:34+09:00",
+  "status": "warn",
+  "overall_score": 89.32,
+  "operational_score": 96.47,
+  "reader_quality_score": 94.67,
   "reader_quality_gate": {
     "status": "clear",
-    "headline_score": 94.54,
-    "operational_score": 96.16,
-    "penalty": 1.62,
+    "headline_score": 94.67,
+    "operational_score": 96.47,
+    "penalty": 1.8,
     "cap": 100.0,
     "reasons": []
   },
@@ -17,13 +17,13 @@
     "completeness": 100.0,
     "diversity": 100.0,
     "source_quality": 100.0,
-    "summary_quality": 92.5,
+    "summary_quality": 100.0,
     "freshness": 100.0,
-    "retrieval_support": 95.0,
-    "section_alignment": 97.19,
-    "core_quality": 90.45,
-    "commodity_board_quality": 93.3,
-    "reader_quality": 94.54
+    "retrieval_support": 85.0,
+    "section_alignment": 98.64,
+    "core_quality": 90.9,
+    "commodity_board_quality": 89.4,
+    "reader_quality": 94.67
   },
   "counts": {
     "briefing_total": 20,
@@ -47,15 +47,15 @@
     },
     "commodity_by_section": {
       "supply": 17,
-      "policy": 2,
+      "policy": 3,
       "dist": 3,
-      "pest": 9
+      "pest": 8
     },
     "raw_by_section": {
-      "supply": 286,
+      "supply": 280,
       "policy": 116,
-      "dist": 85,
-      "pest": 39
+      "dist": 84,
+      "pest": 38
     },
     "expected_briefing_by_section": {
       "supply": 5,
@@ -81,30 +81,24 @@
       "dist": 0,
       "pest": 0
     },
-    "low_tier_source_total": 2,
+    "low_tier_source_total": 3,
     "low_tier_source_by_section": {
-      "supply": 0,
+      "supply": 1,
       "policy": 0,
       "dist": 1,
       "pest": 1
-    },
-    "achievable_briefing_by_section": {
-      "supply": 263,
-      "policy": 107,
-      "dist": 62,
-      "pest": 36
     }
   },
   "metrics": {
     "briefing_title_unique_rate": 1.0,
-    "briefing_domain_diversity_rate": 0.75,
-    "low_tier_source_rate": 0.1,
+    "briefing_domain_diversity_rate": 0.85,
+    "low_tier_source_rate": 0.15,
     "low_tier_source_excess_count": 0,
     "source_quality_penalty": 0.0,
     "surface_reuse_penalty": 0.0196,
     "summary_presence_rate": 1.0,
-    "summary_length_ok_rate": 0.75,
-    "summary_numeric_rate": 0.7,
+    "summary_length_ok_rate": 1.0,
+    "summary_numeric_rate": 1.0,
     "summary_opening_diversity": 1.0,
     "matched_article_rate": 1.0,
     "within_48h_rate": 1.0,
@@ -112,16 +106,16 @@
     "stale_over_96h_rate": 0.0,
     "freshness_window_mode": "regular",
     "freshness_gap_offset_hours": 0.0,
-    "seed_coverage_score": 0.8333,
-    "section_alignment_fit_avg": 3.9295,
-    "section_alignment_low_fit_rate": 0.05,
-    "section_alignment_cross_gap_rate": 0.05,
+    "seed_coverage_score": 0.5,
+    "section_alignment_fit_avg": 3.887,
+    "section_alignment_low_fit_rate": 0.1,
+    "section_alignment_cross_gap_rate": 0.0,
     "section_alignment_weak_stage_rate": 0.05,
     "content_false_positive_rate": 0.0,
     "reader_hard_issue_count": 0,
     "reader_hard_issue_rate": 0.0,
     "reader_hard_core_issue_count": 0,
-    "reader_quality_penalty": 1.62,
+    "reader_quality_penalty": 1.8,
     "reader_quality_cap": 100.0,
     "preferred_slot_reader_penalty_weight": 1.5,
     "off_scope_foreign_rate": 0.0,
@@ -131,25 +125,25 @@
     "semantic_false_positive_penalty": 0.0,
     "story_duplicate_penalty": 0.0,
     "policy_wrong_section_rate": 0.05,
-    "promotional_filler_rate": 0.05,
+    "promotional_filler_rate": 0.1,
     "promotional_core_rate": 0.0,
     "weak_core_editorial_rate": 0.0,
     "pest_theme_duplicate_rate": 0.0,
     "policy_theme_duplicate_rate": 0.0,
     "policy_theme_duplicate_count": 0,
     "dist_weak_ops_rate": 0.0,
-    "editorial_quality_penalty": 0.9,
+    "editorial_quality_penalty": 1.0,
     "preferred_slot_gap_rate": 0.0,
     "preferred_slot_gap_total": 0,
     "preferred_slot_penalty": 0.0,
-    "core_fit_avg": 4.825,
-    "core_rank_percentile_avg": 0.8189,
+    "core_fit_avg": 5.0175,
+    "core_rank_percentile_avg": 0.825,
     "core_stage_core_rate": 1.0,
     "weak_core_rate": 0.125,
     "commodity_primary_item_focus_rate": 1.0,
     "commodity_primary_issue_signal_rate": 1.0,
     "commodity_primary_weak_rate": 0.0,
-    "commodity_primary_fit_avg": 2.8936,
+    "commodity_primary_fit_avg": 2.7627,
     "commodity_primary_rank_avg": 3.4545,
     "commodity_primary_title_item_focus_rate": 1.0,
     "commodity_primary_title_issue_signal_rate": 1.0,
@@ -167,8 +161,8 @@
     "commodity_primary_false_link_rate": 0.0,
     "commodity_pool_count": 3,
     "commodity_pool_false_link_rate": 0.0,
-    "commodity_primary_dominant_section_rate": 0.6364,
-    "commodity_primary_section_balance_score": 0.4416
+    "commodity_primary_dominant_section_rate": 0.7273,
+    "commodity_primary_section_balance_score": 0.1169
   },
   "section_scores": {
     "briefing_fill": {
@@ -189,15 +183,10 @@
       "dist": 1.0,
       "pest": 1.0
     },
-    "seed_coverage": {
-      "supply": 1.0,
-      "policy": 0.75,
-      "dist": 0.75,
-      "pest": 0.8333
-    },
+    "seed_coverage": {},
     "section_alignment": {
       "supply": 1.0,
-      "policy": 0.8364,
+      "policy": 0.7,
       "dist": 1.0,
       "pest": 1.0
     },
@@ -220,24 +209,14 @@
       "age_hours": 23.0
     },
     {
-      "title": "원주시, 내년 1월 농업인 2,370명 대상 실용교육…사전 신청 없이 참여 ...",
-      "section": "pest",
-      "age_hours": 21.3
-    },
-    {
       "title": "월동무 제값받기 안간힘…제주시, 비규격·톤백 출하 집중단속",
       "section": "supply",
       "age_hours": 20.4
     },
     {
-      "title": "농식품부 이상기상 대응 TF 첫 조치, 제주 우박 피해 감귤 농가 지원",
+      "title": "농식품부 이상기상 대응 TF 첫 조치, 제주 우박 피해 감귤농가 지원",
       "section": "policy",
       "age_hours": 19.7
-    },
-    {
-      "title": "제주도, 우박 피해에 63억 긴급 지원…875억 특별융자",
-      "section": "pest",
-      "age_hours": 19.5
     },
     {
       "title": "잦은 비에 시설과채류 병충해 우려…칠곡군, 방제약제 지원",
@@ -248,6 +227,16 @@
       "title": "기후변화 인한 농산물 ‘가격 널뛰기’ 막자…충북도, 62억원 투입해 대...",
       "section": "supply",
       "age_hours": 19.0
+    },
+    {
+      "title": "정부, 공주 밤 농가 찾아 CPTPP 관련 의견 청취",
+      "section": "policy",
+      "age_hours": 19.0
+    },
+    {
+      "title": "충북도, 농산물 수급 안정에 62억원 투입…광역관리체계 가동",
+      "section": "policy",
+      "age_hours": 18.7
     }
   ],
   "content_false_positive_samples": [],
@@ -266,6 +255,15 @@
       ]
     },
     {
+      "title": "정부, 공주 밤 농가 찾아 CPTPP 관련 의견 청취",
+      "href": "https://www.yna.co.kr/view/AKR20261221044800003?input=1195m",
+      "section": "policy",
+      "is_core": false,
+      "reasons": [
+        "promotional_or_event_filler"
+      ]
+    },
+    {
       "title": "산지 직매입· 온라인도매시장 으로 유통 혁신…더자인 최상욱 대표, 농식...",
       "href": "https://www.youngnong.co.kr/news/articleView.html?idxno=72980",
       "section": "dist",
@@ -276,11 +274,13 @@
     }
   ],
   "improvement_hints": [
-    "요약 문장 품질 편차가 큽니다. 품목·지역·수치·대응을 앞 문장에 명시하도록 프롬프트 피드백을 자동 반영하세요.",
-    "편집 품질상 약한 기사 선택이 감지되었습니다 (policy_wrong_section=5%, promotional_filler=5%). 운영 자동 피드백에는 바로 반영하지 말고, 코어 기사 demotion과 섹션별 soft penalty로 미세 조정하세요."
+    "품목 보드 대표기사가 품목 핵심 이슈를 충분히 대변하지 못합니다. 제목에서 품목명과 수급·가격·병해충 신호가 함께 보이는 기사, representative rank 상위 후보, 비수급 섹션의 직접 이슈 후보를 우선하세요.",
+    "편집 품질상 약한 기사 선택이 감지되었습니다 (policy_wrong_section=5%, promotional_filler=10%). 운영 자동 피드백에는 바로 반영하지 말고, 코어 기사 demotion과 섹션별 soft penalty로 미세 조정하세요."
   ],
   "selection_guardrails": {
-    "driver_tags": [],
+    "driver_tags": [
+      "commodity_board"
+    ],
     "section_card_min_fit": {
       "default": 0.8,
       "supply": 0.82,
@@ -308,74 +308,411 @@
     "disable_relaxed_core_fill": false,
     "final_low_tier_max_per_section": 1,
     "final_low_tier_max_total": 4,
-    "commodity_active_min_rank": 1,
-    "commodity_program_core_min_rank": 1,
+    "commodity_active_min_rank": 2,
+    "commodity_program_core_min_rank": 3,
     "commodity_require_issue_signal": false,
     "commodity_require_direct_item_focus": false,
     "commodity_strict_primary_only": true,
     "commodity_disable_primary_fallback": true
   },
   "summary_prompt_feedback": [
-    "각 기사 요약은 2문장으로 유지하고, 85~140자 안에서 품목·지역·핵심 변수만 남긴다."
+    "각 기사 요약은 2문장으로 유지하고 첫 문장에 품목·지역·핵심 이슈를 바로 적는다.",
+    "기사에 수치가 있으면 1개 이상 남기고, 없으면 대응 주체나 시점을 분명히 적는다.",
+    "비슷한 시작 표현을 반복하지 말고 원인과 대응을 분리해서 간결하게 쓴다."
   ],
-  "adaptive_evaluation": {
-    "full_editorial_eval": false,
-    "reason": "openai_quota_unavailable",
-    "stable_days_required": 20
+  "score_notes": {
+    "overall_score": "Reader-quality headline score. The deterministic operational score is preserved as operational_score, and non-blocking editorial shadow misses apply a bounded headline penalty while hard editorial blockers still cap the score.",
+    "operational_score": "Deterministic operational harness score for format, coverage, freshness, and metadata.",
+    "reader_quality_score": "Deterministic reader-facing score with hard caps for off-topic articles, duplicate topics, and weak commodity linkage.",
+    "editorial_score": "LLM shadow score for article choice, missed opportunities, noise, and summary usefulness."
   },
   "editorial": {
-    "status": "skipped",
-    "reason": "openai_quota_unavailable",
-    "model": "gpt-5.6-sol"
-  },
-  "prepublish_quality_gate": {
-    "status": "passed",
-    "publishable": true,
-    "publication_mode": "normal",
-    "achievable_briefing_by_section": {
-      "supply": 263,
-      "policy": 107,
-      "dist": 62,
-      "pest": 36
+    "status": "success",
+    "rubric_version": 3,
+    "model": "claude-opus-5-5",
+    "generated_at_kst": "2026-12-22T09:41:52+09:00",
+    "score": 75.6,
+    "model_reported_score": 76.0,
+    "score_method": "weighted_components_v1",
+    "component_weights": {
+      "article_selection": 0.25,
+      "section_fit": 0.15,
+      "core_pick_quality": 0.2,
+      "summary_usefulness": 0.15,
+      "missed_opportunity": 0.15,
+      "noise_control": 0.1
     },
-    "thin_pool_sections": {},
-    "repair_count": 0,
-    "applied_repair_count": 0,
-    "repair_proposal_limit": 3,
-    "repair_attempts": [],
-    "hard_issue_excisions": [],
-    "hard_issue_excision_limit": 2,
-    "state_history": [
+    "quality_tier": "needs_major_iteration",
+    "target_score": 82.0,
+    "excellent_score": 92.0,
+    "stretch_score": 95.0,
+    "target_status": "needs_major_iteration",
+    "scores": {
+      "article_selection": 72.0,
+      "section_fit": 75.0,
+      "core_pick_quality": 78.0,
+      "summary_usefulness": 85.0,
+      "missed_opportunity": 72.0,
+      "noise_control": 72.0
+    },
+    "summary": "Counts are met, but the Jeju hail support package appears three times (policy #8, pest #16, pest #20), and the Chungbuk 62억 supply-management budget also appears three times (supply #1, #5, policy #9). This duplication crowds out better candidates, such as the 노지감귤 농업재해 인정 story and the 제주 2차 피해 (병해·부피과) story. The policy core and the dist tail are reasonable, but the pest section leans on support-package stories rather than actual disease or pest risk.",
+    "issues": [
       {
-        "label": "initial",
-        "rank": [
-          0,
-          -94.54
-        ]
+        "type": "duplicate_story",
+        "severity": "major",
+        "section": "supply",
+        "title": "충북도 농산물 수급 관리 예산 4배 늘었다",
+        "reason": "This is the same Chungbuk 62억 story already used as the supply #1 core card.",
+        "suggested_action": "Drop it and fill the slot with 노지감귤 농업재해 인정 or another national supply story."
+      },
+      {
+        "type": "duplicate_story",
+        "severity": "major",
+        "section": "policy",
+        "title": "충북도, 농산물 수급 안정에 62억원 투입…광역관리체계 가동",
+        "reason": "This is a third copy of the Chungbuk budget story, placed in a different section.",
+        "suggested_action": "Replace it with 겨울장마 노지감귤 농업재해 인정."
+      },
+      {
+        "type": "duplicate_story",
+        "severity": "major",
+        "section": "pest",
+        "title": "우박피해 농가에 63억 긴급지원…875억 특별융자도",
+        "reason": "It duplicates pest #16 and policy #8, which cover the same Jeju hail package.",
+        "suggested_action": "Replace it with 우박 후폭풍에 가을장마 피해까지 (병해 속출)."
+      },
+      {
+        "type": "duplicate_story",
+        "severity": "moderate",
+        "section": "policy",
+        "title": "우박 피해 농사 복귀, 제주도 특별대책 추진",
+        "reason": "The same hail package is already covered in pest #16, and the TF card also covers it.",
+        "suggested_action": "Keep the hail package in only one section."
+      },
+      {
+        "type": "weak_core",
+        "severity": "moderate",
+        "section": "pest",
+        "title": "제주도, 우박 피해 농가 경영안정 특별 지원대책 추진",
+        "reason": "This is a financial support package, not a pest or growth-risk story.",
+        "suggested_action": "Demote it from core and promote the 토마토바이러스 방제 card to core."
+      },
+      {
+        "type": "missed_candidate",
+        "severity": "moderate",
+        "section": "pest",
+        "title": "우박 후폭풍에 가을장마 피해까지…제주 농산물 피해 '일파만파'",
+        "reason": "It reports concrete 양배추·브로콜리 disease and the spread of 감귤 부피과 damage, which is the kind of crop-risk story the pest section exists for.",
+        "suggested_action": "Select it in place of the duplicate hail-support card."
+      },
+      {
+        "type": "weak_core",
+        "severity": "minor",
+        "section": "supply",
+        "title": "북한 식량작물 올해 생산량 485만8000t…8~9월 가뭄에 4만 2000t 줄어",
+        "reason": "It has low relevance to domestic horticulture supply.",
+        "suggested_action": "Demote it from core and promote 정부 겨울철 배추·무·마늘 수급안정 to core."
+      },
+      {
+        "type": "promotional_filler",
+        "severity": "minor",
+        "section": "dist",
+        "title": "인제농협, 공선출하회 육성자금 3000만원 지원",
+        "reason": "It is a small local support item.",
+        "suggested_action": "Replace it with 영천시 산지유통 최우수 or 옥천 로컬푸드 가격결정권."
       }
     ],
-    "restored_best_state": "",
-    "guaranteed_delivery": {},
-    "deadline_kst": "06:50",
-    "deadline_reached": false,
-    "minimum_operational_score": 85.0,
-    "sla_fallback_enabled": true,
-    "sla_fallback_allowed_for_run": true,
-    "editorial_forced_for_run": false,
-    "editorial_required_satisfied": true,
-    "sla_fallback_forced": false,
-    "sla_fallback_minimum_score": 78.0,
-    "sla_fallback_score_enforced": true,
-    "sla_fallback_minimum_per_section": 4,
-    "sla_fallback_blockers": [],
-    "hard_editorial_issue_count": 0,
-    "model": "gpt-5.6-sol",
-    "usage_events": [],
-    "editorial_usage_calls": 0,
-    "editorial_usage_tokens": 0,
-    "editorial_max_calls": 6,
-    "editorial_token_budget": 130000,
-    "editorial_budget_available": true,
-    "estimated_cost_usd": 0
+    "section_notes": {
+      "supply": "The national 수급조절위원회 card should be core. The Chungbuk story is duplicated, and the North Korea crop-output card is a weak core pick.",
+      "policy": "The 가격안정제 and TF picks are good, but the Chungbuk and Jeju-hail duplicates dilute the section. The 노지감귤 재해 인정 story was missed.",
+      "dist": "This section is reasonable overall: 도매시장 평가, 유통비용률, and the 딸기 export story are solid. The 인제농협 tail is weak.",
+      "pest": "The section is dominated by the hail financial package. The 토마토바이러스 card is the strongest and should be core."
+    },
+    "improvement_suggestions": [
+      "Apply cross-section story dedupe on key entities (충북 62억, 제주 우박 63억).",
+      "Prefer the national 수급조절위원회 story as supply core over foreign crop-output news.",
+      "Prioritize disease and damage-spread stories over support-budget stories in pest.",
+      "Add the 노지감귤 농업재해 인정 story to policy."
+    ],
+    "raw_response_excerpt": "{\"score\":76,\"scores\":{\"article_selection\":72,\"section_fit\":75,\"core_pick_quality\":78,\"summary_usefulness\":85,\"missed_opportunity\":72,\"noise_control\":72},\"summary\":\"Counts are met, but the Jeju hail support package appears three times (policy #8, pest #16, pest #20), and the Chungbuk 62억 supply-management budget also appears three times (supply #1, #5, policy #9). This duplication crowds out better candidates, such as the 노지감귤 농업재해 인정 story and the 제주 2차 피해 (병해·부피과) story. The policy core and the dist tail are reasonable, but the pest section leans on support-package stories rather than actual disease or pest risk.\",\"issues\":[{\"type\":\"duplicate_story\",\"severity\":\"major\",\"section\":\"supply\",\"title\":\"충북도 농산물 수급 관리 예산 4배 늘었다\",\"reason\":\"This is the same Chungbuk 62억 story already used as the supply #1 core card.\",\"suggested_action\":\"Drop it and fill the slot with 노지감귤 농업재해 인정 or another national supply story.\"},{\"type\":\"duplicate_story\",\"severity\":\"major\",\"section\":\"policy\",\"title\":\"충북도, 농산물 수급 안정에 62억원 투입…광역관리체계 가동\",\"reason\":\"This is a third copy of the Chungbuk budget story, placed in a different section.\",\"suggested_action\":\"Replace it with 겨울장마 노지감귤 농업재해 인정.\"},{\"type\":\"duplicate_sto...",
+    "section_count_score": 100.0,
+    "section_count_status": "target_met",
+    "section_count_context": {
+      "score": 100.0,
+      "status": "target_met",
+      "sections": {
+        "supply": {
+          "actual": 5,
+          "expected": 5,
+          "raw_candidates": 280,
+          "preferred_count": 5,
+          "soft_fallback_count": 4,
+          "minimum_fallback_count": 3,
+          "count_floor": 3,
+          "core_count": 2,
+          "fill_ratio": 1.0,
+          "score": 100.0
+        },
+        "policy": {
+          "actual": 5,
+          "expected": 5,
+          "raw_candidates": 116,
+          "preferred_count": 5,
+          "soft_fallback_count": 4,
+          "minimum_fallback_count": 3,
+          "count_floor": 3,
+          "core_count": 2,
+          "fill_ratio": 1.0,
+          "score": 100.0
+        },
+        "dist": {
+          "actual": 5,
+          "expected": 5,
+          "raw_candidates": 84,
+          "preferred_count": 5,
+          "soft_fallback_count": 4,
+          "minimum_fallback_count": 3,
+          "count_floor": 3,
+          "core_count": 2,
+          "fill_ratio": 1.0,
+          "score": 100.0
+        },
+        "pest": {
+          "actual": 5,
+          "expected": 5,
+          "raw_candidates": 38,
+          "preferred_count": 5,
+          "soft_fallback_count": 4,
+          "minimum_fallback_count": 3,
+          "count_floor": 3,
+          "core_count": 2,
+          "fill_ratio": 1.0,
+          "score": 100.0
+        }
+      },
+      "underfilled_sections": [],
+      "soft_fallback_sections": [],
+      "minimum_fallback_sections": [],
+      "severe_underfilled_sections": [],
+      "preferred_count": 5,
+      "soft_fallback_count": 4,
+      "minimum_fallback_count": 3,
+      "target_score": 95.0,
+      "scoring_rule": "Each section should try to carry 5 briefing cards when raw candidates exist. 4 cards is a soft fallback below target, 3 cards is a minimum fallback, and broad fallback use caps editorial shadow below 95."
+    },
+    "acceptance_gate": {
+      "status": "needs_major_iteration",
+      "passed": false,
+      "target_score": 82.0,
+      "excellent_score": 92.0,
+      "stretch_score": 95.0,
+      "blocking_issue_count": 0,
+      "major_issue_count": 3,
+      "critical_component_min": 80.0,
+      "all_component_min": 75.0,
+      "checks": {
+        "editorial_score_min": false,
+        "no_blocking_issues": true,
+        "no_major_issues": false,
+        "critical_components_min": false,
+        "all_components_min": false,
+        "operational_score_min": true,
+        "section_count_score_min": true,
+        "no_section_underfill": true,
+        "commodity_board_score_min": false
+      },
+      "failure_reasons": [
+        "editorial_score_min",
+        "no_major_issues",
+        "critical_components_min",
+        "all_components_min",
+        "commodity_board_score_min"
+      ]
+    },
+    "model_snapshot": "claude-opus-5-5",
+    "usage": {
+      "input_tokens": 29617,
+      "cached_input_tokens": 0,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 1601,
+      "total_tokens": 31218,
+      "estimated_cost_usd": 0.150488,
+      "pricing_basis": "claude-list-price-2026-11"
+    }
+  },
+  "editorial_score": 75.6,
+  "editorial_improvement_plan": {
+    "mode": "shadow_replay_loop",
+    "proposal_only": true,
+    "target_score": 82.0,
+    "current_editorial_score": 75.6,
+    "model_reported_score": 76.0,
+    "quality_tier": "needs_major_iteration",
+    "target_status": "needs_major_iteration",
+    "iteration_budget": 3,
+    "promotion_gates": {
+      "editorial_score_min": 82.0,
+      "critical_component_min": 80.0,
+      "all_component_min": 75.0,
+      "no_blocking_issues": true,
+      "no_major_issues": true,
+      "operational_score_min": 85.0,
+      "section_count_score_min": 95.0,
+      "commodity_board_score_min": 90.0,
+      "no_section_underfill": true
+    },
+    "section_count_context": {
+      "score": 100.0,
+      "status": "target_met",
+      "sections": {
+        "supply": {
+          "actual": 5,
+          "expected": 5,
+          "raw_candidates": 280,
+          "preferred_count": 5,
+          "soft_fallback_count": 4,
+          "minimum_fallback_count": 3,
+          "count_floor": 3,
+          "core_count": 2,
+          "fill_ratio": 1.0,
+          "score": 100.0
+        },
+        "policy": {
+          "actual": 5,
+          "expected": 5,
+          "raw_candidates": 116,
+          "preferred_count": 5,
+          "soft_fallback_count": 4,
+          "minimum_fallback_count": 3,
+          "count_floor": 3,
+          "core_count": 2,
+          "fill_ratio": 1.0,
+          "score": 100.0
+        },
+        "dist": {
+          "actual": 5,
+          "expected": 5,
+          "raw_candidates": 84,
+          "preferred_count": 5,
+          "soft_fallback_count": 4,
+          "minimum_fallback_count": 3,
+          "count_floor": 3,
+          "core_count": 2,
+          "fill_ratio": 1.0,
+          "score": 100.0
+        },
+        "pest": {
+          "actual": 5,
+          "expected": 5,
+          "raw_candidates": 38,
+          "preferred_count": 5,
+          "soft_fallback_count": 4,
+          "minimum_fallback_count": 3,
+          "count_floor": 3,
+          "core_count": 2,
+          "fill_ratio": 1.0,
+          "score": 100.0
+        }
+      },
+      "underfilled_sections": [],
+      "soft_fallback_sections": [],
+      "minimum_fallback_sections": [],
+      "severe_underfilled_sections": [],
+      "preferred_count": 5,
+      "soft_fallback_count": 4,
+      "minimum_fallback_count": 3,
+      "target_score": 95.0,
+      "scoring_rule": "Each section should try to carry 5 briefing cards when raw candidates exist. 4 cards is a soft fallback below target, 3 cards is a minimum fallback, and broad fallback use caps editorial shadow below 95."
+    },
+    "guardrail_focus": [
+      "core_quality",
+      "missed_opportunity",
+      "article_selection",
+      "noise_control"
+    ],
+    "recommended_actions": [
+      {
+        "kind": "selection_guardrail",
+        "target": "core_fit_min",
+        "direction": "tighten",
+        "reason": "Core cards should not be filled by merely available articles."
+      },
+      {
+        "kind": "candidate_recall",
+        "target": "raw_candidate_pool",
+        "direction": "expand_or_rerank",
+        "reason": "The raw pool contained stronger alternatives than selected cards."
+      },
+      {
+        "kind": "story_dedupe",
+        "target": "story_signature_gate",
+        "direction": "tighten",
+        "reason": "Multiple cards covered the same issue and reduced briefing breadth."
+      },
+      {
+        "kind": "noise_filter",
+        "target": "semantic_false_positive_gate",
+        "direction": "tighten",
+        "reason": "Selected cards included low editorial-value noise."
+      }
+    ],
+    "current_selection_guardrails": {
+      "driver_tags": [
+        "commodity_board"
+      ],
+      "section_card_min_fit": {
+        "default": 0.8,
+        "supply": 0.82,
+        "policy": 0.82,
+        "dist": 0.95,
+        "pest": 0.78
+      },
+      "section_low_fit_rescue_min": 0.15,
+      "high_score_low_fit_rescue_margin": 3.0,
+      "tail_score_floor_delta": 0.0,
+      "core_fit_min": {
+        "default": 1.2,
+        "supply": 1.4,
+        "policy": 1.4,
+        "dist": 1.6,
+        "pest": 1.2
+      },
+      "core_relaxed_min_fit": {
+        "default": 1.0,
+        "supply": 1.18,
+        "policy": 1.15,
+        "dist": 1.35,
+        "pest": 1.0
+      },
+      "disable_relaxed_core_fill": false,
+      "final_low_tier_max_per_section": 1,
+      "final_low_tier_max_total": 4,
+      "commodity_active_min_rank": 2,
+      "commodity_program_core_min_rank": 3,
+      "commodity_require_issue_signal": false,
+      "commodity_require_direct_item_focus": false,
+      "commodity_strict_primary_only": true,
+      "commodity_disable_primary_fallback": true
+    },
+    "notes": "Use this as the replay loop contract: iterate guardrails and ranking changes, then promote only when editorial, operational, preferred section-count, and commodity-board gates all pass."
+  },
+  "quality_gate": {
+    "status": "needs_major_iteration",
+    "target_score": 82.0,
+    "operational_score": 96.47,
+    "reader_quality_score": 94.67,
+    "editorial_score": 75.6,
+    "headline_score": 89.32,
+    "reason": "editorial_major_issue",
+    "bounded_penalty": 5.35,
+    "blocking_issue_count": 0,
+    "major_issue_count": 3,
+    "acceptance_failure_reasons": [
+      "editorial_score_min",
+      "no_major_issues",
+      "critical_components_min",
+      "all_components_min",
+      "commodity_board_score_min"
+    ]
   }
 }
