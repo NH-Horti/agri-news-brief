@@ -1,6 +1,6 @@
 {
   "report_date": "2026-12-22",
-  "generated_at_kst": "2026-12-22T09:59:38+09:00",
+  "generated_at_kst": "2026-12-22T10:07:29+09:00",
   "scores": {
     "section_alignment": 100.0,
     "core_quality": 90.58,
@@ -103,14 +103,14 @@
   ],
   "reader_hard_issue_samples": [],
   "editorial": {
-    "score": 77.3,
-    "model_reported_score": 78.5,
+    "score": 80.1,
+    "model_reported_score": 80.6,
     "score_method": "weighted_components_v1",
-    "quality_tier": "needs_major_iteration",
+    "quality_tier": "needs_iteration",
     "target_score": 82.0,
-    "target_status": "needs_major_iteration",
+    "target_status": "needs_iteration",
     "acceptance_gate": {
-      "status": "needs_major_iteration",
+      "status": "needs_iteration",
       "passed": false,
       "target_score": 82.0,
       "excellent_score": 92.0,
@@ -141,77 +141,69 @@
     "section_count_score": 100.0,
     "section_count_status": "target_met",
     "scores": {
-      "article_selection": 76.0,
-      "section_fit": 80.0,
-      "core_pick_quality": 78.0,
-      "summary_usefulness": 80.0,
-      "missed_opportunity": 70.0,
-      "noise_control": 82.0
+      "article_selection": 78.0,
+      "section_fit": 84.0,
+      "core_pick_quality": 80.0,
+      "summary_usefulness": 82.0,
+      "missed_opportunity": 74.0,
+      "noise_control": 86.0
     },
     "issues": [
       {
         "type": "missed_candidate",
         "severity": "major",
-        "section": "supply",
+        "section": "policy",
         "title": "정부, 겨울철 배추·무·마늘 수급안정 나서",
-        "reason": "This national 수급조절위원회 decision covers cabbage stockpiling, radish reserves, and early garlic imports, and it appears in the raw pools but was not selected.",
-        "suggested_action": "Add it as a supply core and replace the 양구군 or 북한 card."
+        "reason": "The national 수급조절위 decision is the day's top supply/policy item and is absent.",
+        "suggested_action": "Select it as policy or supply core, replacing the 밀양 시의원 card."
       },
       {
-        "type": "weak_core",
+        "type": "missed_candidate",
         "severity": "moderate",
         "section": "supply",
-        "title": "농산물 가격 하락에도 농가 소득 지킨다…양구군 최저가격 확정",
-        "reason": "A county-level minimum-price program is too local to carry a core slot.",
-        "suggested_action": "Demote from core and promote the national 수급조절위 story to core."
+        "title": "겨울장마 피해 본 ‘제주 노지감귤’…농업재해 인정",
+        "reason": "It is a concrete disaster designation affecting citrus supply, and it was not selected.",
+        "suggested_action": "Use it to replace the 북한 식량작물 or 양구 최저가격 card."
       },
       {
         "type": "bad_summary",
         "severity": "moderate",
         "section": "policy",
         "title": "[사설]국산 콩·잡곡 판로 대책 시급하다",
-        "reason": "The summary talks about cabbage and persimmon emergency supply measures, which does not match the headline's beans and grains topic. The piece is also a low-tier editorial.",
-        "suggested_action": "Replace it with the 노지감귤 농업재해 인정 story."
+        "reason": "The summary covers 배추·감 and not the headline topic of 콩·잡곡 판로. The source is also low-tier.",
+        "suggested_action": "Drop the card or rewrite the summary to match the article."
       },
       {
-        "type": "noise",
+        "type": "weak_core",
         "severity": "moderate",
-        "section": "policy",
-        "title": "하원호·이영자 밀양시의원 '농정 혁신, 피해 대책' 촉구",
-        "reason": "A local council member's speech has low policy value for national readers.",
-        "suggested_action": "Swap it for a national policy item."
-      },
-      {
-        "type": "duplicate_theme",
-        "severity": "minor",
-        "section": "pest",
-        "title": "제주도, 우박 피해 농가 경영안정 특별 지원대책 추진",
-        "reason": "The Jeju hail support story overlaps with the policy TF card that also covers hail support for citrus farmers.",
-        "suggested_action": "Keep one framing or differentiate the angle, e.g. use the 2차피해 병해 story in pest."
-      },
-      {
-        "type": "missed_candidate",
-        "severity": "moderate",
-        "section": "policy",
-        "title": "겨울장마 피해 본 ‘제주 노지감귤’…농업재해 인정",
-        "reason": "An official disaster designation with an active damage-reporting deadline is not used anywhere in the brief.",
-        "suggested_action": "Add it to policy in place of a weak tail."
+        "section": "supply",
+        "title": "농산물 가격 하락에도 농가 소득 지킨다…양구군 최저가격 확정",
+        "reason": "A single-county program is too local to serve as core.",
+        "suggested_action": "Demote it from core and promote the 수급조절위 story or the 겨울비 채소 가격 card."
       },
       {
         "type": "promotional_filler",
-        "severity": "minor",
-        "section": "dist",
-        "title": "산지 직매입· 온라인도매시장 으로 유통 혁신…더자인 최상욱 대표, 농식...",
-        "reason": "An award story about a single company is promotional and adds little operational information.",
-        "suggested_action": "Replace it with the 영천/포항 산지유통 시책평가 story or the 옥천 로컬푸드 story."
+        "severity": "moderate",
+        "section": "pest",
+        "title": "원주시, 내년 1월 농업인 2,370명 대상 실용교육…사전 신청 없이 참여 ...",
+        "reason": "This is a generic education notice with no pest risk content.",
+        "suggested_action": "Replace it with the 우박 후폭풍 제주 병해 확산 story or the 거창 딸기 잿빛곰팡이 story."
       },
       {
-        "type": "other",
+        "type": "noise",
         "severity": "minor",
-        "section": "supply",
-        "title": "북한 식량작물 올해 생산량 485만8000t…8~9월 가뭄에 4만 2000t 줄어",
-        "reason": "North Korean grain output has low relevance for horticulture readers.",
-        "suggested_action": "Use the slot for a domestic supply item instead."
+        "section": "policy",
+        "title": "하원호·이영자 밀양시의원 '농정 혁신, 피해 대책' 촉구",
+        "reason": "A local council remark is low-value policy content.",
+        "suggested_action": "Replace it with a national policy item."
+      },
+      {
+        "type": "weak_core",
+        "severity": "minor",
+        "section": "dist",
+        "title": "대전중앙청과, 전국 도매시장 법인 평가 1위",
+        "reason": "This is an award story, not market operation news.",
+        "suggested_action": "Demote it from core and promote the 유통비용률 card as the lead."
       }
     ]
   },
@@ -260,10 +252,10 @@
     "mode": "shadow_replay_loop",
     "proposal_only": true,
     "target_score": 82.0,
-    "current_editorial_score": 77.3,
-    "model_reported_score": 78.5,
-    "quality_tier": "needs_major_iteration",
-    "target_status": "needs_major_iteration",
+    "current_editorial_score": 80.1,
+    "model_reported_score": 80.6,
+    "quality_tier": "needs_iteration",
+    "target_status": "needs_iteration",
     "iteration_budget": 3,
     "promotion_gates": {
       "editorial_score_min": 82.0,
@@ -342,7 +334,6 @@
     "guardrail_focus": [
       "core_quality",
       "missed_opportunity",
-      "article_selection",
       "noise_control",
       "summary_usefulness"
     ],
@@ -358,12 +349,6 @@
         "target": "raw_candidate_pool",
         "direction": "expand_or_rerank",
         "reason": "The raw pool contained stronger alternatives than selected cards."
-      },
-      {
-        "kind": "story_dedupe",
-        "target": "story_signature_gate",
-        "direction": "tighten",
-        "reason": "Multiple cards covered the same issue and reduced briefing breadth."
       },
       {
         "kind": "noise_filter",
