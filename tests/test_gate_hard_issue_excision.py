@@ -389,3 +389,46 @@ class FillerRuleTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class MissedCandidateContradictionTests(unittest.TestCase):
+    """2026-12-21: 중복이라며 빼게 한 사건을 다음 평가가 '누락 기사' major 로 다시 지적했다."""
+
+    def _editorial(self, title):
+        return {
+            "status": "success",
+            "score": 80.0,
+            "scores": {},
+            "issues": [
+                {"type": "missed_candidate", "severity": "major", "section": "dist", "title": title, "reason": ""},
+                {"type": "weak_core", "severity": "major", "section": "pest", "title": "다른 카드", "reason": ""},
+            ],
+        }
+
+    def test_missed_candidate_for_an_excised_duplicate_story_is_not_major(self):
+        excised = _mk("충북도, 농산물 수급 안정에 62억원 투입", section="dist")
+        sibling = _mk("충북도, 농산물 수급 안정에 62억원 투입…광역관리체계 가동", section="dist", domain="other.example.com")
+        unrelated = _mk("정부, 겨울철 배추·무·마늘 수급안정 나서", section="supply")
+        with patch.object(main, "_GATE_EXCISED_DUPLICATE_ARTICLES", [excised]), patch.object(
+            main, "_GATE_RAW_ARTICLES", [sibling, unrelated]
+        ):
+            editorial = self._editorial(sibling.title)
+            settled = main._settle_contradictory_missed_candidates(editorial, {"operational_score": 95.0})
+
+            self.assertEqual(settled, 1)
+            self.assertEqual(editorial["issues"][0]["severity"], "moderate")
+            self.assertEqual(editorial["issues"][0]["original_severity"], "major")
+            self.assertEqual(editorial["issues"][1]["severity"], "major")
+            self.assertEqual(editorial["acceptance_gate"]["major_issue_count"], 1)
+
+            # 절제된 사건과 무관한 누락 기사는 그대로 major 다.
+            other = self._editorial(unrelated.title)
+            self.assertEqual(main._settle_contradictory_missed_candidates(other, {"operational_score": 95.0}), 0)
+            self.assertEqual(other["issues"][0]["severity"], "major")
+
+    def test_nothing_changes_without_an_excised_duplicate(self):
+        sibling = _mk("충북도, 농산물 수급 안정에 62억원 투입…광역관리체계 가동", section="dist")
+        with patch.object(main, "_GATE_EXCISED_DUPLICATE_ARTICLES", []), patch.object(main, "_GATE_RAW_ARTICLES", [sibling]):
+            editorial = self._editorial(sibling.title)
+            self.assertEqual(main._settle_contradictory_missed_candidates(editorial, {}), 0)
+            self.assertEqual(editorial["issues"][0]["severity"], "major")

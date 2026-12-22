@@ -53157,8 +53157,57 @@ def _compose_prepublish_evaluation(
     if editorial_result.get("status") == "success":
         result["editorial_score"] = editorial_result.get("score")
         result["editorial_improvement_plan"] = build_editorial_improvement_plan(editorial_result, result)
+        _settle_contradictory_missed_candidates(editorial_result, result)
         apply_editorial_quality_gate(result, editorial_result)
     return result
+
+
+def _settle_contradictory_missed_candidates(editorial_result: JsonDict, operational_result: JsonDict) -> int:
+    """평가가 중복이라며 빼게 한 사건을 다시 '누락 기사'로 지적하면 그 지적을 major 에서 내린다.
+
+    2026-12-21 replay: 평가가 dist 의 유통비용률 카드를 supply 코어와 같은 사건이라고 지목해 절제됐는데,
+    다음 평가는 같은 조사 결과를 다룬 다른 매체판을 dist 의 missed_candidate/major 로 지적했다. 교체안이
+    그 카드를 넣으면 검증기가 editorial_issue_excised_duplicate 로 기각하므로 major 가 끝까지 남았다
+    (12/22 충북 62억 예산도 같은 형태). 그 사건은 이미 지면의 다른 섹션에 실려 있다.
+    """
+    if not _GATE_EXCISED_DUPLICATE_ARTICLES or not _GATE_RAW_ARTICLES:
+        return 0
+    issues = editorial_result.get("issues", []) if isinstance(editorial_result, dict) else []
+    if not isinstance(issues, list):
+        return 0
+    settled = 0
+    for issue in issues:
+        if not isinstance(issue, dict) or str(issue.get("type") or "").lower() != "missed_candidate":
+            continue
+        if str(issue.get("severity") or "").lower() not in {"major", "blocking"}:
+            continue
+        title_key = norm_title_key(str(issue.get("title") or ""))
+        candidate = next(
+            (article for article in _GATE_RAW_ARTICLES if _editorial_issue_title_matches(title_key, article)),
+            None,
+        )
+        if candidate is None:
+            continue
+        excised = next(
+            (article for article in _GATE_EXCISED_DUPLICATE_ARTICLES if _duplicate_story_pair_reason(candidate, article)),
+            None,
+        )
+        if excised is None:
+            continue
+        issue["original_severity"] = issue.get("severity")
+        issue["severity"] = "moderate"
+        issue["settled_reason"] = "same_story_excised_as_duplicate"
+        settled += 1
+        log.info(
+            "[QUALITY GATE] missed_candidate settled (same story was excised as a duplicate): %s ~ %s",
+            str(candidate.title or "")[:60],
+            str(excised.title or "")[:60],
+        )
+    if settled:
+        from editorial_eval import reapply_editorial_acceptance_gate
+
+        reapply_editorial_acceptance_gate(editorial_result, operational_result)
+    return settled
 
 
 def _prepublish_evaluation_passed(result: JsonDict) -> bool:
@@ -53857,6 +53906,11 @@ _GATE_EXCISED_ARTICLES: list["Article"] = []
 # 절제 시점에 지면에 남아 있던 카드(중복의 "남는 쪽" 포함)와 재충원 카드. 이 카드들은 절제 카드와의
 # 쌍 중복 판정에서 제외한다 — 그렇지 않으면 최종 감사가 남는 쪽까지 잘라 섹션이 비게 된다.
 _GATE_EXCISION_KEEP_LINK_KEYS: set[str] = set()
+# 평가가 "지면의 다른 카드와 같은 사건"이라고 지목해 잘라낸 카드. 다음 평가가 같은 사건의
+# 다른 매체판을 '누락 기사'로 지적하면 서로 모순이므로 그 지적은 major 로 세지 않는다.
+_GATE_EXCISED_DUPLICATE_ARTICLES: list["Article"] = []
+# 게이트가 다루는 raw 풀(평가 지적의 제목을 Article 로 되찾는 데 쓴다).
+_GATE_RAW_ARTICLES: list["Article"] = []
 _EXCISABLE_MAJOR_ISSUE_TYPES = frozenset(
     {"duplicate_story", "promotional_filler", "noise", "wrong_section", "off_topic", "false_positive"}
 )
@@ -54314,6 +54368,8 @@ def _excise_flagged_cards_and_refill(
     for target in excise_targets:
         _GATE_EXCISED_LINK_KEYS.update(_repair_article_link_keys(target["article"]))
         _GATE_EXCISED_ARTICLES.append(target["article"])
+        if str(target.get("issue_type") or "").strip().lower() == "duplicate_story":
+            _GATE_EXCISED_DUPLICATE_ARTICLES.append(target["article"])
         if (
             str(target.get("severity") or "").strip().lower() == "blocking"
             or str(target.get("issue_type") or "").strip().lower() in _PREPUBLISH_HARD_EDITORIAL_ISSUE_TYPES
@@ -54839,6 +54895,12 @@ def _run_prepublish_quality_gate(
     # 섹션(겨울철 pest)은 그 수만큼만 요구한다.
     achievable_by_section = _section_achievable_counts(raw_by_section, by_section)
     log.info("[QUALITY GATE] achievable candidates by section: %s", achievable_by_section)
+    _GATE_RAW_ARTICLES[:] = [
+        article
+        for section in _section_keys()
+        for article in raw_by_section.get(section, []) or []
+        if isinstance(article, Article)
+    ]
     current_html = render_daily_page(
         report_date,
         start_kst,

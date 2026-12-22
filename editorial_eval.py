@@ -1135,6 +1135,14 @@ def extract_json_object(text: str) -> dict[str, Any]:
     return parsed
 
 
+def reapply_editorial_acceptance_gate(
+    result: dict[str, Any],
+    operational_result: dict[str, Any],
+) -> dict[str, Any]:
+    """Recompute the acceptance gate after a caller corrected issue severities."""
+    return _apply_editorial_acceptance_gate(result, operational_result)
+
+
 def _normalize_editorial_response(
     parsed: dict[str, Any],
     *,
