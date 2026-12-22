@@ -9,6 +9,8 @@ from typing import Any
 
 import requests
 
+import llm_claude
+
 from report_eval import (
     BRIEFING_SURFACE,
     KST,
@@ -110,6 +112,26 @@ EDITORIAL_HARD_BLOCKING_TYPES = {
     "factual_error",
     "unsafe_summary",
 }
+
+
+def _resolve_llm_route(model: str, api_key: str | None, session_factory: Any) -> tuple[str, str | None, Any]:
+    """Send the call to Claude when that provider is active.
+
+    The Claude route reuses the Responses-style request body through
+    llm_claude.ResponsesCompatSession. An injected session_factory (tests,
+    replay harnesses) is always honoured as-is.
+    """
+    if session_factory is not requests.Session or llm_claude.provider() != "anthropic":
+        return model, api_key, session_factory
+    claude_model = model if llm_claude.is_claude_model(model) else llm_claude.editorial_model()
+
+    def _factory() -> Any:
+        return llm_claude.ResponsesCompatSession(
+            model=claude_model,
+            max_retries=OPENAI_TRANSIENT_MAX_ATTEMPTS - 1,
+        )
+
+    return claude_model, llm_claude.api_key(), _factory
 
 
 def _post_openai_response_with_retry(
@@ -1053,6 +1075,13 @@ def normalize_openai_usage(payload: dict[str, Any], model: str = "") -> dict[str
         result["pricing_basis"] = "gpt-5.6-sol-standard-under-272k-2026-07"
     elif resolved_model.startswith("gpt-5.6-sol"):
         result["pricing_basis"] = "long_context_cost_not_estimated"
+    elif llm_claude.is_claude_model(resolved_model):
+        estimated_claude = llm_claude.estimate_cost_usd(
+            resolved_model, input_tokens, cached_tokens, cache_write_tokens, output_tokens
+        )
+        if estimated_claude is not None:
+            result["estimated_cost_usd"] = estimated_claude
+            result["pricing_basis"] = "claude-list-price-2026-11"
     return result
 
 
@@ -1155,6 +1184,7 @@ def evaluate_editorial_quality(
         or DEFAULT_EDITORIAL_MODEL
     )
     resolved_key = api_key if api_key is not None else os.getenv("OPENAI_API_KEY")
+    resolved_model, resolved_key, session_factory = _resolve_llm_route(resolved_model, resolved_key, session_factory)
     resolved_effort = (
         reasoning_effort
         or os.getenv("EDITORIAL_REASONING_EFFORT")
@@ -1292,6 +1322,7 @@ def propose_editorial_repair(
     """
     resolved_model = model or os.getenv("EDITORIAL_OPENAI_MODEL") or DEFAULT_EDITORIAL_MODEL
     resolved_key = api_key if api_key is not None else os.getenv("OPENAI_API_KEY")
+    resolved_model, resolved_key, session_factory = _resolve_llm_route(resolved_model, resolved_key, session_factory)
     resolved_effort = (
         reasoning_effort
         or os.getenv("EDITORIAL_REPAIR_REASONING_EFFORT")

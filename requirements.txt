@@ -1,4 +1,6 @@
 requests>=2.31.0,<3.0
 holidays>=0.44,<1.0
+# anthropic: Claude Messages API for article summaries and editorial review (llm_claude.py)
+anthropic>=2.0,<3.0
 # google-auth: used by scripts/build_admin_analytics.py and scripts/register_ga4_custom_dimensions.py (not runtime)
 google-auth>=2.38.0,<3.0

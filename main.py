@@ -57,6 +57,7 @@ import time
 import random
 import threading
 
+import llm_claude
 from crop_risk_vocab import (
     CROP_PHYSIOLOGICAL_DISORDER_TERMS,
     CROP_WEATHER_DAMAGE_SIGNALS,
@@ -1098,6 +1099,12 @@ OPENAI_SUMMARY_TIMEOUT_SECONDS = max(10.0, min(OPENAI_SUMMARY_TIMEOUT_SECONDS, 9
 OPENAI_SUMMARY_MISSING_RETRY_MAX = int((os.getenv("OPENAI_SUMMARY_MISSING_RETRY_MAX", "5") or "5").strip() or 5)
 OPENAI_SUMMARY_MISSING_RETRY_MAX = max(0, min(OPENAI_SUMMARY_MISSING_RETRY_MAX, 10))
 _OPENAI_QUOTA_EXHAUSTED = False
+# LLM provider: Claude when ANTHROPIC_API_KEY is set (or LLM_PROVIDER=anthropic), else OpenAI.
+# The OPENAI_* names below stay as the provider-neutral knobs (batch size, retries, timeouts).
+LLM_PROVIDER = llm_claude.provider()
+ANTHROPIC_API_KEY = llm_claude.api_key()
+if LLM_PROVIDER == "anthropic":
+    OPENAI_MODEL = llm_claude.summary_model()
 OPENAI_SUMMARY_FEEDBACK_PATH = os.getenv("OPENAI_SUMMARY_FEEDBACK_PATH", "docs/evals/latest-feedback.txt").strip()
 OPENAI_SUMMARY_FEEDBACK_MAX_CHARS = int((os.getenv("OPENAI_SUMMARY_FEEDBACK_MAX_CHARS", "600") or "600").strip() or 600)
 OPENAI_SUMMARY_FEEDBACK_MAX_CHARS = max(0, min(OPENAI_SUMMARY_FEEDBACK_MAX_CHARS, 4000))
@@ -1171,6 +1178,8 @@ DAILY_RECEIPT_EARLY_EXIT_ENABLED = os.getenv(
     "DAILY_RECEIPT_EARLY_EXIT_ENABLED", "false"
 ).strip().lower() in ("1", "true", "yes", "y")
 EDITORIAL_OPENAI_MODEL = (os.getenv("EDITORIAL_OPENAI_MODEL", "gpt-5.6-sol") or "gpt-5.6-sol").strip()
+if LLM_PROVIDER == "anthropic":
+    EDITORIAL_OPENAI_MODEL = llm_claude.editorial_model()
 EDITORIAL_REASONING_EFFORT = (os.getenv("EDITORIAL_REASONING_EFFORT", "medium") or "medium").strip()
 EDITORIAL_REPAIR_REASONING_EFFORT = (
     os.getenv("EDITORIAL_REPAIR_REASONING_EFFORT", EDITORIAL_REASONING_EFFORT)
@@ -30693,12 +30702,54 @@ def _selection_guardrail_terms(key: str) -> tuple[str, ...]:
     return tuple(out)
 
 
+def _llm_api_key() -> str:
+    return ANTHROPIC_API_KEY if LLM_PROVIDER == "anthropic" else OPENAI_API_KEY
+
+
+def _summaries_from_response_payload(response_payload: JsonDict) -> dict[str, str]:
+    """Responses 형식 응답(OpenAI 또는 llm_claude 호환 응답)에서 id->요약을 뽑는다."""
+    try:
+        from editorial_eval import normalize_openai_usage
+
+        usage = normalize_openai_usage(response_payload, str(response_payload.get("model") or OPENAI_MODEL))
+        if usage:
+            OPENAI_USAGE_EVENTS.append({"stage": "summary", "model": OPENAI_MODEL, **usage})
+    except Exception as exc:
+        log.debug("[OpenAI] usage accounting skipped: %s", exc)
+    text = openai_extract_text(response_payload).strip()
+    out: dict[str, str] = {}
+    try:
+        parsed = json.loads(text)
+    except json.JSONDecodeError:
+        parsed = {}
+    if isinstance(parsed, dict) and isinstance(parsed.get("summaries"), list):
+        for item in parsed["summaries"]:
+            if not isinstance(item, dict):
+                continue
+            key = str(item.get("id") or "").strip()
+            value = str(item.get("summary") or "").strip()
+            if key and value:
+                out[key] = value
+        return out
+    # Compatibility fallback if a simplified retry or older endpoint
+    # ignores the structured output request.
+    for line in text.splitlines():
+        if "\t" not in line:
+            continue
+        k, v = line.split("\t", 1)
+        k = k.strip()
+        v = v.strip()
+        if k and v:
+            out[k] = v
+    return out
+
+
 def _openai_summarize_rows(rows: list[JsonDict]) -> dict[str, str]:
     """OpenAI Responses API를 호출해 rows를 요약.
     출력 형식: 각 줄 'id\t요약'
     """
     global _OPENAI_QUOTA_EXHAUSTED
-    if not OPENAI_API_KEY or not rows or _OPENAI_QUOTA_EXHAUSTED:
+    if not _llm_api_key() or not rows or _OPENAI_QUOTA_EXHAUSTED:
         return {}
 
     system = (
@@ -30761,6 +30812,27 @@ def _openai_summarize_rows(rows: list[JsonDict]) -> dict[str, str]:
     if OPENAI_TEXT_VERBOSITY:
         payload["text"]["verbosity"] = OPENAI_TEXT_VERBOSITY
 
+    if LLM_PROVIDER == "anthropic":
+        try:
+            response_payload = llm_claude.responses_compat(
+                payload,
+                timeout_sec=OPENAI_SUMMARY_TIMEOUT_SECONDS,
+                max_retries=max(0, OPENAI_RETRY_MAX - 1),
+                model=OPENAI_MODEL,
+            )
+        except llm_claude.ClaudeUnavailableError as exc:
+            _OPENAI_QUOTA_EXHAUSTED = True
+            log.error(
+                "[Claude] credits or credentials unavailable; disabling model summaries for this run "
+                "and using deterministic article summaries: %s",
+                _safe_body(str(exc), limit=300),
+            )
+            return {}
+        except Exception as exc:
+            log.warning("[Claude] summarize skipped: %s", _safe_body(str(exc), limit=500))
+            return {}
+        return _summaries_from_response_payload(response_payload)
+
     simplified = False  # HTTP 400 시 optional 파라미터 제거 후 1회 재시도
 
     last_resp = None
@@ -30780,41 +30852,7 @@ def _openai_summarize_rows(rows: list[JsonDict]) -> dict[str, str]:
 
         last_resp = r
         if r.ok:
-            response_payload = r.json()
-            try:
-                from editorial_eval import normalize_openai_usage
-
-                usage = normalize_openai_usage(response_payload, str(response_payload.get("model") or OPENAI_MODEL))
-                if usage:
-                    OPENAI_USAGE_EVENTS.append({"stage": "summary", "model": OPENAI_MODEL, **usage})
-            except Exception as exc:
-                log.debug("[OpenAI] usage accounting skipped: %s", exc)
-            text = openai_extract_text(response_payload).strip()
-            out: dict[str, str] = {}
-            try:
-                parsed = json.loads(text)
-            except json.JSONDecodeError:
-                parsed = {}
-            if isinstance(parsed, dict) and isinstance(parsed.get("summaries"), list):
-                for item in parsed["summaries"]:
-                    if not isinstance(item, dict):
-                        continue
-                    key = str(item.get("id") or "").strip()
-                    value = str(item.get("summary") or "").strip()
-                    if key and value:
-                        out[key] = value
-                return out
-            # Compatibility fallback if a simplified retry or older endpoint
-            # ignores the structured output request.
-            for line in text.splitlines():
-                if "\t" not in line:
-                    continue
-                k, v = line.split("\t", 1)
-                k = k.strip()
-                v = v.strip()
-                if k and v:
-                    out[k] = v
-            return out
+            return _summaries_from_response_payload(r.json())
 
         if r.status_code == 429:
             try:
@@ -30919,7 +30957,7 @@ def _summary_quality_block_reason(article: Article, summary: str) -> str:
 
 def openai_summarize_batch(articles: list[Article], cache: dict[str, SummaryCacheEntry | str] | None = None) -> dict[str, str]:
     """기사들을 배치로 요약. cache가 있으면 캐시된 키는 호출에서 제외."""
-    if not OPENAI_API_KEY or not articles:
+    if not _llm_api_key() or not articles:
         return {}
 
     if cache is None:

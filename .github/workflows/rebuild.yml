@@ -184,6 +184,10 @@ jobs:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          # Claude is the LLM provider whenever this secret is set; OpenAI is the fallback.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: claude-opus-5-5
+          EDITORIAL_CLAUDE_MODEL: claude-opus-5-5
           OPENAI_MODEL: gpt-5.6-sol
           OPENAI_REASONING_EFFORT: low
           EDITORIAL_OPENAI_MODEL: gpt-5.6-sol
@@ -225,7 +229,7 @@ jobs:
           # Subscriber-facing replay performs its editorial gate before Kakao.
           # Bound each model call/repair so this safety check cannot recreate
           # the unbounded latency and spend pattern from 2026-08-03.
-          EDITORIAL_OPENAI_TIMEOUT_SECONDS: '45'
+          EDITORIAL_OPENAI_TIMEOUT_SECONDS: '90'
           EDITORIAL_OPENAI_MAX_ATTEMPTS: '1'
           EDITORIAL_OPENAI_RETRY_DELAY_SECONDS: '0'
           # Same bounded budget as the 06:05 daily primary (a repair only starts when
@@ -281,6 +285,10 @@ jobs:
           GITHUB_TOKEN: ${{ github.token }}
           REPO: ${{ github.repository }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          # Claude is the LLM provider whenever this secret is set; OpenAI is the fallback.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: claude-opus-5-5
+          EDITORIAL_CLAUDE_MODEL: claude-opus-5-5
           EDITORIAL_OPENAI_MODEL: gpt-5.6-sol
           EDITORIAL_REASONING_EFFORT: low
           EDITORIAL_MAX_RAW_PER_SECTION: '10'
@@ -415,6 +423,7 @@ jobs:
             echo "- Rebuild: ${{ steps.rebuild.outcome }}"
             echo "- Eval JSON: https://raw.githubusercontent.com/${{ github.repository }}/main/docs/evals/${{ steps.vars.outputs.report_date }}.json"
             echo "- Archive verify: ${{ steps.verify_archive.outcome }}"
+            echo "- LLM provider: Claude (claude-opus-5-5) when ANTHROPIC_API_KEY is set; the OpenAI models below are the fallback"
             echo "- Article generation model: gpt-5.6-sol"
             echo "- Editorial evaluation model: gpt-5.6-sol (low reasoning, bounded/adaptive)"
             echo "- Kakao requested: ${{ steps.vars.outputs.send_kakao }}"

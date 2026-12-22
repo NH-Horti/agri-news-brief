@@ -77,10 +77,14 @@ jobs:
           NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
           NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          # Claude is the LLM provider whenever this secret is set; OpenAI is the fallback.
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          CLAUDE_MODEL: claude-opus-5-5
+          EDITORIAL_CLAUDE_MODEL: claude-opus-5-5
           OPENAI_MODEL: gpt-5.6-sol
           OPENAI_REASONING_EFFORT: low
           OPENAI_RETRY_MAX: ${{ inputs.quality_recovery && '3' || '1' }}
-          OPENAI_SUMMARY_TIMEOUT_SECONDS: ${{ inputs.quality_recovery && '70' || '45' }}
+          OPENAI_SUMMARY_TIMEOUT_SECONDS: '70'
           OPENAI_SUMMARY_MISSING_RETRY_MAX: '5'
           EDITORIAL_OPENAI_MODEL: gpt-5.6-sol
           EDITORIAL_REASONING_EFFORT: low
@@ -88,7 +92,7 @@ jobs:
           EDITORIAL_MAX_RAW_PER_SECTION: '10'
           EDITORIAL_EVAL_MAX_OUTPUT_TOKENS: '2400'
           EDITORIAL_REPAIR_MAX_OUTPUT_TOKENS: '1800'
-          EDITORIAL_OPENAI_TIMEOUT_SECONDS: ${{ inputs.quality_recovery && '90' || '45' }}
+          EDITORIAL_OPENAI_TIMEOUT_SECONDS: '90'
           EDITORIAL_OPENAI_MAX_ATTEMPTS: ${{ inputs.quality_recovery && '4' || '1' }}
           EDITORIAL_OPENAI_RETRY_DELAY_SECONDS: ${{ inputs.quality_recovery && '15' || '0' }}
           OPENAI_SUMMARY_FEEDBACK_PATH: docs/evals/latest-feedback.txt
@@ -301,6 +305,7 @@ jobs:
             echo "- Event: ${{ github.event_name }}"
             echo "- Trigger source: ${{ github.event.inputs.trigger_source || 'github' }}"
             echo "- Report date: ${{ steps.vars.outputs.report_date }}"
+            echo "- LLM provider: Claude (claude-opus-5-5) when ANTHROPIC_API_KEY is set; the OpenAI models below are the fallback"
             echo "- Article generation model: gpt-5.6-sol (low reasoning)"
             echo "- Editorial evaluation/repair model: gpt-5.6-sol (low reasoning, adaptive)"
             echo "- Quality recovery: ${{ inputs.quality_recovery || 'false' }}"
