@@ -90,14 +90,14 @@
     },
     {
       "report_date": "2026-12-18",
-      "generated_at_kst": "2026-12-22T11:35:43+09:00",
+      "generated_at_kst": "2026-12-22T17:26:53+09:00",
       "overall_score": 97.73,
       "operational_score": 98.41,
       "reader_quality_score": 98.23,
       "reader_quality_gate_status": "clear",
       "reader_quality_gate_reasons": [],
-      "editorial_score": 81.15,
-      "editorial_model_reported_score": 81.5,
+      "editorial_score": 80.45,
+      "editorial_model_reported_score": 81.0,
       "editorial_score_method": "weighted_components_v1",
       "editorial_quality_tier": "needs_iteration",
       "editorial_acceptance_passed": false,
@@ -6647,5 +6647,5 @@
       "briefing_title_unique_rate": 1.0
     }
   ],
-  "updated_at_kst": "2026-12-22T17:23:44+09:00"
+  "updated_at_kst": "2026-12-22T17:26:53+09:00"
 }
