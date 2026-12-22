@@ -132,7 +132,9 @@ jobs:
           PREPUBLISH_QUALITY_MAX_REPAIRS: ${{ inputs.quality_recovery && '5' || '2' }}
           PREPUBLISH_QUALITY_MAX_PROPOSALS: ${{ inputs.quality_recovery && '10' || '3' }}
           PREPUBLISH_EDITORIAL_MAX_CALLS: '6'
-          PREPUBLISH_EDITORIAL_TOKEN_BUDGET: ${{ inputs.quality_recovery && '150000' || '130000' }}
+          # Loop guard, not a spend limit: one Claude editorial call is ~31k tokens, so
+          # 250k lets all six calls run (130k stopped the 2026-12-22 gate after five).
+          PREPUBLISH_EDITORIAL_TOKEN_BUDGET: '250000'
           PREPUBLISH_QUALITY_STABLE_DAYS: '20'
           PREPUBLISH_QUALITY_DEADLINE_KST: ${{ inputs.quality_recovery && '23:59' || '06:50' }}
           PREPUBLISH_QUALITY_RESULT_DIR: reports/evals
