@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:06:14+09:00",
+  "generated_at": "2026-12-23T05:26:43+09:00",
   "rows": [
     {
       "date": "2026-09-22",
@@ -299,19 +299,6 @@
       "users": 2,
       "archive_url": "",
       "source_url": ""
-    },
-    {
-      "date": "2026-08-25",
-      "article_id": "a8fc051b564c",
-      "title": "폭염·집중호우에 고랭지 배추 비상…정부, 현장 수급 점검 나서",
-      "report_date": "2026-08-25",
-      "section": "supply",
-      "surface": "briefing_card",
-      "target_domain": "www.newspim.com",
-      "clicks": 3,
-      "users": 2,
-      "archive_url": "/agri-news-brief/archive/2026-08-25.html#sec-supply",
-      "source_url": "https://www.newspim.com/news/view/20260824000681"
     },
     {
       "date": "2026-08-26",
@@ -739,19 +726,6 @@
       "target_domain": "www.mt.co.kr",
       "clicks": 3,
       "users": 3,
-      "archive_url": "",
-      "source_url": ""
-    },
-    {
-      "date": "2026-08-25",
-      "article_id": "abf15870c48b",
-      "title": "토마토값 한 달 새 4배로…폭염·소나기에 채소 수급 불안 우려",
-      "report_date": "2026-08-25",
-      "section": "policy",
-      "surface": "briefing_card",
-      "target_domain": "www.newsis.com",
-      "clicks": 2,
-      "users": 2,
       "archive_url": "",
       "source_url": ""
     },
@@ -2561,19 +2535,6 @@
       "users": 1,
       "archive_url": "",
       "source_url": ""
-    },
-    {
-      "date": "2026-08-25",
-      "article_id": "6fba1284bc39",
-      "title": "\"추석 장바구니 부담 던다\"…정부 수급 안정 ·유통가 할인 '총력전'",
-      "report_date": "2026-08-25",
-      "section": "policy",
-      "surface": "briefing_card",
-      "target_domain": "www.m-i.kr",
-      "clicks": 1,
-      "users": 1,
-      "archive_url": "/agri-news-brief/archive/2026-08-25.html#sec-policy",
-      "source_url": "https://www.m-i.kr/news/articleView.html?idxno=1405281"
     },
     {
       "date": "2026-08-26",
@@ -9553,7 +9514,7 @@
       "target_domain": "www.kyongbuk.co.kr",
       "clicks": 1,
       "users": 1,
-      "archive_url": "/agri-news-brief/archive/2026-12-21.html#sec-pest",
+      "archive_url": "/agri-news-brief/archive/2026-12-21.html#commodity-plum",
       "source_url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094928"
     },
     {
@@ -9568,6 +9529,71 @@
       "users": 1,
       "archive_url": "/agri-news-brief/archive/2026-12-21.html#sec-pest",
       "source_url": "https://www.gukjenews.com/news/articleView.html?idxno=3786386"
+    },
+    {
+      "date": "2026-12-22",
+      "article_id": "5c407df6ad55",
+      "title": "농식품부 이상기상 대응 TF 첫 조치, 제주 우박 피해 감귤 농가 지원",
+      "report_date": "2026-12-22",
+      "section": "policy",
+      "surface": "briefing_card",
+      "target_domain": "www.jejunews.com",
+      "clicks": 1,
+      "users": 1,
+      "archive_url": "",
+      "source_url": ""
+    },
+    {
+      "date": "2026-12-22",
+      "article_id": "a78b00deb18c",
+      "title": "토마토바이러스 방제 완료 고작 20%…\"먼저 신고한 농가 만 손해\"",
+      "report_date": "2026-12-22",
+      "section": "pest",
+      "surface": "briefing_card",
+      "target_domain": "www.agrinet.co.kr",
+      "clicks": 1,
+      "users": 1,
+      "archive_url": "",
+      "source_url": ""
+    },
+    {
+      "date": "2026-12-22",
+      "article_id": "a78b00deb18c",
+      "title": "토마토바이러스 방제 완료 고작 20%…\"먼저 신고한 농가 만 손해\"",
+      "report_date": "2026-12-22",
+      "section": "pest",
+      "surface": "briefing_open",
+      "target_domain": "www.agrinet.co.kr",
+      "clicks": 1,
+      "users": 1,
+      "archive_url": "",
+      "source_url": ""
+    },
+    {
+      "date": "2026-12-22",
+      "article_id": "e7a99cad6a1e",
+      "title": "잦은 비에 시설과채류 병충해 우려…칠곡군, 방제약제 지원",
+      "report_date": "2026-12-22",
+      "section": "pest",
+      "surface": "briefing_card",
+      "target_domain": "www.nongmin.com",
+      "clicks": 1,
+      "users": 1,
+      "archive_url": "",
+      "source_url": ""
+    },
+    {
+      "date": "2026-12-22",
+      "article_id": "f00e6b303da8",
+      "title": "청주 시설오이 농가 찾은 원예원장…겨울 습해·병해충 점검",
+      "report_date": "2026-12-22",
+      "section": "pest",
+      "surface": "briefing_card",
+      "target_domain": "www.dailian.co.kr",
+      "clicks": 1,
+      "users": 1,
+      "archive_url": "",
+      "source_url": ""
     }
   ]
 }
