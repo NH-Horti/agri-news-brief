@@ -54483,6 +54483,79 @@ def _editorial_result_without_excised(
     return carried
 
 
+def _log_repair_outcome(
+    attempt_record: JsonDict,
+    attempt: int,
+    proposed_cards: dict[str, list[JsonDict]],
+    previous_sections: dict[str, list["Article"]],
+    applied_sections: dict[str, list["Article"]],
+    result: JsonDict,
+) -> None:
+    """교체안 적용 뒤의 점수·지적과, 모델이 고르지 않았는데 지면에 들어온 카드를 남긴다.
+
+    2026-12-22 replay(12/18·12/21)에서 교체안 적용 판이 절제만 한 판보다 10점 넘게 낮았는데,
+    그 판은 복원되면서 버려져 무엇이 점수를 깎았는지(모델 선택인지 마무리 체인의 재충원인지) 알 수 없었다.
+    """
+    proposed_keys = {
+        key for cards in proposed_cards.values() for card in cards for key in (card.get("keys") or set())
+    }
+    previous_keys = {
+        key
+        for articles in previous_sections.values()
+        for article in articles or []
+        for key in _repair_article_link_keys(article)
+    }
+    outside: list[JsonDict] = []
+    for section in _section_keys():
+        for article in applied_sections.get(section, []) or []:
+            keys = _repair_article_link_keys(article)
+            if keys & proposed_keys:
+                continue
+            outside.append(
+                {
+                    "section": section,
+                    "title": str(article.title or "")[:120],
+                    "origin": "previous_page" if keys & previous_keys else "refill",
+                }
+            )
+    editorial = result.get("editorial", {}) if isinstance(result, dict) else {}
+    issues = editorial.get("issues", []) if isinstance(editorial, dict) else []
+    hard = [
+        {
+            "type": str(issue.get("type") or issue.get("issue_type") or ""),
+            "severity": str(issue.get("severity") or ""),
+            "section": str(issue.get("section") or ""),
+            "title": str(issue.get("title") or "")[:120],
+        }
+        for issue in (issues if isinstance(issues, list) else [])
+        if isinstance(issue, dict) and str(issue.get("severity") or "").lower() in {"blocking", "critical", "major", "high"}
+    ]
+    attempt_record["outcome"] = {
+        "overall_score": result.get("overall_score") if isinstance(result, dict) else None,
+        "editorial_score": editorial.get("score") if isinstance(editorial, dict) else None,
+        "hard_issues": hard,
+        "cards_outside_proposal": outside,
+    }
+    log.info(
+        "[QUALITY GATE] repair %d re-evaluated: overall=%s editorial=%s hard_issues=%d outside_proposal=%d",
+        attempt,
+        attempt_record["outcome"]["overall_score"],
+        attempt_record["outcome"]["editorial_score"],
+        len(hard),
+        len(outside),
+    )
+    for issue in hard:
+        log.info(
+            "[QUALITY GATE] repair %d hard issue: section=%s %s/%s title=%s",
+            attempt, issue["section"], issue["type"], issue["severity"], issue["title"][:80],
+        )
+    for card in outside:
+        log.info(
+            "[QUALITY GATE] repair %d card outside proposal: section=%s origin=%s title=%s",
+            attempt, card["section"], card["origin"], card["title"][:80],
+        )
+
+
 def _prepublish_gate_state_rank(result: JsonDict, *, allow_sla_fallback: bool = True) -> tuple[int, float]:
     """게이트 상태의 우열(작을수록 좋음): (발행 등급, -헤드라인 점수).
 
@@ -55264,6 +55337,7 @@ def _run_prepublish_quality_gate(
                 current_sections, current_html, result = pre_repair_state
                 applied_repair_count -= 1
                 break
+        _log_repair_outcome(repair_attempts[-1], attempt, proposed_cards, pre_repair_state[0], current_sections, result)
         _remember_state(f"repair_{attempt}")
 
     # LLM 교체안이 새 hard issue를 남겼거나 예산 때문에 손대지 못했다면 한 번 더 잘라낸다.
@@ -55275,6 +55349,14 @@ def _run_prepublish_quality_gate(
     final_verified = isinstance(result.get("editorial"), dict) and result["editorial"].get("status") == "success"
     if best_state and (final_rank[0] > best_state["rank"][0] or (final_verified and final_rank > tuple(best_state["rank"]))):
         restored_from = str(best_state["label"])
+        _discarded_editorial = result.get("editorial", {}) if isinstance(result, dict) else {}
+        for _issue in (_discarded_editorial.get("issues", []) if isinstance(_discarded_editorial, dict) else []) or []:
+            if isinstance(_issue, dict) and str(_issue.get("severity") or "").lower() in {"blocking", "critical", "major", "high"}:
+                log.info(
+                    "[QUALITY GATE] discarded final state hard issue: section=%s %s/%s title=%s",
+                    _issue.get("section"), _issue.get("type") or _issue.get("issue_type"), _issue.get("severity"),
+                    str(_issue.get("title") or "")[:80],
+                )
         log.warning(
             "[QUALITY GATE] final state %s is worse than %s %s; publishing the better earlier state",
             list(final_rank), restored_from, best_state["rank"],
