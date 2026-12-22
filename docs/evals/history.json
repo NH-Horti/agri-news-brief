@@ -1,6 +1,51 @@
 {
   "reports": [
     {
+      "report_date": "2026-12-23",
+      "generated_at_kst": "2026-12-23T06:19:18+09:00",
+      "overall_score": 91.32,
+      "operational_score": 95.32,
+      "reader_quality_score": 93.82,
+      "reader_quality_gate_status": "clear",
+      "reader_quality_gate_reasons": [],
+      "editorial_score": 77.0,
+      "editorial_model_reported_score": 78.0,
+      "editorial_score_method": "weighted_components_v1",
+      "editorial_quality_tier": "needs_major_iteration",
+      "editorial_acceptance_passed": false,
+      "editorial_status": "needs_major_iteration",
+      "quality_gate_status": "needs_major_iteration",
+      "quality_gate_reason": "editorial_major_issue",
+      "status": "warn",
+      "section_alignment": 97.19,
+      "core_quality": 99.24,
+      "commodity_board_quality": 88.0,
+      "briefing_total": 20,
+      "commodity_total": 30,
+      "commodity_active_today_total": 16,
+      "commodity_active_today_unlinked_total": 6,
+      "commodity_managed_unlinked_total": 23,
+      "summary_presence_rate": 1.0,
+      "within_72h_rate": 1.0,
+      "briefing_title_unique_rate": 1.0,
+      "low_tier_source_rate": 0.25,
+      "low_tier_source_excess_count": 1,
+      "content_false_positive_rate": 0.0,
+      "reader_hard_issue_count": 0,
+      "reader_quality_penalty": 1.5,
+      "editorial_quality_penalty": 0.0,
+      "commodity_primary_false_link_rate": 0.0,
+      "commodity_pool_false_link_rate": 0.0,
+      "policy_wrong_section_rate": 0.0,
+      "promotional_filler_rate": 0.0,
+      "promotional_core_rate": 0.0,
+      "pest_theme_duplicate_rate": 0.0,
+      "guardrail_driver_tags": [
+        "low_tier_source_concentration",
+        "commodity_board"
+      ]
+    },
+    {
       "report_date": "2026-12-22",
       "generated_at_kst": "2026-12-22T17:18:04+09:00",
       "overall_score": 96.61,
@@ -6634,18 +6679,7 @@
       "summary_presence_rate": 1.0,
       "within_72h_rate": 1.0,
       "briefing_title_unique_rate": 1.0
-    },
-    {
-      "report_date": "2026-04-02",
-      "generated_at_kst": "2026-04-11T22:57:55+09:00",
-      "overall_score": 97.23,
-      "status": "pass",
-      "briefing_total": 17,
-      "commodity_total": 38,
-      "summary_presence_rate": 1.0,
-      "within_72h_rate": 1.0,
-      "briefing_title_unique_rate": 1.0
     }
   ],
-  "updated_at_kst": "2026-12-22T17:26:53+09:00"
+  "updated_at_kst": "2026-12-23T06:19:18+09:00"
 }
