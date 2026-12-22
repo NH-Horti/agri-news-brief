@@ -1,14 +1,14 @@
 {
   "report_date": "2026-12-22",
-  "generated_at_kst": "2026-12-22T09:47:47+09:00",
+  "generated_at_kst": "2026-12-22T09:59:38+09:00",
   "status": "warn",
-  "overall_score": 94.16,
-  "operational_score": 96.52,
-  "reader_quality_score": 96.16,
+  "overall_score": 94.62,
+  "operational_score": 97.41,
+  "reader_quality_score": 97.05,
   "reader_quality_gate": {
     "status": "clear",
-    "headline_score": 96.16,
-    "operational_score": 96.52,
+    "headline_score": 97.05,
+    "operational_score": 97.41,
     "penalty": 0.36,
     "cap": 100.0,
     "reasons": []
@@ -20,10 +20,10 @@
     "summary_quality": 100.0,
     "freshness": 100.0,
     "retrieval_support": 85.0,
-    "section_alignment": 98.64,
-    "core_quality": 81.15,
-    "commodity_board_quality": 88.0,
-    "reader_quality": 96.16
+    "section_alignment": 100.0,
+    "core_quality": 90.58,
+    "commodity_board_quality": 89.4,
+    "reader_quality": 97.05
   },
   "counts": {
     "briefing_total": 20,
@@ -40,15 +40,15 @@
       "pest": 5
     },
     "core_by_section": {
-      "supply": 3,
-      "policy": 3,
+      "supply": 2,
+      "policy": 2,
       "dist": 2,
       "pest": 2
     },
     "commodity_by_section": {
       "supply": 17,
-      "policy": 7,
-      "dist": 2,
+      "policy": 6,
+      "dist": 3,
       "pest": 5
     },
     "raw_by_section": {
@@ -83,8 +83,8 @@
     },
     "low_tier_source_total": 2,
     "low_tier_source_by_section": {
-      "supply": 1,
-      "policy": 0,
+      "supply": 0,
+      "policy": 1,
       "dist": 1,
       "pest": 0
     },
@@ -97,11 +97,11 @@
   },
   "metrics": {
     "briefing_title_unique_rate": 1.0,
-    "briefing_domain_diversity_rate": 0.7,
+    "briefing_domain_diversity_rate": 0.85,
     "low_tier_source_rate": 0.1,
     "low_tier_source_excess_count": 0,
     "source_quality_penalty": 0.0,
-    "surface_reuse_penalty": 0.0196,
+    "surface_reuse_penalty": 0.0,
     "summary_presence_rate": 1.0,
     "summary_length_ok_rate": 1.0,
     "summary_numeric_rate": 0.95,
@@ -113,8 +113,8 @@
     "freshness_window_mode": "regular",
     "freshness_gap_offset_hours": 0.0,
     "seed_coverage_score": 0.5,
-    "section_alignment_fit_avg": 3.815,
-    "section_alignment_low_fit_rate": 0.1,
+    "section_alignment_fit_avg": 4.0335,
+    "section_alignment_low_fit_rate": 0.05,
     "section_alignment_cross_gap_rate": 0.0,
     "section_alignment_weak_stage_rate": 0.05,
     "content_false_positive_rate": 0.0,
@@ -142,10 +142,10 @@
     "preferred_slot_gap_rate": 0.0,
     "preferred_slot_gap_total": 0,
     "preferred_slot_penalty": 0.0,
-    "core_fit_avg": 4.556,
-    "core_rank_percentile_avg": 0.8811,
-    "core_stage_core_rate": 0.2,
-    "weak_core_rate": 0.1,
+    "core_fit_avg": 4.9025,
+    "core_rank_percentile_avg": 0.8206,
+    "core_stage_core_rate": 1.0,
+    "weak_core_rate": 0.125,
     "commodity_primary_item_focus_rate": 1.0,
     "commodity_primary_issue_signal_rate": 1.0,
     "commodity_primary_weak_rate": 0.0,
@@ -167,8 +167,8 @@
     "commodity_primary_false_link_rate": 0.0,
     "commodity_pool_count": 3,
     "commodity_pool_false_link_rate": 0.0,
-    "commodity_primary_dominant_section_rate": 0.8182,
-    "commodity_primary_section_balance_score": 0.0
+    "commodity_primary_dominant_section_rate": 0.7273,
+    "commodity_primary_section_balance_score": 0.1169
   },
   "section_scores": {
     "briefing_fill": {
@@ -191,7 +191,7 @@
     },
     "seed_coverage": {},
     "section_alignment": {
-      "supply": 0.8364,
+      "supply": 1.0,
       "policy": 0.8364,
       "dist": 1.0,
       "pest": 1.0
@@ -215,18 +215,13 @@
       "age_hours": 23.0
     },
     {
-      "title": "겨울장마 피해 본 ‘제주 노지감귤’…농업재해 인정",
-      "section": "policy",
-      "age_hours": 21.1
-    },
-    {
-      "title": "월동무 제값받기 안간힘…제주시, 비규격·톤백 출하 집중단속",
+      "title": "채소 가격은 괜찮았는데…잦은 겨울비에 상추·애 호박 가격 '껑충'",
       "section": "supply",
-      "age_hours": 20.4
+      "age_hours": 22.1
     },
     {
       "title": "농식품부 이상기상 대응 TF 첫 조치, 제주 우박 피해 감귤농가 지원",
-      "section": "pest",
+      "section": "policy",
       "age_hours": 19.7
     },
     {
@@ -243,6 +238,11 @@
       "title": "정부, 공주 밤 농가 찾아 CPTPP 관련 의견 청취",
       "section": "policy",
       "age_hours": 19.0
+    },
+    {
+      "title": "경남 거창농협, 겨울철 이상기후 대비 딸기재배 농가 약제 지원",
+      "section": "pest",
+      "age_hours": 18.9
     }
   ],
   "content_false_positive_samples": [],
@@ -319,16 +319,16 @@
   ],
   "adaptive_evaluation": {
     "full_editorial_eval": true,
-    "reason": "repair_attempt_1",
+    "reason": "hard_issue_excision_2",
     "stable_days_required": 20
   },
   "editorial": {
     "status": "success",
     "rubric_version": 3,
     "model": "claude-opus-5-5",
-    "generated_at_kst": "2026-12-22T09:47:59+09:00",
-    "score": 80.4,
-    "model_reported_score": 80.5,
+    "generated_at_kst": "2026-12-22T09:59:55+09:00",
+    "score": 77.3,
+    "model_reported_score": 78.5,
     "score_method": "weighted_components_v1",
     "component_weights": {
       "article_selection": 0.25,
@@ -338,91 +338,100 @@
       "missed_opportunity": 0.15,
       "noise_control": 0.1
     },
-    "quality_tier": "needs_iteration",
+    "quality_tier": "needs_major_iteration",
     "target_score": 82.0,
     "excellent_score": 92.0,
     "stretch_score": 95.0,
-    "target_status": "needs_iteration",
+    "target_status": "needs_major_iteration",
     "scores": {
-      "article_selection": 80.0,
+      "article_selection": 76.0,
       "section_fit": 80.0,
-      "core_pick_quality": 76.0,
-      "summary_usefulness": 86.0,
-      "missed_opportunity": 82.0,
-      "noise_control": 80.0
+      "core_pick_quality": 78.0,
+      "summary_usefulness": 80.0,
+      "missed_opportunity": 70.0,
+      "noise_control": 82.0
     },
-    "summary": "All four sections are full, but the Jeju hail story is spread across three cards in policy and pest. Supply leads with a local Jeju enforcement item while the national 수급조절위원회 package sits third. Supply and dist carry weak tails: a provincial award and an NH support grant.",
+    "summary": "All four sections are filled to 5 cards, but the brief misses the day's key national supply story: the 7th 수급조절위원회 decided on extra cabbage stockpiling, winter radish reserves, and early garlic imports. Several tails are weak. Policy carries a council-member speech and a mismatched editorial summary, supply includes a local minimum-price notice as core and a North Korea output item, and the Jeju hail story is split across policy and pest.",
     "issues": [
       {
-        "type": "weak_core",
-        "severity": "moderate",
-        "section": "supply",
-        "title": "월동무 제값받기 안간힘…제주시, 비규격·톤백 출하 집중단속",
-        "reason": "This is local enforcement. The national 배추·무·마늘 수급대책 should lead the section.",
-        "suggested_action": "Demote this card from core and move 정부 겨울철 배추·무·마늘 수급 안정 to position 1."
-      },
-      {
-        "type": "duplicate_theme",
+        "type": "missed_candidate",
         "severity": "major",
-        "section": "policy",
-        "title": "서귀포 우박 피해 5740㏊…제주도, 긴급 지원 가동",
-        "reason": "It repeats the 63억/875억 Jeju hail support package already carried by the pest core card.",
-        "suggested_action": "Keep the hail package in one section and replace this card with a distinct policy story."
-      },
-      {
-        "type": "duplicate_theme",
-        "severity": "moderate",
-        "section": "pest",
-        "title": "농식품부 이상기상 대응 TF 첫 조치, 제주 우박 피해 감귤농가 지원",
-        "reason": "This is the third Jeju hail card. The TF itself is policy-natured.",
-        "suggested_action": "Move it to policy as the national TF story, replacing the duplicate hail card."
-      },
-      {
-        "type": "promotional_filler",
-        "severity": "moderate",
         "section": "supply",
-        "title": "포항시, 7개 농협 손잡고 농산물 판로 넓혔다…경북도 시책평가 우수상",
-        "reason": "A local award with no supply signal. It also sits in the wrong section, since it is distribution content.",
-        "suggested_action": "Drop it, or replace it with a 충북 62억 supply detail story or a stronger supply item."
-      },
-      {
-        "type": "promotional_filler",
-        "severity": "minor",
-        "section": "dist",
-        "title": "인제농협, 공선출하회 육성자금 3000만원 지원",
-        "reason": "A small local grant of weak value as a dist tail.",
-        "suggested_action": "Replace it with 옥천 로컬푸드 가격결정권, a sales-channel story."
+        "title": "정부, 겨울철 배추·무·마늘 수급안정 나서",
+        "reason": "This national 수급조절위원회 decision covers cabbage stockpiling, radish reserves, and early garlic imports, and it appears in the raw pools but was not selected.",
+        "suggested_action": "Add it as a supply core and replace the 양구군 or 북한 card."
       },
       {
         "type": "weak_core",
+        "severity": "moderate",
+        "section": "supply",
+        "title": "농산물 가격 하락에도 농가 소득 지킨다…양구군 최저가격 확정",
+        "reason": "A county-level minimum-price program is too local to carry a core slot.",
+        "suggested_action": "Demote from core and promote the national 수급조절위 story to core."
+      },
+      {
+        "type": "bad_summary",
+        "severity": "moderate",
+        "section": "policy",
+        "title": "[사설]국산 콩·잡곡 판로 대책 시급하다",
+        "reason": "The summary talks about cabbage and persimmon emergency supply measures, which does not match the headline's beans and grains topic. The piece is also a low-tier editorial.",
+        "suggested_action": "Replace it with the 노지감귤 농업재해 인정 story."
+      },
+      {
+        "type": "noise",
+        "severity": "moderate",
+        "section": "policy",
+        "title": "하원호·이영자 밀양시의원 '농정 혁신, 피해 대책' 촉구",
+        "reason": "A local council member's speech has low policy value for national readers.",
+        "suggested_action": "Swap it for a national policy item."
+      },
+      {
+        "type": "duplicate_theme",
+        "severity": "minor",
+        "section": "pest",
+        "title": "제주도, 우박 피해 농가 경영안정 특별 지원대책 추진",
+        "reason": "The Jeju hail support story overlaps with the policy TF card that also covers hail support for citrus farmers.",
+        "suggested_action": "Keep one framing or differentiate the angle, e.g. use the 2차피해 병해 story in pest."
+      },
+      {
+        "type": "missed_candidate",
+        "severity": "moderate",
+        "section": "policy",
+        "title": "겨울장마 피해 본 ‘제주 노지감귤’…농업재해 인정",
+        "reason": "An official disaster designation with an active damage-reporting deadline is not used anywhere in the brief.",
+        "suggested_action": "Add it to policy in place of a weak tail."
+      },
+      {
+        "type": "promotional_filler",
         "severity": "minor",
         "section": "dist",
-        "title": "대전중앙청과, 전국 도매시장 법인 평가 1위",
-        "reason": "An award story. The 유통비용률 survey is the stronger lead.",
-        "suggested_action": "Demote this card from core and lead the section with the 유통비용률 story."
+        "title": "산지 직매입· 온라인도매시장 으로 유통 혁신…더자인 최상욱 대표, 농식...",
+        "reason": "An award story about a single company is promotional and adds little operational information.",
+        "suggested_action": "Replace it with the 영천/포항 산지유통 시책평가 story or the 옥천 로컬푸드 story."
       },
       {
         "type": "other",
         "severity": "minor",
-        "section": "policy",
-        "title": "하원호·이영자 밀양시의원 '농정 혁신, 피해 대책' 촉구",
-        "reason": "A local council speech of low national relevance.",
-        "suggested_action": "Replace it with the hail-package criticism piece (한겨레) or the TF story."
+        "section": "supply",
+        "title": "북한 식량작물 올해 생산량 485만8000t…8~9월 가뭄에 4만 2000t 줄어",
+        "reason": "North Korean grain output has low relevance for horticulture readers.",
+        "suggested_action": "Use the slot for a domestic supply item instead."
       }
     ],
     "section_notes": {
-      "supply": "The national 수급대책 should be the top core, ahead of the Jeju enforcement item. The 포항 award is filler.",
-      "policy": "The 가격안정제 and 감귤 재해 인정 cards are good. The hail card duplicates pest, and the 밀양 council item is weak.",
-      "dist": "The 유통비용률 and 논산 export cards are solid. The award and grant items are weak tails.",
-      "pest": "Weather damage fits the section. Cut the hail triple-coverage; the 시설오이 and 칠곡 disease items are reasonable."
+      "supply": "The 충북 62억 core is good. However, it misses the national 수급조절위 decision, and the 양구 core and North Korea card are weak.",
+      "policy": "The 가격안정제 core and the TF card are solid. The tails (밀양 council speech, mismatched editorial) are weak, and the 감귤 disaster designation is missed.",
+      "dist": "Reasonable overall: the 유통비용률 and 도매시장 평가 cores are fine, and the 논산 export is concrete. The 더자인 award is promotional, and the 인제농협 card is minor.",
+      "pest": "Good use of the 토마토바이러스 and grey mould (잿빛곰팡이) items. The hail core overlaps with policy, and the 칠곡/거창 cards are similar local supply-support items."
     },
     "improvement_suggestions": [
-      "Dedupe the Jeju hail package across sections.",
-      "Prioritize national MAFRA measures as core over local enforcement.",
-      "Prefer operational dist stories over awards.",
-      "Move the national TF story to policy."
+      "Prioritize national 수급조절위원회 decisions in supply even when they originate in other section pools.",
+      "Block council speeches and mismatched editorials from policy tails.",
+      "Verify that each summary matches its headline topic.",
+      "Avoid running the same Jeju hail story across policy and pest.",
+      "Consider promoting the 토마토바이러스 escalation story in pest to core."
     ],
-    "raw_response_excerpt": "{\"score\":80.5,\"scores\":{\"article_selection\":80,\"section_fit\":80,\"core_pick_quality\":76,\"summary_usefulness\":86,\"missed_opportunity\":82,\"noise_control\":80},\"summary\":\"All four sections are full, but the Jeju hail story is spread across three cards in policy and pest. Supply leads with a local Jeju enforcement item while the national 수급조절위원회 package sits third. Supply and dist carry weak tails: a provincial award and an NH support grant.\",\"issues\":[{\"type\":\"weak_core\",\"severity\":\"moderate\",\"section\":\"supply\",\"title\":\"월동무 제값받기 안간힘…제주시, 비규격·톤백 출하 집중단속\",\"reason\":\"This is local enforcement. The national 배추·무·마늘 수급대책 should lead the section.\",\"suggested_action\":\"Demote this card from core and move 정부 겨울철 배추·무·마늘 수급 안정 to position 1.\"},{\"type\":\"duplicate_theme\",\"severity\":\"major\",\"section\":\"policy\",\"title\":\"서귀포 우박 피해 5740㏊…제주도, 긴급 지원 가동\",\"reason\":\"It repeats the 63억/875억 Jeju hail support package already carried by the pest core card.\",\"suggested_action\":\"Keep the hail package in one section and replace this card with a distinct policy story.\"},{\"type\":\"duplicate_theme\",\"severity\":\"moderate\",\"section\":\"pest\",\"title\":\"농식품부 이상기상 대응 TF 첫 조치, 제주 우박 피해 감귤농가 지원\",\"reason\":\"This is the third Jeju...",
+    "raw_response_excerpt": "{\"score\":78.5,\"scores\":{\"article_selection\":76,\"section_fit\":80,\"core_pick_quality\":78,\"summary_usefulness\":80,\"missed_opportunity\":70,\"noise_control\":82},\"summary\":\"All four sections are filled to 5 cards, but the brief misses the day's key national supply story: the 7th 수급조절위원회 decided on extra cabbage stockpiling, winter radish reserves, and early garlic imports. Several tails are weak. Policy carries a council-member speech and a mismatched editorial summary, supply includes a local minimum-price notice as core and a North Korea output item, and the Jeju hail story is split across policy and pest.\",\"issues\":[{\"type\":\"missed_candidate\",\"severity\":\"major\",\"section\":\"supply\",\"title\":\"정부, 겨울철 배추·무·마늘 수급안정 나서\",\"reason\":\"This national 수급조절위원회 decision covers cabbage stockpiling, radish reserves, and early garlic imports, and it appears in the raw pools but was not selected.\",\"suggested_action\":\"Add it as a supply core and replace the 양구군 or 북한 card.\"},{\"type\":\"weak_core\",\"severity\":\"moderate\",\"section\":\"supply\",\"title\":\"농산물 가격 하락에도 농가 소득 지킨다…양구군 최저가격 확정\",\"reason\":\"A county-level minimum-price program is too local to carry a core slot.\",\"suggested_action\":\"Demote from core and promot...",
     "section_count_score": 100.0,
     "section_count_status": "target_met",
     "section_count_context": {
@@ -437,7 +446,7 @@
           "soft_fallback_count": 4,
           "minimum_fallback_count": 3,
           "count_floor": 3,
-          "core_count": 3,
+          "core_count": 2,
           "fill_ratio": 1.0,
           "score": 100.0
         },
@@ -449,7 +458,7 @@
           "soft_fallback_count": 4,
           "minimum_fallback_count": 3,
           "count_floor": 3,
-          "core_count": 3,
+          "core_count": 2,
           "fill_ratio": 1.0,
           "score": 100.0
         },
@@ -489,7 +498,7 @@
       "scoring_rule": "Each section should try to carry 5 briefing cards when raw candidates exist. 4 cards is a soft fallback below target, 3 cards is a minimum fallback, and broad fallback use caps editorial shadow below 95."
     },
     "acceptance_gate": {
-      "status": "needs_iteration",
+      "status": "needs_major_iteration",
       "passed": false,
       "target_score": 82.0,
       "excellent_score": 92.0,
@@ -503,7 +512,7 @@
         "no_blocking_issues": true,
         "no_major_issues": false,
         "critical_components_min": false,
-        "all_components_min": true,
+        "all_components_min": false,
         "operational_score_min": true,
         "section_count_score_min": true,
         "no_section_underfill": true,
@@ -513,29 +522,30 @@
         "editorial_score_min",
         "no_major_issues",
         "critical_components_min",
+        "all_components_min",
         "commodity_board_score_min"
       ]
     },
     "model_snapshot": "claude-opus-5-5",
     "usage": {
-      "input_tokens": 29666,
+      "input_tokens": 29595,
       "cached_input_tokens": 0,
       "cache_write_input_tokens": 0,
-      "output_tokens": 1329,
-      "total_tokens": 30995,
-      "estimated_cost_usd": 0.145244,
+      "output_tokens": 1654,
+      "total_tokens": 31249,
+      "estimated_cost_usd": 0.15146,
       "pricing_basis": "claude-list-price-2026-11"
     }
   },
-  "editorial_score": 80.4,
+  "editorial_score": 77.3,
   "editorial_improvement_plan": {
     "mode": "shadow_replay_loop",
     "proposal_only": true,
     "target_score": 82.0,
-    "current_editorial_score": 80.4,
-    "model_reported_score": 80.5,
-    "quality_tier": "needs_iteration",
-    "target_status": "needs_iteration",
+    "current_editorial_score": 77.3,
+    "model_reported_score": 78.5,
+    "quality_tier": "needs_major_iteration",
+    "target_status": "needs_major_iteration",
     "iteration_budget": 3,
     "promotion_gates": {
       "editorial_score_min": 82.0,
@@ -560,7 +570,7 @@
           "soft_fallback_count": 4,
           "minimum_fallback_count": 3,
           "count_floor": 3,
-          "core_count": 3,
+          "core_count": 2,
           "fill_ratio": 1.0,
           "score": 100.0
         },
@@ -572,7 +582,7 @@
           "soft_fallback_count": 4,
           "minimum_fallback_count": 3,
           "count_floor": 3,
-          "core_count": 3,
+          "core_count": 2,
           "fill_ratio": 1.0,
           "score": 100.0
         },
@@ -613,8 +623,10 @@
     },
     "guardrail_focus": [
       "core_quality",
+      "missed_opportunity",
       "article_selection",
-      "noise_control"
+      "noise_control",
+      "summary_usefulness"
     ],
     "recommended_actions": [
       {
@@ -622,6 +634,12 @@
         "target": "core_fit_min",
         "direction": "tighten",
         "reason": "Core cards should not be filled by merely available articles."
+      },
+      {
+        "kind": "candidate_recall",
+        "target": "raw_candidate_pool",
+        "direction": "expand_or_rerank",
+        "reason": "The raw pool contained stronger alternatives than selected cards."
       },
       {
         "kind": "story_dedupe",
@@ -634,6 +652,12 @@
         "target": "semantic_false_positive_gate",
         "direction": "tighten",
         "reason": "Selected cards included low editorial-value noise."
+      },
+      {
+        "kind": "summary_prompt",
+        "target": "latest-feedback.txt",
+        "direction": "add_editorial_feedback",
+        "reason": "Summaries should explain impact and decision value, not just restate titles."
       }
     ],
     "current_selection_guardrails": {
@@ -677,20 +701,21 @@
     "notes": "Use this as the replay loop contract: iterate guardrails and ranking changes, then promote only when editorial, operational, preferred section-count, and commodity-board gates all pass."
   },
   "quality_gate": {
-    "status": "needs_iteration",
+    "status": "needs_major_iteration",
     "target_score": 82.0,
-    "operational_score": 96.52,
-    "reader_quality_score": 96.16,
-    "editorial_score": 80.4,
-    "headline_score": 94.16,
+    "operational_score": 97.41,
+    "reader_quality_score": 97.05,
+    "editorial_score": 77.3,
+    "headline_score": 94.62,
     "reason": "editorial_major_issue",
-    "bounded_penalty": 2.0,
+    "bounded_penalty": 2.43,
     "blocking_issue_count": 0,
     "major_issue_count": 1,
     "acceptance_failure_reasons": [
       "editorial_score_min",
       "no_major_issues",
       "critical_components_min",
+      "all_components_min",
       "commodity_board_score_min"
     ]
   },
@@ -715,17 +740,17 @@
       {
         "attempt": 1,
         "status": "success",
-        "reason": "The required national supply-control committee story (cabbage stockpiling, winter radish reserves, early garlic imports) is now supply core, replacing the Yanggu card. The Milyang council remarks and the excluded TF card are out of policy. The citrus disaster designation and the Jeju hail special-disaster request take their place, and the 대전중앙청과 wholesale-market card moved to policy to fill the thin pool. The mismatched editorial was dropped. In dist, the Inje grant is gone and Yeongcheon APC smartization and the Nonsan strawberry export lead. In pest, the excluded Geochang subsidy is out, and the Jeju hail-aftermath disease-spread story is core alongside hail-damage aid. The tomato-virus card could not be kept because it is not in the raw pool. Known compromises from thin pools: the two...",
+        "reason": "Supply: the national 수급조절위 decision is added as a required core next to 충북 62억 and the 월동무 enforcement story. The 양구 and North Korea cards are dropped. Policy: the 노지감귤 농업재해 designation is added. The 밀양 council speech and the mismatched editorial are removed. The hail story appears in policy only, via the 5740ha 긴급지원. Dist: the promotional 더자인 award is replaced with the 영천 and 포항 산지유통 evaluations. Pest: the excluded mt hail card is replaced with the Jeju 2차 병해 damage report. Three overlaps remain because the raw pools are thin: 포항 appears in both supply and dist, ccdailynews repeats the 충북 62억 story in dist, and newsam repeats the 오이 inspection story in pest. Tier 1 sources: three in total, at most one per section.",
         "usage": {
-          "input_tokens": 32238,
+          "input_tokens": 32796,
           "cached_input_tokens": 0,
           "cache_write_input_tokens": 0,
-          "output_tokens": 4062,
-          "total_tokens": 36300,
-          "estimated_cost_usd": 0.210192,
+          "output_tokens": 3530,
+          "total_tokens": 36326,
+          "estimated_cost_usd": 0.201784,
           "pricing_basis": "claude-list-price-2026-11"
         },
-        "model_verification_funded": false,
+        "model_verification_funded": true,
         "section_card_targets": {
           "supply": 5,
           "policy": 5,
@@ -749,9 +774,6 @@
           }
         ],
         "invalidated_summary_cache_entries": 0,
-        "post_finalize_top_up": {
-          "policy": 1
-        },
         "applied_repair": 1
       }
     ],
@@ -765,7 +787,7 @@
             "link": "https://daejonilbo.com/news/articleView.html?idxno=2322067",
             "issue_type": "duplicate_story",
             "severity": "major",
-            "reason": "This is the same story as supply card 1, the Chungbuk 62억 plan."
+            "reason": "Same story as supply core card #1."
           },
           {
             "section": "pest",
@@ -773,22 +795,22 @@
             "link": "https://jemin.com/news/articleView.html?idxno=853998",
             "issue_type": "duplicate_story",
             "severity": "major",
-            "reason": "The Jeju hail-support package is repeated in pest cards 16 and 20 and in policy card 8."
+            "reason": "Same Jeju hail package as pest #16 and policy #8."
           },
           {
             "section": "policy",
             "title": "우박 피해 농사 복귀, 제주도 특별대책 추진",
             "link": "https://jejudomin.co.kr/news/articleView.html?idxno=403594",
             "issue_type": "duplicate_story",
-            "severity": "moderate",
-            "reason": "This is the same hail package already carried in the pest section."
+            "severity": "major",
+            "reason": "Duplicates the hail support card in pest."
           }
         ],
         "summary_fixes": [],
         "status": "applied",
         "verification": "model_reevaluated",
-        "overall_after": 77.3,
-        "editorial_after": 77.3
+        "overall_after": 78.4,
+        "editorial_after": 78.4
       },
       {
         "attempt": 2,
@@ -799,14 +821,14 @@
             "link": "https://sentv.co.kr/article/view/sentv202612210019",
             "issue_type": "off_topic",
             "severity": "blocking",
-            "reason": "Generic farmer education, no pest/crop-risk content."
+            "reason": "This is a general farmer-education notice with no pest or crop-risk content."
           }
         ],
         "summary_fixes": [],
         "status": "applied",
         "verification": "model_reevaluated",
-        "overall_after": 94.04,
-        "editorial_after": 79.95
+        "overall_after": 94.62,
+        "editorial_after": 77.3
       }
     ],
     "hard_issue_excision_limit": 2,
@@ -815,32 +837,32 @@
         "label": "initial",
         "rank": [
           1,
-          -89.46
+          -88.25
         ]
       },
       {
         "label": "excision_1",
         "rank": [
           2,
-          -77.3
+          -78.4
         ]
       },
       {
         "label": "excision_2",
         "rank": [
           1,
-          -94.04
+          -94.62
         ]
       },
       {
         "label": "repair_1",
         "rank": [
           1,
-          -94.16
+          -94.1
         ]
       }
     ],
-    "restored_best_state": "",
+    "restored_best_state": "excision_2",
     "guaranteed_delivery": {},
     "deadline_kst": "06:50",
     "deadline_reached": true,
@@ -858,36 +880,14 @@
     "model": "claude-opus-5-5",
     "usage_events": [
       {
-        "stage": "summary",
-        "model": "claude-opus-5-5",
-        "input_tokens": 2084,
-        "cached_input_tokens": 0,
-        "cache_write_input_tokens": 0,
-        "output_tokens": 416,
-        "total_tokens": 2500,
-        "estimated_cost_usd": 0.016656,
-        "pricing_basis": "claude-list-price-2026-11"
-      },
-      {
         "stage": "editorial_eval",
         "model": "claude-opus-5-5",
         "input_tokens": 29583,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 1531,
-        "total_tokens": 31114,
-        "estimated_cost_usd": 0.148952,
-        "pricing_basis": "claude-list-price-2026-11"
-      },
-      {
-        "stage": "summary",
-        "model": "claude-opus-5-5",
-        "input_tokens": 1802,
-        "cached_input_tokens": 0,
-        "cache_write_input_tokens": 0,
-        "output_tokens": 480,
-        "total_tokens": 2282,
-        "estimated_cost_usd": 0.016808,
+        "output_tokens": 1362,
+        "total_tokens": 30945,
+        "estimated_cost_usd": 0.145572,
         "pricing_basis": "claude-list-price-2026-11"
       },
       {
@@ -896,20 +896,9 @@
         "input_tokens": 29597,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 1424,
-        "total_tokens": 31021,
-        "estimated_cost_usd": 0.146868,
-        "pricing_basis": "claude-list-price-2026-11"
-      },
-      {
-        "stage": "summary",
-        "model": "claude-opus-5-5",
-        "input_tokens": 1312,
-        "cached_input_tokens": 0,
-        "cache_write_input_tokens": 0,
-        "output_tokens": 174,
-        "total_tokens": 1486,
-        "estimated_cost_usd": 0.008728,
+        "output_tokens": 1417,
+        "total_tokens": 31014,
+        "estimated_cost_usd": 0.146728,
         "pricing_basis": "claude-list-price-2026-11"
       },
       {
@@ -918,50 +907,50 @@
         "input_tokens": 29595,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 1554,
-        "total_tokens": 31149,
-        "estimated_cost_usd": 0.14946,
+        "output_tokens": 1654,
+        "total_tokens": 31249,
+        "estimated_cost_usd": 0.15146,
         "pricing_basis": "claude-list-price-2026-11"
       },
       {
         "stage": "editorial_repair",
         "model": "claude-opus-5-5",
-        "input_tokens": 32238,
+        "input_tokens": 32796,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 4062,
-        "total_tokens": 36300,
-        "estimated_cost_usd": 0.210192,
+        "output_tokens": 3530,
+        "total_tokens": 36326,
+        "estimated_cost_usd": 0.201784,
         "pricing_basis": "claude-list-price-2026-11"
       },
       {
         "stage": "summary",
         "model": "claude-opus-5-5",
-        "input_tokens": 2707,
+        "input_tokens": 1324,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 775,
-        "total_tokens": 3482,
-        "estimated_cost_usd": 0.026328,
+        "output_tokens": 184,
+        "total_tokens": 1508,
+        "estimated_cost_usd": 0.008976,
         "pricing_basis": "claude-list-price-2026-11"
       },
       {
         "stage": "editorial_eval",
         "model": "claude-opus-5-5",
-        "input_tokens": 29666,
+        "input_tokens": 29678,
         "cached_input_tokens": 0,
         "cache_write_input_tokens": 0,
-        "output_tokens": 1329,
-        "total_tokens": 30995,
-        "estimated_cost_usd": 0.145244,
+        "output_tokens": 1410,
+        "total_tokens": 31088,
+        "estimated_cost_usd": 0.146912,
         "pricing_basis": "claude-list-price-2026-11"
       }
     ],
     "editorial_usage_calls": 5,
-    "editorial_usage_tokens": 160579,
+    "editorial_usage_tokens": 160622,
     "editorial_max_calls": 6,
-    "editorial_token_budget": 130000,
-    "editorial_budget_available": false,
-    "estimated_cost_usd": 0.869236
+    "editorial_token_budget": 250000,
+    "editorial_budget_available": true,
+    "estimated_cost_usd": 0.801432
   }
 }
