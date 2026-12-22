@@ -274,3 +274,56 @@ def same_candidate_story(left: CandidateStorySignature, right: CandidateStorySig
     if union and len(left[3] & right[3]) / len(union) >= _CANDIDATE_TITLE_JACCARD:
         return "similar_title"
     return ""
+
+
+# One local government's press release, rewritten by several outlets under different headlines.
+# The event fingerprint and the title rules miss these when each outlet picks its own angle
+# ("비규격 세척무 유통 지도·단속 추진" / "월동무 비규격품 유통 단속…최대 500만원 과태료"), but the
+# leads still carry a long stretch of the release text. Requiring the same "<지자체>," title subject
+# keeps unrelated stories that merely share a stock phrase apart.
+_RELEASE_SUBJECT_RE = re.compile(r"^\s*(?:[\[\(][^\]\)]*[\]\)]\s*)?([가-힣]{2,8}(?:시|군|구|도))\s*,")
+_RELEASE_BYLINE_RE = re.compile(
+    r"[\(\[][^)\]]{0,30}(?:=|기자|뉴스)[^)\]]{0,30}[\)\]]|[가-힣]{2,4}\s?기자\s?=?"
+)
+_RELEASE_LEAD_CHARS = 300
+_RELEASE_SHARED_PHRASE_MIN = 14
+
+
+def _release_subject(title: str) -> str:
+    match = _RELEASE_SUBJECT_RE.match(_normalize(title))
+    return match.group(1) if match else ""
+
+
+def _release_lead(description: str) -> str:
+    lead = _RELEASE_BYLINE_RE.sub(" ", _normalize(description)[:_RELEASE_LEAD_CHARS])
+    return re.sub(r"[^0-9a-z가-힣]", "", lead)
+
+
+def _longest_shared_run(left: str, right: str) -> int:
+    best = 0
+    previous = [0] * (len(right) + 1)
+    for char in left:
+        current = [0] * (len(right) + 1)
+        for index, other in enumerate(right, 1):
+            if char == other:
+                run = previous[index - 1] + 1
+                current[index] = run
+                if run > best:
+                    best = run
+        previous = current
+    return best
+
+
+def same_local_release_reason(title_a: str, description_a: str, title_b: str, description_b: str) -> str:
+    """Return "same_local_release" when two rows are rewrites of one local-government release."""
+    subject = _release_subject(title_a)
+    if not subject or subject != _release_subject(title_b):
+        return ""
+    lead_a = _release_lead(description_a)
+    lead_b = _release_lead(description_b)
+    if len(lead_a) < _RELEASE_SHARED_PHRASE_MIN or len(lead_b) < _RELEASE_SHARED_PHRASE_MIN:
+        return ""
+    if _longest_shared_run(lead_a, lead_b) >= _RELEASE_SHARED_PHRASE_MIN:
+        return "same_local_release"
+    return ""
+

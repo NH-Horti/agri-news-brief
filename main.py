@@ -111,7 +111,7 @@ from replay import (
     load_snapshot as _replay_load_snapshot,
 )
 from ux_patch import build_archive_ux_html
-from story_dedup import canonical_event_fingerprint, duplicate_event_reason
+from story_dedup import canonical_event_fingerprint, duplicate_event_reason, same_local_release_reason
 
 
 _ENV_KEY_RE = re.compile(r"^[A-Za-z_][A-Za-z0-9_]*$")
@@ -5277,6 +5277,15 @@ def _duplicate_story_pair_reason(a: "Article", b: "Article") -> str:
     lead_reason = _same_lead_text_reason(a, b)
     if lead_reason:
         return lead_reason
+    # 같은 지자체 보도자료를 매체마다 다른 각도의 제목으로 낸 경우(2026-12-22 제주시 월동무 단속 2장).
+    release_reason = same_local_release_reason(
+        getattr(a, "title", "") or "",
+        getattr(a, "description", "") or "",
+        getattr(b, "title", "") or "",
+        getattr(b, "description", "") or "",
+    )
+    if release_reason:
+        return release_reason
     contain_reason = _same_title_containment_reason(a, b)
     if contain_reason:
         return contain_reason
@@ -53530,6 +53539,7 @@ def _apply_model_editorial_repair(
         return None
     repaired: dict[str, list[Article]] = {}
     used: set[str] = set()
+    returning_story_cards: list[tuple[str, Article, str]] = []
     for section in _section_keys():
         candidate_index: dict[str, Article] = {}
         for article in raw_by_section.get(section, []) or []:
@@ -53577,6 +53587,10 @@ def _apply_model_editorial_repair(
             clone.selection_note = "prepublish_quality_gate"
             clone.is_core = bool(row.get("is_core"))
             reject_reason = _postbuild_article_reject_reason(clone, section)
+            if reject_reason == "editorial_issue_excised_duplicate":
+                # 이 사건의 다른 판이 적용 후 지면에 남는지는 모든 섹션을 본 뒤에야 알 수 있다.
+                returning_story_cards.append((section, clone, raw_link))
+                reject_reason = ""
             if reject_reason not in ("", "selection_feedback_low_fit", "selection_feedback_core_fit"):
                 log.warning(
                     "[QUALITY GATE] model repair rejected section=%s reason=%s title=%s",
@@ -53610,6 +53624,72 @@ def _apply_model_editorial_repair(
                     if seen_core > 3:
                         article.is_core = False
         repaired[section] = selected
+
+    def _page_after_repair() -> dict[str, list[Article]]:
+        page: dict[str, list[Article]] = {}
+        for page_section in _section_keys():
+            source = repaired.get(page_section)
+            if source is None and partial:
+                source = (current_by_section or {}).get(page_section) or []
+            page[page_section] = [a for a in (source or []) if isinstance(a, Article)]
+        return page
+
+    current_page_keys: set[str] = set()
+    for current_cards in (current_by_section or {}).values():
+        for article in current_cards or []:
+            if isinstance(article, Article):
+                current_page_keys.update(_repair_article_link_keys(article))
+
+    def _story_conflict() -> tuple[str, Article, str] | None:
+        """적용 후 지면에서 같은 사건이 두 장이 되는 교체 섹션과 그 카드.
+
+        검증기는 카드별 규칙만 봤기 때문에 한 제안 안에서 같은 보도자료의 다른 매체판 두 장이
+        통과했다(2026-12-22 supply 제주시 월동무 단속). 두 카드가 모두 현재 지면에 이미 있던
+        쌍은 이 제안이 만든 문제가 아니므로 건드리지 않는다.
+        """
+        page = _page_after_repair()
+        cards = [(page_section, article) for page_section in _section_keys() for article in page[page_section]]
+        for index, (section_a, article_a) in enumerate(cards):
+            keys_a = _repair_article_link_keys(article_a)
+            for section_b, article_b in cards[index + 1 :]:
+                keys_b = _repair_article_link_keys(article_b)
+                if (keys_a & current_page_keys) and (keys_b & current_page_keys):
+                    continue
+                reason = _duplicate_story_pair_reason(article_a, article_b)
+                if not reason:
+                    continue
+                # 새로 들어온 카드가 있는 교체 섹션을 되돌린다(둘 다 새 카드면 뒤쪽).
+                if section_b in repaired and not (keys_b & current_page_keys):
+                    return section_b, article_b, reason
+                if section_a in repaired and not (keys_a & current_page_keys):
+                    return section_a, article_a, reason
+        return None
+
+    while True:
+        conflict = _story_conflict()
+        if conflict is None:
+            break
+        conflict_section, conflict_card, conflict_reason = conflict
+        excised_story = any(
+            section == conflict_section and card is conflict_card for section, card, _link in returning_story_cards
+        )
+        reason_code = "editorial_issue_excised_duplicate" if excised_story else "duplicate_story_in_proposal"
+        log.warning(
+            "[QUALITY GATE] model repair rejected section=%s reason=%s (%s) title=%s",
+            conflict_section,
+            reason_code,
+            conflict_reason,
+            conflict_card.title[:100],
+        )
+        reject(
+            conflict_section,
+            reason_code,
+            link=conflict_card.canon_url or conflict_card.link,
+            title=conflict_card.title,
+        )
+        if not partial:
+            return None
+        del repaired[conflict_section]
 
     def _low_tier(articles: list[Article]) -> list[Article]:
         return [a for a in articles if press_tier(a.press or "", a.domain or "") <= 1]
@@ -53675,6 +53755,16 @@ def _apply_model_editorial_repair(
         del repaired[section]
     if partial and not repaired:
         return None
+    for section, card, _link in returning_story_cards:
+        if section in repaired and any(card is kept for kept in repaired[section]):
+            # 중복으로 잘라낸 사건의 다른 판이 지면의 유일한 판으로 돌아왔다. 이후 감사·재충원이
+            # 이 카드를 '잘라낸 사건'으로 다시 빼지 않게 한다.
+            _GATE_EXCISION_KEEP_LINK_KEYS.update(_repair_article_link_keys(card))
+            log.info(
+                "[QUALITY GATE] excised-duplicate story returns as the only copy: section=%s title=%s",
+                section,
+                card.title[:100],
+            )
     return repaired
 
 
@@ -53735,6 +53825,9 @@ def _repair_validation_error_excludes_candidate(error: JsonDict) -> bool:
     return reason not in {
         "low_tier_source_section_cap",
         "low_tier_source_total_cap",
+        # 카드 자체가 아니라 같은 사건의 다른 카드와의 조합이 문제다.
+        "duplicate_story_in_proposal",
+        "editorial_issue_excised_duplicate",
     }
 
 

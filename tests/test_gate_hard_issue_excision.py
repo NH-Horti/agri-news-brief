@@ -387,6 +387,112 @@ class FillerRuleTests(unittest.TestCase):
             "베트남 바이어 방문단, 샤인머스캣 20t 수출 계약 체결", "방문단은 산지에서 계약을 체결했다."))
 
 
+RADISH_A = ("제주시, 비규격 세척무 유통 지도·단속 추진",
+            "제주시는 2026년산 월동무의 본격적인 출하시기를 맞아 비규격품 유통을 차단하고 건전한 유통질서를 확립하기 위해 "
+            "내년 4월까지 세척 농산물 유통 지도·단속반을 운영한다고 22일 밝혔다.")
+RADISH_B = ("제주시, 월동무 비규격품 유통 단속…최대 500만원 과태료",
+            "제주시가 2026년산 월동무의 본격적인 출하시기를 맞아 비규격품 유통을 막기 위한 지도·단속에 나섭니다. "
+            "제주시가 건전한 농산물 유통질서 확립과 제주산 월동무의 품질 경쟁력 강화를 위해 내년 4월까지 단속반을 운영합니다.")
+
+
+class LocalReleaseDuplicateTests(unittest.TestCase):
+    def test_same_local_government_release_under_different_headlines(self):
+        a = _mk(RADISH_A[0], "supply", desc=RADISH_A[1], domain="a.example.com")
+        b = _mk(RADISH_B[0], "supply", desc=RADISH_B[1], domain="b.example.com")
+        self.assertEqual(main._duplicate_story_pair_reason(a, b), "same_local_release")
+
+    def test_same_subject_with_a_different_story_is_not_a_duplicate(self):
+        a = _mk(RADISH_A[0], "supply", desc=RADISH_A[1], domain="a.example.com")
+        b = _mk("제주시, 남원시와 노지감귤 7t 직거래", "supply",
+                desc="제주시는 전북 남원시 농협과 노지감귤 7t 직거래 행사를 열고 판촉 활동을 벌였다고 22일 밝혔다.",
+                domain="b.example.com")
+        self.assertEqual(main._duplicate_story_pair_reason(a, b), "")
+
+    def test_another_town_reusing_the_phrase_is_not_a_duplicate(self):
+        a = _mk(RADISH_A[0], "supply", desc=RADISH_A[1], domain="a.example.com")
+        b = _mk("서귀포시, 비규격 감귤 유통 단속", "supply", desc=RADISH_A[1], domain="b.example.com")
+        self.assertEqual(main.same_local_release_reason(a.title, a.description, b.title, b.description), "")
+
+
+class RepairStoryConflictTests(unittest.TestCase):
+    def setUp(self):
+        self._saved = (
+            list(main._GATE_EXCISED_ARTICLES),
+            set(main._GATE_EXCISED_LINK_KEYS),
+            set(main._GATE_EXCISION_KEEP_LINK_KEYS),
+        )
+
+    def tearDown(self):
+        main._GATE_EXCISED_ARTICLES[:] = self._saved[0]
+        main._GATE_EXCISED_LINK_KEYS.clear(); main._GATE_EXCISED_LINK_KEYS.update(self._saved[1])
+        main._GATE_EXCISION_KEEP_LINK_KEYS.clear(); main._GATE_EXCISION_KEEP_LINK_KEYS.update(self._saved[2])
+
+    def _proposal(self, by_section):
+        return {
+            "sections": {
+                section: [{"link": a.link, "is_core": i < 2} for i, a in enumerate(cards)]
+                for section, cards in by_section.items()
+            }
+        }
+
+    def _apply(self, current, raw, proposed):
+        errors = []
+        with patch.object(main, "press_tier", return_value=3):
+            repaired = main._apply_model_editorial_repair(
+                self._proposal(proposed), raw, validation_errors=errors, current_by_section=current
+            )
+        return repaired, errors
+
+    def test_proposal_with_two_versions_of_one_release_keeps_the_current_section(self):
+        current = _sections()
+        a = _mk(RADISH_A[0], "supply", desc=RADISH_A[1], domain="a.example.com")
+        b = _mk(RADISH_B[0], "supply", desc=RADISH_B[1], domain="b.example.com")
+        raw = {k: list(v) for k, v in current.items()}
+        raw["supply"] += [a, b]
+        proposed = dict(current)
+        proposed["supply"] = current["supply"][:3] + [a, b]
+
+        repaired, errors = self._apply(current, raw, proposed)
+
+        self.assertNotIn("supply", repaired or {})
+        self.assertIn(("supply", "duplicate_story_in_proposal"), [(e["section"], e["reason"]) for e in errors])
+
+    def _excise_duplicate(self, excised):
+        main._GATE_EXCISED_ARTICLES.append(excised)
+        main._GATE_EXCISED_LINK_KEYS.update(main._repair_article_link_keys(excised))
+
+    def test_excised_duplicate_story_may_return_once_no_copy_is_left(self):
+        # 2026-12-22: 충북 62억 기사의 한 판을 중복으로 잘라낸 뒤 교체안이 남은 판을 빼고 다른 판을
+        # 넣으려 했는데 검증기가 막아 사건이 지면에서 사라졌고 missed major 가 됐다.
+        current = _sections()
+        twin = _mk(RADISH_A[0], "supply", desc=RADISH_A[1], domain="a.example.com")
+        current["supply"][4] = twin
+        self._excise_duplicate(_mk(RADISH_B[0], "policy", desc=RADISH_B[1], domain="b.example.com"))
+        other = _mk("제주시, 비규격 월동무 유통 단속 강화", "supply", desc=RADISH_B[1], domain="c.example.com")
+        raw = {k: list(v) for k, v in current.items()}
+        raw["supply"].append(other)
+
+        repaired, errors = self._apply(current, raw, {"supply": current["supply"][:4] + [other]})
+
+        self.assertIn("supply", repaired or {}, errors)
+        self.assertEqual(repaired["supply"][-1].title, other.title)
+        self.assertEqual(main._postbuild_article_reject_reason(repaired["supply"][-1], "supply"), "")
+
+    def test_excised_duplicate_story_stays_out_while_a_copy_is_on_the_page(self):
+        current = _sections()
+        twin = _mk(RADISH_A[0], "policy", desc=RADISH_A[1], domain="a.example.com")
+        current["policy"][3] = twin
+        self._excise_duplicate(_mk(RADISH_B[0], "policy", desc=RADISH_B[1], domain="b.example.com"))
+        other = _mk("제주시, 비규격 월동무 유통 단속 강화", "supply", desc=RADISH_B[1], domain="c.example.com")
+        raw = {k: list(v) for k, v in current.items()}
+        raw["supply"].append(other)
+
+        repaired, errors = self._apply(current, raw, {"supply": current["supply"][:4] + [other]})
+
+        self.assertNotIn("supply", repaired or {})
+        self.assertIn(("supply", "editorial_issue_excised_duplicate"), [(e["section"], e["reason"]) for e in errors])
+
+
 if __name__ == "__main__":
     unittest.main()
 

@@ -11,7 +11,7 @@ import requests
 
 import llm_claude
 from editorial_rules import pest_candidate_priority
-from story_dedup import candidate_story_signature, same_candidate_story
+from story_dedup import candidate_story_signature, same_candidate_story, same_local_release_reason
 
 from report_eval import (
     BRIEFING_SURFACE,
@@ -768,12 +768,21 @@ def _distinct_story_rows(rows: list[dict[str, Any]], limit: int) -> list[dict[st
     kept: list[dict[str, Any]] = []
     signatures: list[Any] = []
     for row in rows:
-        signature = candidate_story_signature(
-            str(row.get("title") or ""),
-            str(row.get("description") or row.get("summary") or ""),
-        )
+        title = str(row.get("title") or "")
+        lead = str(row.get("description") or row.get("summary") or "")
+        signature = candidate_story_signature(title, lead)
         duplicate_of = next(
-            (index for index, seen in enumerate(signatures) if same_candidate_story(signature, seen)),
+            (
+                index
+                for index, seen in enumerate(signatures)
+                if same_candidate_story(signature, seen)
+                or same_local_release_reason(
+                    title,
+                    lead,
+                    str(kept[index].get("title") or ""),
+                    str(kept[index].get("description") or kept[index].get("summary") or ""),
+                )
+            ),
             None,
         )
         if duplicate_of is None:

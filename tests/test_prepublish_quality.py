@@ -252,7 +252,8 @@ class PrepublishQualityGateTests(unittest.TestCase):
                         domain="example.com",
                         press="테스트신문",
                         norm_key=f"{section}-{index}",
-                        title_key=f"{section}-title-{index}",
+                        # 서로 다른 기사로 읽히는 제목 키(비슷한 키는 같은 사건으로 판정된다).
+                        title_key=("사과작황", "배추경락", "양파수매", "감귤출하", "딸기수출")[index] + section,
                         canon_url=link,
                         topic=f"{section}-topic-{index}",
                     )
