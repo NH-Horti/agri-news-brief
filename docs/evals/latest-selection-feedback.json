@@ -1,10 +1,10 @@
 {
   "report_date": "2026-12-22",
-  "generated_at_kst": "2026-12-22T13:25:49+09:00",
+  "generated_at_kst": "2026-12-22T17:18:04+09:00",
   "scores": {
     "section_alignment": 100.0,
-    "core_quality": 82.86,
-    "commodity_board_quality": 92.0
+    "core_quality": 89.42,
+    "commodity_board_quality": 88.0
   },
   "metrics": {
     "section_alignment_low_fit_rate": 0.05,
@@ -41,10 +41,12 @@
     "commodity_primary_false_link_rate": 0.0,
     "commodity_pool_count": 8,
     "commodity_pool_false_link_rate": 0.0,
-    "commodity_primary_dominant_section_rate": 0.6667
+    "commodity_primary_dominant_section_rate": 0.7778
   },
   "selection_guardrails": {
-    "driver_tags": [],
+    "driver_tags": [
+      "commodity_board"
+    ],
     "section_card_min_fit": {
       "default": 0.8,
       "supply": 0.82,
@@ -72,8 +74,8 @@
     "disable_relaxed_core_fill": false,
     "final_low_tier_max_per_section": 1,
     "final_low_tier_max_total": 4,
-    "commodity_active_min_rank": 1,
-    "commodity_program_core_min_rank": 1,
+    "commodity_active_min_rank": 2,
+    "commodity_program_core_min_rank": 3,
     "commodity_require_issue_signal": false,
     "commodity_require_direct_item_focus": false,
     "commodity_strict_primary_only": true,
@@ -92,125 +94,133 @@
   ],
   "reader_hard_issue_samples": [],
   "editorial": {
-    "score": 74.7,
-    "model_reported_score": 76.0,
+    "score": 80.2,
+    "model_reported_score": 80.5,
     "score_method": "weighted_components_v1",
-    "quality_tier": "needs_major_iteration",
+    "quality_tier": "needs_iteration",
     "target_score": 82.0,
-    "target_status": "needs_major_iteration",
+    "target_status": "needs_iteration",
     "acceptance_gate": {
-      "status": "needs_major_iteration",
+      "status": "needs_iteration",
       "passed": false,
       "target_score": 82.0,
       "excellent_score": 92.0,
       "stretch_score": 95.0,
       "blocking_issue_count": 0,
-      "major_issue_count": 2,
+      "major_issue_count": 0,
       "critical_component_min": 80.0,
       "all_component_min": 75.0,
       "checks": {
         "editorial_score_min": false,
         "no_blocking_issues": true,
-        "no_major_issues": false,
+        "no_major_issues": true,
         "critical_components_min": false,
-        "all_components_min": false,
+        "all_components_min": true,
         "operational_score_min": true,
         "section_count_score_min": true,
         "no_section_underfill": true,
-        "commodity_board_score_min": true
+        "commodity_board_score_min": false
       },
       "failure_reasons": [
         "editorial_score_min",
-        "no_major_issues",
         "critical_components_min",
-        "all_components_min"
+        "commodity_board_score_min"
       ]
     },
     "section_count_score": 100.0,
     "section_count_status": "target_met",
     "scores": {
-      "article_selection": 72.0,
-      "section_fit": 75.0,
-      "core_pick_quality": 72.0,
+      "article_selection": 79.0,
+      "section_fit": 80.0,
+      "core_pick_quality": 78.0,
       "summary_usefulness": 85.0,
-      "missed_opportunity": 70.0,
-      "noise_control": 78.0
+      "missed_opportunity": 78.0,
+      "noise_control": 84.0
     },
     "issues": [
       {
-        "type": "duplicate_story",
-        "severity": "major",
-        "section": "supply",
-        "title": "제주시, 월동무 비규격품 유통 단속…최대 500만원 과태료",
-        "reason": "Same Jeju radish enforcement story as position 2.",
-        "suggested_action": "Drop it and add the MTN cabbage/winter-vegetable price-collapse story."
-      },
-      {
-        "type": "weak_core",
+        "type": "duplicate_theme",
         "severity": "moderate",
-        "section": "supply",
-        "title": "제주시, 비규격 세척무 유통 지도·단속 추진",
-        "reason": "Local enforcement notice is too weak to anchor supply as core.",
-        "suggested_action": "Demote from core."
+        "section": "pest",
+        "title": "R] 우박·장마에 감귤 산지폐기‥만감류도 '비상'",
+        "reason": "The Jeju hail and rain theme appears in supply #5, policy #6, dist #14 and pest #16 and #20. That leaves the brief overconcentrated on one story.",
+        "suggested_action": "Drop supply #5, which has a thin source, and replace it with the national winter-vegetable price story."
       },
       {
         "type": "missed_candidate",
-        "severity": "major",
-        "section": "policy",
-        "title": "충북도, 농산물 수급관리에 62억원 투입",
-        "reason": "Provincial supply-management expansion with budget and an 8-item scope sits in the raw pool, and it pairs naturally with the selected Jeonbuk story.",
-        "suggested_action": "Add as core in place of the 강화남부농협 card."
+        "severity": "moderate",
+        "section": "supply",
+        "title": "반도막 난 배춧값…겨울 채소 농가 '울상'",
+        "reason": "This is a national story on falling winter-vegetable and cabbage wholesale prices. It is stronger supply news than the North Korea crop estimate or the Jeju enforcement item.",
+        "suggested_action": "Add it to supply as a core pick."
       },
       {
         "type": "weak_core",
         "severity": "moderate",
-        "section": "policy",
-        "title": "강화남부농협, 영농형 태양광으로 소득기반 모색",
-        "reason": "Single-cooperative pilot project, not a policy-level core story.",
-        "suggested_action": "Demote from core or replace."
+        "section": "supply",
+        "title": "올해 북한 식량작물 생산량 485만8000t…가뭄에 전년比 0.9%↓",
+        "reason": "North Korean grain output has low relevance to domestic horticulture supply.",
+        "suggested_action": "Demote from core; promote the domestic cabbage/winter-vegetable price story instead."
+      },
+      {
+        "type": "weak_core",
+        "severity": "moderate",
+        "section": "pest",
+        "title": "농사 돕는 벌과 천적…비용 절감에 해충 방제 까지",
+        "reason": "This is a local research and demonstration result, not a current pest risk.",
+        "suggested_action": "Demote from core; promote the nationwide winter-rain damage story (겨울 장마 습해) or the cucumber disease check."
       },
       {
         "type": "promotional_filler",
         "severity": "moderate",
         "section": "dist",
         "title": "청도군, ‘2026년 경북형 공동영농 확산 평가’ 우수상 수상",
-        "reason": "Award filler with very low fit (0.38) and only weak distribution relevance.",
-        "suggested_action": "Replace with the 효성청과 wholesale-market interview or the 옥천 local-food story."
+        "reason": "This is a local award with a fit score of 0.38 and is only weakly a distribution story.",
+        "suggested_action": "Replace with the Hyosung Cheonggwa wholesale-market interview or the Daejeon wholesale-corporation evaluation story."
       },
       {
-        "type": "promotional_filler",
+        "type": "missed_candidate",
+        "severity": "moderate",
+        "section": "policy",
+        "title": "양구군, 농산물 최저가격 지원 대상 품목 및 가격 확정",
+        "reason": "A small county pricing notice took a slot, while the Jeju citrus agricultural-disaster recognition (24일 신고 마감) was missed.",
+        "suggested_action": "Swap in the citrus disaster-recognition story, which has a concrete action deadline."
+      },
+      {
+        "type": "wrong_section",
         "severity": "minor",
         "section": "dist",
-        "title": "영천시, 경북도 농산물 산지유통 시책평가 최우수상 수상",
-        "reason": "Award-ceremony framing that adds little operational news.",
-        "suggested_action": "Keep only as a non-core tail."
+        "title": "밭에서 먼저 읽는 제주 농산물 수급",
+        "reason": "This is a supply-outlook piece, not a distribution operations story.",
+        "suggested_action": "Move it to supply or replace it with a wholesale-market story."
       },
       {
         "type": "duplicate_theme",
         "severity": "minor",
-        "section": "pest",
-        "title": "때아닌 '겨울 장마'로 전국 농가 습해 직격탄...피해보전 개선 요구",
-        "reason": "Overlaps the winter-rain/hail coverage in supply, policy and pest, though it does add an inland angle.",
-        "suggested_action": "Keep, but cap Jeju weather-damage stories across sections."
+        "section": "policy",
+        "title": "전북도, ‘ 농산물 수급관리 품목’ 6개로 확대",
+        "reason": "Regional supply-management budget expansion also appears in supply #3 (Chungbuk), so the theme repeats across sections.",
+        "suggested_action": "Present the Chungbuk and Jeonbuk expansions together or drop one."
       }
     ]
   },
   "editorial_suggested_guardrails": {
     "driver_tags": [
+      "commodity_board",
+      "editorial_section_fit",
       "editorial_noise_filter",
-      "editorial_duplicate_topic",
       "editorial_core_pick"
     ],
     "section_card_min_fit": {
-      "default": 0.85,
-      "supply": 0.87,
-      "policy": 0.87,
-      "dist": 1.0,
-      "pest": 0.83
+      "default": 0.9,
+      "supply": 0.95,
+      "policy": 0.95,
+      "dist": 1.1,
+      "pest": 0.89
     },
     "section_low_fit_rescue_min": 0.35,
-    "high_score_low_fit_rescue_margin": 3.0,
-    "tail_score_floor_delta": 0.8,
+    "high_score_low_fit_rescue_margin": 4.2,
+    "tail_score_floor_delta": 0.4,
     "core_fit_min": {
       "default": 1.3,
       "supply": 1.5,
@@ -228,8 +238,8 @@
     "disable_relaxed_core_fill": true,
     "final_low_tier_max_per_section": 1,
     "final_low_tier_max_total": 4,
-    "commodity_active_min_rank": 1,
-    "commodity_program_core_min_rank": 1,
+    "commodity_active_min_rank": 2,
+    "commodity_program_core_min_rank": 3,
     "commodity_require_issue_signal": false,
     "commodity_require_direct_item_focus": false,
     "commodity_strict_primary_only": true,
@@ -240,10 +250,10 @@
     "mode": "shadow_replay_loop",
     "proposal_only": true,
     "target_score": 82.0,
-    "current_editorial_score": 74.7,
-    "model_reported_score": 76.0,
-    "quality_tier": "needs_major_iteration",
-    "target_status": "needs_major_iteration",
+    "current_editorial_score": 80.2,
+    "model_reported_score": 80.5,
+    "quality_tier": "needs_iteration",
+    "target_status": "needs_iteration",
     "iteration_budget": 3,
     "promotion_gates": {
       "editorial_score_min": 82.0,
@@ -268,7 +278,7 @@
           "soft_fallback_count": 4,
           "minimum_fallback_count": 3,
           "count_floor": 3,
-          "core_count": 3,
+          "core_count": 2,
           "fill_ratio": 1.0,
           "score": 100.0
         },
@@ -280,7 +290,7 @@
           "soft_fallback_count": 4,
           "minimum_fallback_count": 3,
           "count_floor": 3,
-          "core_count": 3,
+          "core_count": 2,
           "fill_ratio": 1.0,
           "score": 100.0
         },
@@ -323,7 +333,8 @@
       "core_quality",
       "missed_opportunity",
       "article_selection",
-      "noise_control"
+      "noise_control",
+      "section_fit"
     ],
     "recommended_actions": [
       {
@@ -349,10 +360,18 @@
         "target": "semantic_false_positive_gate",
         "direction": "tighten",
         "reason": "Selected cards included low editorial-value noise."
+      },
+      {
+        "kind": "section_fit",
+        "target": "section_card_min_fit",
+        "direction": "tighten",
+        "reason": "A selected card appears to fit another section better."
       }
     ],
     "current_selection_guardrails": {
-      "driver_tags": [],
+      "driver_tags": [
+        "commodity_board"
+      ],
       "section_card_min_fit": {
         "default": 0.8,
         "supply": 0.82,
@@ -380,8 +399,8 @@
       "disable_relaxed_core_fill": false,
       "final_low_tier_max_per_section": 1,
       "final_low_tier_max_total": 4,
-      "commodity_active_min_rank": 1,
-      "commodity_program_core_min_rank": 1,
+      "commodity_active_min_rank": 2,
+      "commodity_program_core_min_rank": 3,
       "commodity_require_issue_signal": false,
       "commodity_require_direct_item_focus": false,
       "commodity_strict_primary_only": true,
