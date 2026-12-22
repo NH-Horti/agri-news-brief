@@ -90,14 +90,14 @@
     },
     {
       "report_date": "2026-12-18",
-      "generated_at_kst": "2026-12-22T11:02:58+09:00",
-      "overall_score": 98.01,
-      "operational_score": 98.51,
-      "reader_quality_score": 98.51,
+      "generated_at_kst": "2026-12-22T11:35:43+09:00",
+      "overall_score": 97.73,
+      "operational_score": 98.41,
+      "reader_quality_score": 98.23,
       "reader_quality_gate_status": "clear",
       "reader_quality_gate_reasons": [],
-      "editorial_score": 80.1,
-      "editorial_model_reported_score": 81.0,
+      "editorial_score": 81.15,
+      "editorial_model_reported_score": 81.5,
       "editorial_score_method": "weighted_components_v1",
       "editorial_quality_tier": "needs_iteration",
       "editorial_acceptance_passed": false,
@@ -120,12 +120,12 @@
       "low_tier_source_excess_count": 0,
       "content_false_positive_rate": 0.0,
       "reader_hard_issue_count": 0,
-      "reader_quality_penalty": 0.0,
-      "editorial_quality_penalty": 0.0,
+      "reader_quality_penalty": 0.18,
+      "editorial_quality_penalty": 0.1,
       "commodity_primary_false_link_rate": 0.0,
       "commodity_pool_false_link_rate": 0.0,
       "policy_wrong_section_rate": 0.0,
-      "promotional_filler_rate": 0.0,
+      "promotional_filler_rate": 0.05,
       "promotional_core_rate": 0.0,
       "pest_theme_duplicate_rate": 0.0,
       "guardrail_driver_tags": []
@@ -6647,5 +6647,5 @@
       "briefing_title_unique_rate": 1.0
     }
   ],
-  "updated_at_kst": "2026-12-22T11:31:42+09:00"
+  "updated_at_kst": "2026-12-22T11:35:43+09:00"
 }
