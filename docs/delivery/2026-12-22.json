@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "report_date": "2026-12-22",
-  "status": "success",
+  "status": "superseded",
   "channel": "kakao",
   "sent_at_kst": "2026-12-22T06:21:17+09:00",
   "page_url": "https://nh-horti.github.io/agri-news-brief/archive/2026-12-22.html?v=7e61eac",
@@ -14,5 +14,6 @@
     "policy": 5,
     "dist": 5,
     "pest": 5
-  }
+  },
+  "superseded_note": "Operator requested a same-day rebuild and resend with the updated pipeline (2026-12-22 afternoon KST); the 06:21 delivery was real."
 }
