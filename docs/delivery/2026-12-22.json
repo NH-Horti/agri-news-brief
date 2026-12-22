@@ -1,19 +1,18 @@
 {
   "schema_version": 1,
   "report_date": "2026-12-22",
-  "status": "superseded",
+  "status": "success",
   "channel": "kakao",
-  "sent_at_kst": "2026-12-22T06:21:17+09:00",
-  "page_url": "https://nh-horti.github.io/agri-news-brief/archive/2026-12-22.html?v=7e61eac",
+  "sent_at_kst": "2026-12-22T13:26:42+09:00",
+  "page_url": "https://nh-horti.github.io/agri-news-brief/archive/2026-12-22.html?v=42b17ba",
   "page_format": "full_formal_briefing",
   "message_format": "normal_daily_summary",
-  "publication_mode": "normal",
-  "message_sha256": "b009d451e1e316183ca448bf9164689402cf46963a200cd3263d674094ff264c",
+  "publication_mode": "sla_fallback",
+  "message_sha256": "7d9a74195ac5c953a7dd116f45a7c7890b30ef4f73e702dc99c943dc8d27dc36",
   "section_counts": {
     "supply": 5,
     "policy": 5,
     "dist": 5,
     "pest": 5
-  },
-  "superseded_note": "Operator requested a same-day rebuild and resend with the updated pipeline (2026-12-22 afternoon KST); the 06:21 delivery was real."
+  }
 }
