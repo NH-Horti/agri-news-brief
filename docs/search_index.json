@@ -1,7 +1,1029 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T06:21:15.862464+09:00",
+  "updated_at": "2026-12-24T06:22:09.020152+09:00",
   "items": [
+    {
+      "id": "1284ff46b0d5",
+      "date": "2026-12-24",
+      "section": "policy",
+      "section_title": "정책 및 주요 이슈",
+      "rank": 1,
+      "title": "“정부, 물가 오를까봐 뒷짐”…연중 맥 못추는 ‘농산물가격’에 산지...",
+      "press": "농민신문",
+      "summary": "주요 농산물 가격이 연중 약세를 보이자 산지에서 정부가 물가 상승을 우려해 소극적으로 대응한다는 원성이 커지고 있다. 23일 국회 밥상 물가 토론회에서는 산지가격 폭락에 맞서 농가경영 안정 정책이 절실하다는 목소리가 나왔다.",
+      "url": "https://n.news.naver.com/mnews/article/662/0000111369?sid=102",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-policy",
+      "score": 78.89,
+      "press_tier": 3,
+      "topics": []
+    },
+    {
+      "id": "44a860b761ea",
+      "date": "2026-12-24",
+      "section": "policy",
+      "section_title": "정책 및 주요 이슈",
+      "rank": 3,
+      "title": "사과 · 배 9.8% 더 수확⋯설 과일 공급에 숨통",
+      "press": "이투데이",
+      "summary": "사과·배 생산량이 9.8% 늘어 설 명절 과일 공급 여건이 개선될 전망이다. 냉해 감소로 사과 49만7000t, 배 21만1000t이 생산됐으며, 우박 피해를 입은 감귤은 저품위 물량 시장격리가 추진된다.",
+      "url": "https://www.etoday.co.kr/news/view/2664368",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-policy",
+      "score": 58.37,
+      "press_tier": 3,
+      "topics": [
+        "감귤/만감",
+        "배",
+        "사과"
+      ]
+    },
+    {
+      "id": "ffdba73ccbbd",
+      "date": "2026-12-24",
+      "section": "dist",
+      "section_title": "유통 및 현장 (도매시장/APC/수출)",
+      "rank": 37,
+      "title": "경산 용성농협, 복숭아· 포도 온라인 판매 온힘…가축분뇨 자원화 힘써",
+      "press": "농민신문",
+      "summary": "",
+      "url": "https://www.nongmin.com/article/20261222500052",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-peach",
+      "score": 48.31,
+      "press_tier": 3,
+      "topics": [
+        "복숭아",
+        "포도"
+      ]
+    },
+    {
+      "id": "d7fe0dcea24b",
+      "date": "2026-12-24",
+      "section": "dist",
+      "section_title": "유통 및 현장 (도매시장/APC/수출)",
+      "rank": 3,
+      "title": "옥천 청산 농협 복숭아 농가들, 농가 소득 지지 방안 모색",
+      "press": "농민신문",
+      "summary": "충북 옥천 청산농협 능월복숭아작목반이 체계적인 출하 관리로 농가 수취값을 높이기로 뜻을 모았다. 23일 연말총회에서 출하처 정보 공유와 박스 내부 색 변경 검토 등 소득 지지 방안을 논의했다.",
+      "url": "https://n.news.naver.com/mnews/article/662/0000111309?sid=102",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-dist",
+      "score": 46.14,
+      "press_tier": 3,
+      "topics": [
+        "복숭아"
+      ]
+    },
+    {
+      "id": "bd2989a76ddf",
+      "date": "2026-12-24",
+      "section": "dist",
+      "section_title": "유통 및 현장 (도매시장/APC/수출)",
+      "rank": 7,
+      "title": "가을배추 생산 26% 늘어 4년 만에 최대…사과·배도 9.7% 증가",
+      "press": "이데일리",
+      "summary": "",
+      "url": "https://www.edaily.co.kr/News/Read?newsId=03686726645681472&mediaCodeNo=257",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 43.86,
+      "press_tier": 3,
+      "topics": [
+        "배",
+        "배추"
+      ]
+    },
+    {
+      "id": "2269ea89d591",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 2,
+      "title": "이 대통령, ‘우박 피해’ 제주 서귀포 3개 지역에 특별재난지역 선포",
+      "press": "KBS",
+      "summary": "이달 초 호우와 우박으로 농작물 피해가 컸던 제주 서귀포시 3개 읍·면이 특별재난지역으로 선포됐다. 해당 지역에는 복구 국비가 추가 지원되고 피해 주민에게 재난지원금과 국세·지방세 납부유예, 공공요금 감면 등이 제공된다.",
+      "url": "https://n.news.naver.com/mnews/article/056/0012318997?sid=100",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-pest",
+      "score": 32.4,
+      "press_tier": 3,
+      "topics": []
+    },
+    {
+      "id": "49225482f240",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 12,
+      "title": "올해 가을배추 26%·무 16% 증가… 사과 ·배·콩도 늘어",
+      "press": "연합뉴스",
+      "summary": "",
+      "url": "https://www.yna.co.kr/view/AKR20261223069300002?input=1195m",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 25.578,
+      "press_tier": 3,
+      "topics": [
+        "배추"
+      ]
+    },
+    {
+      "id": "fa7ee77c6ae2",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 3,
+      "title": "토마토 바이러스 방제 여파…육묘장·재배농가 ‘시름’",
+      "press": "농민신문",
+      "summary": "충북 증평·청주 육묘장에서 토마토갈색주름과실바이러스 방제로 모종이 전량 폐기돼 육묘장과 재배농가가 피해를 겪고 있다. 보상이 미흡한 가운데 내년 3월 수확 계획에 차질이 생기며 시설채소 수급 불균형 우려가 나온다.",
+      "url": "https://n.news.naver.com/mnews/article/662/0000111349?sid=102",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-pest",
+      "score": 22.71,
+      "press_tier": 3,
+      "topics": [
+        "토마토"
+      ]
+    },
+    {
+      "id": "bd751c57a194",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 21,
+      "title": "딸기 값 내렸는데... 크리스마스 딸기 케이크는 여전히 4만원 ‘요지부동...",
+      "press": "조선일보",
+      "summary": "",
+      "url": "https://biz.chosun.com/distribution/food/2026/12/23/55ADHOZ7SBA73FMOZCQUZZL6CE/",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-strawberry",
+      "score": 22.53,
+      "press_tier": 3,
+      "topics": [
+        "딸기"
+      ]
+    },
+    {
+      "id": "7145a259acaf",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 34,
+      "title": "폭염에 벼 수정불량, 잦은 비에 사과 터지고 콩 썩어…2만3000농가에 190...",
+      "press": "헤럴드경제",
+      "summary": "",
+      "url": "https://biz.heraldcorp.com/article/10978596",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-apple",
+      "score": 21.279,
+      "press_tier": 3,
+      "topics": [
+        "사과"
+      ]
+    },
+    {
+      "id": "e0e90d44b1f9",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 1,
+      "title": "수확기 감귤· 월동무 덮친 우박… 서귀포 3개 읍·면 특별재난지역 선포",
+      "press": "파이낸셜뉴스",
+      "summary": "",
+      "url": "https://www.fnnews.com/news/202612231630369603",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-radish",
+      "score": 18.69,
+      "press_tier": 3,
+      "topics": [
+        "감귤/만감",
+        "무"
+      ]
+    },
+    {
+      "id": "70bec3ee8251",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 5,
+      "title": "수확철에 버릴 감귤부터 딴다… 제주, 우박 피해 농가에 하루 400명 투입",
+      "press": "파이낸셜뉴스",
+      "summary": "제주 서귀포 감귤 농가가 우박 피해로 수확철에 버릴 감귤부터 따내는 상황이며, 노지감귤 피해는 1만5000t으로 추산된다. 감귤 수확이 한창인 제주 서귀포시에서 팔 감귤보다 버릴 감귤을 먼저 따내야 하는 농가가 늘고 있다.",
+      "url": "https://n.news.naver.com/mnews/article/014/0005623387?sid=102",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-pest",
+      "score": 18.08,
+      "press_tier": 3,
+      "topics": [
+        "감귤/만감"
+      ]
+    },
+    {
+      "id": "fd2a669f81c3",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 33,
+      "title": "벼 수정불량·사과 열과·호우 피해 농가에 복구비 190억원 지원",
+      "press": "머니투데이",
+      "summary": "",
+      "url": "https://www.mt.co.kr/economy/2026/12/23/2026122315410817719",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-apple",
+      "score": 15.61,
+      "press_tier": 3,
+      "topics": [
+        "사과"
+      ]
+    },
+    {
+      "id": "4256c8e50e08",
+      "date": "2026-12-24",
+      "section": "policy",
+      "section_title": "정책 및 주요 이슈",
+      "rank": 5,
+      "title": "농식품부, 농어촌기본소득지원팀·농식품 수급 대응과 신설",
+      "press": "연합뉴스",
+      "summary": "농식품부가 조직 개편을 통해 농어촌기본소득지원팀과 농식품 수급 대응과를 신설했다. 앞으로 원예 농산물 등 수급 동향을 상시 점검하고, 생육 불안 같은 위험 요인이 생기면 적시에 대응할 계획이다.",
+      "url": "https://n.news.naver.com/mnews/article/001/0016517090?sid=101",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-policy",
+      "score": 15.27,
+      "press_tier": 3,
+      "topics": []
+    },
+    {
+      "id": "ff97d712ce2e",
+      "date": "2026-12-24",
+      "section": "policy",
+      "section_title": "정책 및 주요 이슈",
+      "rank": 2,
+      "title": "‘농축산물 안정생산지원 TF’ 본격 가동",
+      "press": "원예산업신문",
+      "summary": "농식품부가 이상기상에 대응한 '농축산물 안정생산지원 TF'를 가동하고 우박 피해 감귤 농가 등을 위한 맞춤형 복구 지원에 나선다. 강한 엘니뇨로 겨울철 고온과 국지성 호우, 우박이 잦아지면서 사후 대응만으로는 한계가 있다는 판단이다.",
+      "url": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66713",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-policy",
+      "score": 72.38,
+      "press_tier": 2,
+      "topics": [
+        "감귤/만감"
+      ]
+    },
+    {
+      "id": "f24fc041f2d8",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 3,
+      "title": "2026 이슈진단 원예·특작산업 - ④농산물 가격",
+      "press": "원예산업신문",
+      "summary": "올해 원예농산물은 명절 과일과 여름 채소를 중심으로 소비자 물가 부담 논란이 반복됐지만 산지에서는 가격 하락 대책 요구가 이어졌다. 수확기 공급과잉과 소비부진, 품위별 가격 격차에 비료·유류 등 영농비 부담까지 겹치며 농가 경영 여건이 악화됐다.",
+      "url": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66732",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-supply",
+      "score": 58.74,
+      "press_tier": 2,
+      "topics": []
+    },
+    {
+      "id": "1f5f4c87fdca",
+      "date": "2026-12-24",
+      "section": "dist",
+      "section_title": "유통 및 현장 (도매시장/APC/수출)",
+      "rank": 1,
+      "title": "온라인도매시장 농산물 유통 변화 대안 자리매김",
+      "press": "원예산업신문",
+      "summary": "농수산물 온라인도매시장이 올해 거래 목표 1조5천억 원을 11월에 조기 달성하며 전년보다 40% 성장했다. 농식품부는 17일 aT센터에서 혁신사례 발표회를 열어 우수 거래모델의 현장 확산에 나섰다.",
+      "url": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66711",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-dist",
+      "score": 50.09,
+      "press_tier": 2,
+      "topics": []
+    },
+    {
+      "id": "362573437dfd",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 22,
+      "title": "김재옥 기자 \"햇빛 부족에 청주 애호박 생육 부진… 가격 올라도 농가 ...",
+      "press": "BBS불교방송",
+      "summary": "",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126595",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-zucchini",
+      "score": 46.45,
+      "press_tier": 2,
+      "topics": [
+        "애호박(쥬키니)",
+        "호박"
+      ]
+    },
+    {
+      "id": "7a986a27ba5b",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 1,
+      "title": "시설채소 가격 급등… 연말 식재료 물가 들썩",
+      "press": "식품안전뉴스",
+      "summary": "기온 하락과 잦은 비로 일조량이 부족해지면서 시설채소류 가격이 큰 폭으로 올라 연말 식재료 물가가 들썩이고 있다. 한국물가협회의 12월 4주 차 조사에 따르면 햇곡물과 겨울 제철 채소는 공급이 원활해 비교적 안정세를 보였다.",
+      "url": "http://www.fsnews.co.kr/news/articleView.html?idxno=63027",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-supply",
+      "score": 45.25,
+      "press_tier": 2,
+      "topics": []
+    },
+    {
+      "id": "ea6e459c5040",
+      "date": "2026-12-24",
+      "section": "dist",
+      "section_title": "유통 및 현장 (도매시장/APC/수출)",
+      "rank": 2,
+      "title": "2025년 농산물 유통비용률 47.8%",
+      "press": "원예산업신문",
+      "summary": "2025년 주요 농산물 유통비용률이 47.8%로 전년 49.2%보다 1.4%p 낮아졌다. 농식품부가 발표한 이번 조사는 aT가 35개 품목의 주산지를 중심으로 산지부터 소비지까지 표본조사한 결과다.",
+      "url": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66757",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-dist",
+      "score": 45.02,
+      "press_tier": 2,
+      "topics": []
+    },
+    {
+      "id": "4559c946ee65",
+      "date": "2026-12-24",
+      "section": "dist",
+      "section_title": "유통 및 현장 (도매시장/APC/수출)",
+      "rank": 5,
+      "title": "나주시, 원예농산물 유통시설 현대화 '박차'",
+      "press": "신아일보",
+      "summary": "나주시가 원예농산물 유통시설을 현대화하고 특화작목 딸기의 해외시장 진출 경쟁력 확보에 나선다. 남평농협이 2027년 원예생산기반 활력화 공모사업에 선정돼 총사업비 3억9000만원을 확보했다.",
+      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098665",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-dist",
+      "score": 43.64,
+      "press_tier": 2,
+      "topics": [
+        "딸기"
+      ]
+    },
+    {
+      "id": "1860c459ba4f",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 4,
+      "title": "12월 채소류 농업관측",
+      "press": "원예산업신문",
+      "summary": "농업관측센터는 12월 배추·무 가격이 전년보다 하락하고 2027년산 마늘 재배면적은 늘어날 것으로 전망했다. 배추 출하량은 전년 대비 18.0% 증가할 전망이며, 가을배추 생산 증가와 11월 출하 지연 물량이 주된 원인으로 꼽혔다.",
+      "url": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66736",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-supply",
+      "score": 40.95,
+      "press_tier": 2,
+      "topics": [
+        "마늘",
+        "무",
+        "배추"
+      ]
+    },
+    {
+      "id": "38e65d23ae0f",
+      "date": "2026-12-24",
+      "section": "policy",
+      "section_title": "정책 및 주요 이슈",
+      "rank": 35,
+      "title": "벼 수정불량·사과 열과·가을 호우 피해 농가 에 190억원 지원",
+      "press": "뉴스1",
+      "summary": "",
+      "url": "https://www.news1.kr/economy/trend/6395834",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-apple",
+      "score": 34.56,
+      "press_tier": 2,
+      "topics": [
+        "사과"
+      ]
+    },
+    {
+      "id": "3a3d3b92dbed",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 5,
+      "title": "진도군, 배추 와 검정쌀 생산농가 경영 안정 지원 나서",
+      "press": "농수축산신문",
+      "summary": "전남 진도군이 배추 공급 과잉과 검정쌀 재고 누적으로 가격이 하락하자 농가 경영 안정 지원에 나섰다. 22일 농수산물가격안정기금 운용 심의회를 열어 2026년 배추 출하정지(시장격리)와 검정쌀 생산농가 보전 지원을 논의했다.",
+      "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334264",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-supply",
+      "score": 32.0,
+      "press_tier": 2,
+      "topics": [
+        "배추"
+      ]
+    },
+    {
+      "id": "7531c688128e",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 23,
+      "title": "올 사과·배 생산량 9.8% 늘어난 70만8000톤…감귤은 평년 수준 전망",
+      "press": "식품음료신문",
+      "summary": "",
+      "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121559",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-citrus",
+      "score": 30.16,
+      "press_tier": 2,
+      "topics": [
+        "감귤/만감",
+        "배"
+      ]
+    },
+    {
+      "id": "e9a802ec7718",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 4,
+      "title": "높은 습도·햇빛 부족, 시설 오이 생육·병해충 주의",
+      "press": "원예산업신문",
+      "summary": "잦은 겨울비와 일조 부족으로 온실 습도가 높아지면서 시설 오이의 생육 부진과 곰팡이병 우려가 커졌다. 국립원예특작과학원 김대현 원장은 21일 청주 오송 농가를 찾아 착과 상태와 난방·보온 시설 가동을 점검했다.",
+      "url": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66737",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-pest",
+      "score": 29.49,
+      "press_tier": 2,
+      "topics": [
+        "오이"
+      ]
+    },
+    {
+      "id": "9e61f89b4843",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 29,
+      "title": "올해 사과 · 배 생산량 70만 8,000톤",
+      "press": "팜&마켓",
+      "summary": "",
+      "url": "https://www.farmnmarket.com/news/article.html?no=29193",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-pear",
+      "score": 29.36,
+      "press_tier": 2,
+      "topics": [
+        "배"
+      ]
+    },
+    {
+      "id": "cfb48a242e0b",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 27,
+      "title": "사과 · 배 생산량 늘고 과일 수급 안정세",
+      "press": "식품안전뉴스",
+      "summary": "",
+      "url": "http://www.fsnews.co.kr/news/articleView.html?idxno=63023",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-pear",
+      "score": 28.56,
+      "press_tier": 2,
+      "topics": [
+        "배",
+        "사과"
+      ]
+    },
+    {
+      "id": "93204c7b0686",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 28,
+      "title": "2026년산 사과·배 생산량 전년比 9.8% 늘어… 포도 는 감소세 전망",
+      "press": "대전일보",
+      "summary": "",
+      "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2322758",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-pear",
+      "score": 24.77,
+      "press_tier": 2,
+      "topics": [
+        "배",
+        "포도"
+      ]
+    },
+    {
+      "id": "99bf11dee1dc",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 24,
+      "title": "올해 사과·배 생산량 9.8% 증가…우박 맞은 감귤도 평년 수준 전망",
+      "press": "뉴시스",
+      "summary": "",
+      "url": "https://www.newsis.com/view/NISX20261223_0003920508",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-citrus",
+      "score": 22.91,
+      "press_tier": 2,
+      "topics": [
+        "감귤/만감",
+        "배"
+      ]
+    },
+    {
+      "id": "da5e51d3ef80",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 2,
+      "title": "사과 ·배 생산량 4년 만에 70만톤 회복...가을배추·무 두 자릿수 증가",
+      "press": "뉴스핌",
+      "summary": "",
+      "url": "https://www.newspim.com/news/view/20261223000360",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 22.23,
+      "press_tier": 2,
+      "topics": [
+        "무",
+        "배",
+        "배추"
+      ]
+    },
+    {
+      "id": "9cec2fabab7d",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 10,
+      "title": "올해 가을배추 생산량 26.3%↑…기상여건 개선에 4년 만에 반등",
+      "press": "뉴스1",
+      "summary": "",
+      "url": "https://www.news1.kr/economy/trend/6396242",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 21.15,
+      "press_tier": 2,
+      "topics": [
+        "배추"
+      ]
+    },
+    {
+      "id": "66e61b9df6ca",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 26,
+      "title": "올해 사과·배 생산량 9.8% 증가…총 70만 8천 톤",
+      "press": "BBS불교방송",
+      "summary": "",
+      "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126652",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-pear",
+      "score": 20.96,
+      "press_tier": 2,
+      "topics": [
+        "배"
+      ]
+    },
+    {
+      "id": "b80942255bea",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 5,
+      "title": "날씨 좋고 병충해 줄어…가을배추 생산량 4년 만에 최대",
+      "press": "뉴시스",
+      "summary": "",
+      "url": "https://www.newsis.com/view/NISX20261223_0003921010",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 20.1,
+      "press_tier": 2,
+      "topics": [
+        "배추"
+      ]
+    },
+    {
+      "id": "36b78ef0c16b",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 18,
+      "title": "국내 최대 규모 춘천 육묘장 토마토 모종 150만포기 폐기 ‘날벼락’",
+      "press": "강원일보",
+      "summary": "",
+      "url": "https://www.kwnews.co.kr/article/20261223501017",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-tomato",
+      "score": 18.991,
+      "press_tier": 2,
+      "topics": [
+        "토마토"
+      ]
+    },
+    {
+      "id": "a95623fb44aa",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 25,
+      "title": "겨울장마 피해 입은 제주 감귤, 농업재해 인정",
+      "press": "원예산업신문",
+      "summary": "",
+      "url": "http://www.wonyesanup.co.kr/news/articleView.html?idxno=66761",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-citrus",
+      "score": 14.498,
+      "press_tier": 2,
+      "topics": [
+        "감귤/만감"
+      ]
+    },
+    {
+      "id": "5dd0dcf2c8c5",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 38,
+      "title": "창원시, 공공시설 신화환 도입 생화 사용 확산 나선다",
+      "press": "경남도민신문",
+      "summary": "",
+      "url": "http://www.gndomin.com/news/articleView.html?idxno=502420",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-flowers",
+      "score": 13.37,
+      "press_tier": 2,
+      "topics": [
+        "화훼"
+      ]
+    },
+    {
+      "id": "add4a5cee18f",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 39,
+      "title": "창원시, 공공시설 생화 사용 확산 나선다",
+      "press": "노컷뉴스",
+      "summary": "",
+      "url": "https://www.nocutnews.co.kr/news/6626365",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-flowers",
+      "score": 13.37,
+      "press_tier": 2,
+      "topics": [
+        "화훼"
+      ]
+    },
+    {
+      "id": "94e22530bca5",
+      "date": "2026-12-24",
+      "section": "policy",
+      "section_title": "정책 및 주요 이슈",
+      "rank": 4,
+      "title": "국민도 정책도 '밥상물가' 허상 떨쳐내야",
+      "press": "한국농정신문",
+      "summary": "물가가 오를 때마다 농축수산물을 주범으로 지목하는 관행과 수입·할인 중심 대책이 성과를 내지 못했다는 지적이 나왔다. 대통령직속 농어업·농어촌특별위원회 논의를 계기로 밥상물가 진단과 처방 자체를 재검토해야 한다는 문제가 제기됐다.",
+      "url": "http://www.ikpnews.net/news/articleView.html?idxno=72361",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-policy",
+      "score": 62.6,
+      "press_tier": 1,
+      "topics": []
+    },
+    {
+      "id": "97ea74c05333",
+      "date": "2026-12-24",
+      "section": "policy",
+      "section_title": "정책 및 주요 이슈",
+      "rank": 32,
+      "title": "사과 · 배 설 과일 수급 '청신호'…수급 대응체계 '강화'",
+      "press": "뉴스토마토",
+      "summary": "",
+      "url": "http://www.newstomato.com/ReadNews.aspx?no=1325201&inflow=N",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-apple",
+      "score": 45.72,
+      "press_tier": 1,
+      "topics": [
+        "배",
+        "사과"
+      ]
+    },
+    {
+      "id": "87482d6608ac",
+      "date": "2026-12-24",
+      "section": "dist",
+      "section_title": "유통 및 현장 (도매시장/APC/수출)",
+      "rank": 4,
+      "title": "가락시장 \"공익적 역할 확대해 달라!\"",
+      "press": "한국농촌경제신문",
+      "summary": "김종구 농식품부 차관이 12월 22일 가락시장 6개 도매법인·공판장 대표와 만나 출하자 지원 사업을 점검했다. 올해 시범 운영한 경락가격 급락 시 출하비용보전제를 비롯해 산지 지도·개발 등 도매법인의 공익적 역할 확대 방안이 논의됐다.",
+      "url": "https://www.kenews.co.kr/news/article.html?no=90375",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-dist",
+      "score": 45.33,
+      "press_tier": 1,
+      "topics": []
+    },
+    {
+      "id": "4df9ac302611",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 1,
+      "title": "충주시, 과수화상병 겨울철 방제 강화",
+      "press": "인뉴스365",
+      "summary": "충북 충주시가 내년 사과·배 과수화상병 발생 위험을 낮추기 위해 겨울철 잠복기 방제를 강화한다. 재배 신고 의무화와 과원 현행화, 동계기 집중 예찰로 감염원을 미리 찾아낼 방침이다.",
+      "url": "https://www.inews365.com/news/article.html?no=949238",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-pest",
+      "score": 43.8,
+      "press_tier": 1,
+      "topics": [
+        "배",
+        "사과"
+      ]
+    },
+    {
+      "id": "3c08d5705282",
+      "date": "2026-12-24",
+      "section": "dist",
+      "section_title": "유통 및 현장 (도매시장/APC/수출)",
+      "rank": 17,
+      "title": "마늘·양파 등 밭작물 5종, 재배 법부터 기계화에 맞춘다",
+      "press": "한국영농신문",
+      "summary": "",
+      "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73080",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-onion",
+      "score": 40.98,
+      "press_tier": 1,
+      "topics": [
+        "마늘",
+        "양파"
+      ]
+    },
+    {
+      "id": "236dbc09f87d",
+      "date": "2026-12-24",
+      "section": "dist",
+      "section_title": "유통 및 현장 (도매시장/APC/수출)",
+      "rank": 19,
+      "title": "나주시 남평농협, 3억9000만원 투입 유통시설 현대화…딸기 수출 기반 확...",
+      "press": "더파워뉴스",
+      "summary": "",
+      "url": "https://www.thepowernews.co.kr/view.php?ud=2026122316272699306d16d784a7_7",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-strawberry",
+      "score": 38.32,
+      "press_tier": 1,
+      "topics": []
+    },
+    {
+      "id": "b6f04cc4cb59",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 2,
+      "title": "가을배추 생산 26%↑ 4년 만에 최대…콩은 21년 만에 최대",
+      "press": "아이뉴스24",
+      "summary": "올해 가을배추 생산량이 전년보다 26% 넘게 늘어 4년 만에 최대를 기록했고 콩은 21년 만에 가장 많았다. 사과·배도 4년 만에 최대였으며, 가을무는 16.4% 늘었고 병해충 피해 감소와 재배면적 확대가 증가 배경으로 꼽혔다.",
+      "url": "https://n.news.naver.com/mnews/article/031/0001086529?sid=101",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#sec-supply",
+      "score": 31.35,
+      "press_tier": 1,
+      "topics": [
+        "배",
+        "배추",
+        "사과"
+      ]
+    },
+    {
+      "id": "5e9de7120dd0",
+      "date": "2026-12-24",
+      "section": "pest",
+      "section_title": "생육 리스크 및 방제",
+      "rank": 31,
+      "title": "사과 ‧ 배 '대풍' 공급량 넉넉...출하조절 중요",
+      "press": "한국농촌경제신문",
+      "summary": "",
+      "url": "https://www.kenews.co.kr/news/article.html?no=90376",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-apple",
+      "score": 24.56,
+      "press_tier": 1,
+      "topics": []
+    },
+    {
+      "id": "baa7e070a927",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 8,
+      "title": "충북 가을배추 25.4% 증가 전국 2위… 사과 수확량은 감소",
+      "press": "동양일보",
+      "summary": "",
+      "url": "https://www.dynews.co.kr/news/articleView.html?idxno=879856",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 22.972,
+      "press_tier": 1,
+      "topics": [
+        "배추",
+        "사과"
+      ]
+    },
+    {
+      "id": "11e8fde45351",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 9,
+      "title": "가을배추 생산량, 4년 만에 반등했다",
+      "press": "진일보",
+      "summary": "",
+      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000097143",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 22.23,
+      "press_tier": 1,
+      "topics": [
+        "배추"
+      ]
+    },
+    {
+      "id": "3bb69a2a53d5",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 3,
+      "title": "울산 배 재배면적 줄어 생산 감소, 가을배추·무는 20% 이상 증가",
+      "press": "경상일보",
+      "summary": "",
+      "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076086",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 21.383,
+      "press_tier": 1,
+      "topics": [
+        "무",
+        "배",
+        "배추"
+      ]
+    },
+    {
+      "id": "cb9d1118cf27",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 6,
+      "title": "가을배추·가을무 4년 만에 반등…생산량 129만3천t·43만6천t",
+      "press": "CBC뉴스",
+      "summary": "",
+      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638672",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 21.008,
+      "press_tier": 1,
+      "topics": [
+        "배추"
+      ]
+    },
+    {
+      "id": "aff4ba3d8690",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 30,
+      "title": "사과 ·배 생산량 9.8% 증가… 올해 과일 공급 여건 대체로 양호",
+      "press": "미디어펜",
+      "summary": "",
+      "url": "https://www.mediapen.com/news/view/1146760",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-pear",
+      "score": 19.496,
+      "press_tier": 1,
+      "topics": [
+        "배",
+        "사과"
+      ]
+    },
+    {
+      "id": "42f883b3f338",
+      "date": "2026-12-24",
+      "section": "dist",
+      "section_title": "유통 및 현장 (도매시장/APC/수출)",
+      "rank": 20,
+      "title": "나주시, '원예생산기반 활력화 공모' 선정…딸기 수출 기반 다진다",
+      "press": "더페어뉴스",
+      "summary": "",
+      "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98666",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-strawberry",
+      "score": 19.34,
+      "press_tier": 1,
+      "topics": [
+        "딸기"
+      ]
+    },
+    {
+      "id": "e178daf4a6b7",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 4,
+      "title": "전남광주 가을배추 생산량 32% 증가…배와 함께 전국 1위",
+      "press": "남도일보",
+      "summary": "",
+      "url": "https://www.namdonews.com/news/articleView.html?idxno=933068",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 17.37,
+      "press_tier": 1,
+      "topics": [
+        "배추"
+      ]
+    },
+    {
+      "id": "dfbdfa1e0579",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 13,
+      "title": "공급 과잉 배추는 추가 비축…마늘은 설 앞두고 2,000톤 우선 도입",
+      "press": "한국영농신문",
+      "summary": "",
+      "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73008",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 16.078,
+      "press_tier": 1,
+      "topics": [
+        "마늘",
+        "배추"
+      ]
+    },
+    {
+      "id": "2fa5b887af0e",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 15,
+      "title": "올해 가을배추 생산량 26.3% 증가…4년 만에 최대치 기록",
+      "press": "widedaily",
+      "summary": "",
+      "url": "https://www.widedaily.com/news/articleView.html?idxno=306843",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 14.305,
+      "press_tier": 1,
+      "topics": [
+        "배추"
+      ]
+    },
+    {
+      "id": "00891552f5e8",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 14,
+      "title": "인천 가을배추· 무 생산량 30%대 반등... 콩은 29.2% 줄어",
+      "press": "incheonin",
+      "summary": "",
+      "url": "http://www.incheonin.com/news/articleView.html?idxno=123272",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 13.998,
+      "press_tier": 1,
+      "topics": [
+        "무",
+        "배추"
+      ]
+    },
+    {
+      "id": "7092cf702982",
+      "date": "2026-12-24",
+      "section": "policy",
+      "section_title": "정책 및 주요 이슈",
+      "rank": 11,
+      "title": "진도군, 배추 ·검정쌀 가격 변동 대응… 농가 경영 안정 지원 확대",
+      "press": "이코노미퀸",
+      "summary": "",
+      "url": "http://www.queen.co.kr/news/articleView.html?idxno=468400",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-napa_cabbage",
+      "score": 12.55,
+      "press_tier": 1,
+      "topics": [
+        "배추"
+      ]
+    },
+    {
+      "id": "cd46aca0f877",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 40,
+      "title": "김천시, 포도·자두 재배 달력 9000부 제작",
+      "press": "하이도민",
+      "summary": "",
+      "url": "https://www.hidomin.com/news/articleView.html?idxno=735257",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-plum",
+      "score": 11.856,
+      "press_tier": 1,
+      "topics": [
+        "자두",
+        "포도"
+      ]
+    },
+    {
+      "id": "e87fc9e2f487",
+      "date": "2026-12-24",
+      "section": "dist",
+      "section_title": "유통 및 현장 (도매시장/APC/수출)",
+      "rank": 36,
+      "title": "청도군, 감말랭이 4.7톤 일본 수출 선적 …현지 코스트코서 판매",
+      "press": "메트로신문",
+      "summary": "",
+      "url": "https://www.metroseoul.co.kr/article/20261222501310",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-persimmon",
+      "score": 10.79,
+      "press_tier": 1,
+      "topics": []
+    },
+    {
+      "id": "1531b8a8f02e",
+      "date": "2026-12-24",
+      "section": "supply",
+      "section_title": "품목 및 수급 동향",
+      "rank": 16,
+      "title": "꽃 양배추 속잎 물드는 조건은 서늘한 밤 기온",
+      "press": "vegannews",
+      "summary": "",
+      "url": "https://www.vegannews.co.kr/news/article.html?no=428257",
+      "archive": "/agri-news-brief/archive/2026-12-24.html#commodity-cabbage",
+      "score": 4.805,
+      "press_tier": 1,
+      "topics": [
+        "양배추"
+      ]
+    },
     {
       "id": "58c31abe8b23",
       "date": "2026-12-23",
