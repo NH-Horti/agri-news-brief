@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T04:59:07+09:00",
+  "generated_at": "2026-12-25T05:00:20+09:00",
   "section_jump": [
     {
       "date": "2026-09-03",
@@ -90,12 +90,6 @@
     {
       "date": "2026-10-12",
       "count": 2,
-      "from_view": "briefing",
-      "to_view": "commodity"
-    },
-    {
-      "date": "2026-08-27",
-      "count": 1,
       "from_view": "briefing",
       "to_view": "commodity"
     },
@@ -269,13 +263,6 @@
       "nav_type": "prev_date",
       "from_date": "2026-10-29",
       "to_date": "2026-10-28"
-    },
-    {
-      "date": "2026-08-27",
-      "count": 1,
-      "nav_type": "archive_card",
-      "from_date": "2026-08-27",
-      "to_date": "2026-08-27"
     },
     {
       "date": "2026-08-28",

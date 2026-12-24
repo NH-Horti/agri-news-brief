@@ -1,70 +1,70 @@
 {
-  "generated_at": "2026-12-24T04:59:07+09:00",
+  "generated_at": "2026-12-25T05:00:20+09:00",
   "windows": {
     "7": {
       "totals": {
-        "visits": 19,
-        "users": 5,
-        "pageviews": 28,
-        "article_clicks": 15,
-        "article_ctr": 0.535714,
-        "avg_engagement_sec": 122.52
+        "visits": 20,
+        "users": 6,
+        "pageviews": 34,
+        "article_clicks": 19,
+        "article_ctr": 0.558824,
+        "avg_engagement_sec": 142.02
       },
       "prev": {
-        "visits": 27,
-        "users": 7,
+        "visits": 25,
+        "users": 6,
         "pageviews": 60,
-        "article_clicks": 44,
-        "article_ctr": 0.733333,
-        "avg_engagement_sec": 272.02
+        "article_clicks": 42,
+        "article_ctr": 0.7,
+        "avg_engagement_sec": 274.01
       },
       "range": {
-        "from": "2026-12-18",
-        "to": "2026-12-24"
+        "from": "2026-12-19",
+        "to": "2026-12-25"
       }
     },
     "30": {
       "totals": {
-        "visits": 111,
+        "visits": 110,
         "users": 12,
-        "pageviews": 226,
-        "article_clicks": 126,
-        "article_ctr": 0.557522,
-        "avg_engagement_sec": 234.34
+        "pageviews": 228,
+        "article_clicks": 132,
+        "article_ctr": 0.578947,
+        "avg_engagement_sec": 240.72
       },
       "prev": {
-        "visits": 176,
+        "visits": 174,
         "users": 16,
-        "pageviews": 445,
-        "article_clicks": 255,
-        "article_ctr": 0.573034,
-        "avg_engagement_sec": 219.02
+        "pageviews": 428,
+        "article_clicks": 232,
+        "article_ctr": 0.542056,
+        "avg_engagement_sec": 209.03
       },
       "range": {
-        "from": "2026-11-25",
-        "to": "2026-12-24"
+        "from": "2026-11-26",
+        "to": "2026-12-25"
       }
     },
     "90": {
       "totals": {
-        "visits": 449,
-        "users": 25,
-        "pageviews": 1045,
-        "article_clicks": 649,
-        "article_ctr": 0.621053,
-        "avg_engagement_sec": 206.16
+        "visits": 453,
+        "users": 26,
+        "pageviews": 1056,
+        "article_clicks": 657,
+        "article_ctr": 0.622159,
+        "avg_engagement_sec": 206.28
       },
       "prev": {
-        "visits": 684,
+        "visits": 682,
         "users": 46,
-        "pageviews": 1867,
+        "pageviews": 1863,
         "article_clicks": 1201,
-        "article_ctr": 0.643278,
-        "avg_engagement_sec": 206.76
+        "article_ctr": 0.644659,
+        "avg_engagement_sec": 207.25
       },
       "range": {
-        "from": "2026-09-26",
-        "to": "2026-12-24"
+        "from": "2026-09-27",
+        "to": "2026-12-25"
       }
     }
   }
