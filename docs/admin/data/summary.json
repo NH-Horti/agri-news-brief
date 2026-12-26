@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T04:53:58+09:00",
+  "generated_at": "2026-12-27T03:54:10+09:00",
   "windows": {
     "7": {
       "totals": {
@@ -19,52 +19,52 @@
         "avg_engagement_sec": 274.01
       },
       "range": {
-        "from": "2026-12-20",
-        "to": "2026-12-26"
+        "from": "2026-12-21",
+        "to": "2026-12-27"
       }
     },
     "30": {
       "totals": {
-        "visits": 104,
-        "users": 12,
-        "pageviews": 217,
-        "article_clicks": 125,
-        "article_ctr": 0.576037,
-        "avg_engagement_sec": 257.16
+        "visits": 98,
+        "users": 11,
+        "pageviews": 205,
+        "article_clicks": 124,
+        "article_ctr": 0.604878,
+        "avg_engagement_sec": 267.33
       },
       "prev": {
-        "visits": 171,
-        "users": 16,
-        "pageviews": 417,
-        "article_clicks": 226,
-        "article_ctr": 0.541966,
-        "avg_engagement_sec": 200.46
+        "visits": 166,
+        "users": 17,
+        "pageviews": 413,
+        "article_clicks": 221,
+        "article_ctr": 0.535109,
+        "avg_engagement_sec": 203.25
       },
       "range": {
-        "from": "2026-11-27",
-        "to": "2026-12-26"
+        "from": "2026-11-28",
+        "to": "2026-12-27"
       }
     },
     "90": {
       "totals": {
-        "visits": 453,
-        "users": 26,
-        "pageviews": 1056,
-        "article_clicks": 657,
-        "article_ctr": 0.622159,
-        "avg_engagement_sec": 208.41
+        "visits": 438,
+        "users": 25,
+        "pageviews": 1031,
+        "article_clicks": 638,
+        "article_ctr": 0.618817,
+        "avg_engagement_sec": 211.55
       },
       "prev": {
-        "visits": 671,
-        "users": 46,
-        "pageviews": 1831,
-        "article_clicks": 1182,
-        "article_ctr": 0.645549,
-        "avg_engagement_sec": 206.79
+        "visits": 674,
+        "users": 45,
+        "pageviews": 1819,
+        "article_clicks": 1172,
+        "article_ctr": 0.64431,
+        "avg_engagement_sec": 204.55
       },
       "range": {
-        "from": "2026-09-28",
-        "to": "2026-12-26"
+        "from": "2026-09-29",
+        "to": "2026-12-27"
       }
     }
   }
