@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "report_date": "2026-12-30",
+  "status": "success",
+  "channel": "kakao",
+  "sent_at_kst": "2026-12-30T06:22:37+09:00",
+  "page_url": "https://nh-horti.github.io/agri-news-brief/archive/2026-12-30.html?v=632ecc3",
+  "page_format": "full_formal_briefing",
+  "message_format": "normal_daily_summary",
+  "publication_mode": "sla_fallback",
+  "message_sha256": "f90c64c86bf3ceebb89af41776828a6b1719241cd6859587c786d8a229e08ce0",
+  "section_counts": {
+    "supply": 5,
+    "policy": 5,
+    "dist": 5,
+    "pest": 5
+  }
+}
