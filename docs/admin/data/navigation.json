@@ -1,18 +1,6 @@
 {
-  "generated_at": "2026-12-31T05:47:50+09:00",
+  "generated_at": "2027-01-01T05:56:53+09:00",
   "section_jump": [
-    {
-      "date": "2026-09-03",
-      "count": 2,
-      "section": "supply",
-      "surface": "briefing_chip"
-    },
-    {
-      "date": "2026-09-03",
-      "count": 1,
-      "section": "dist",
-      "surface": "briefing_chip"
-    },
     {
       "date": "2026-09-04",
       "count": 1,
@@ -86,18 +74,6 @@
       "count": 2,
       "from_view": "briefing",
       "to_view": "commodity"
-    },
-    {
-      "date": "2026-09-03",
-      "count": 1,
-      "from_view": "briefing",
-      "to_view": "commodity"
-    },
-    {
-      "date": "2026-09-03",
-      "count": 1,
-      "from_view": "commodity",
-      "to_view": "briefing"
     },
     {
       "date": "2026-09-07",
@@ -253,20 +229,6 @@
       "to_date": "2026-10-28"
     },
     {
-      "date": "2026-09-03",
-      "count": 1,
-      "nav_type": "prev_date",
-      "from_date": "2026-09-03",
-      "to_date": "2026-09-02"
-    },
-    {
-      "date": "2026-09-03",
-      "count": 1,
-      "nav_type": "select_date",
-      "from_date": "2026-08-12",
-      "to_date": "2026-08-14"
-    },
-    {
       "date": "2026-09-07",
       "count": 1,
       "nav_type": "prev_date",
@@ -383,7 +345,7 @@
       "count": 1,
       "nav_type": "archive_index",
       "from_date": "2026-12-30",
-      "to_date": ""
+      "to_date": "(not set)"
     }
   ]
 }
